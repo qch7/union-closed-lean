@@ -37,7 +37,8 @@ What the kernel check does **not** cover: that the definitions in `lean/UCFormal
 ## Repository layout
 
 ```
-lean/            Lean project (lakefile, toolchain, UCFormal/ sources incl. generated *Run_*.lean files)
+lean/            Lean project (lakefile, toolchain, UCFormal/ sources incl. generated *Run_*.lean files);
+                 see lean/AGENTS.md for how to verify and what counts as a proof
   scripts/       build drivers for the heavy kernel checks (see below)
   *_tasks.json   task plans written by the generators
 generators/      Python scripts that write the generated Lean files (bit-exact mirrors of the Lean checkers)
