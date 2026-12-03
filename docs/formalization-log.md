@@ -505,3 +505,18 @@ N≥1300 的证明（蓝图 4.3，全部在 Lean 内，无积分/对数以外的
 - `Thm48.lean` 依赖 `PcRun_001..094` 和 `F42Run_001..076`，本地还没有编译（重计算，留给服务器）。
 
 **下一步（服务器）**：`tar xzf lean_server_project.tgz && cd lean && ./run_thm48_server.sh`。最后一行出现 “DONE: UCFormal.thm48 is kernel-checked” 并且公理只有标准 3 个，就说明 Theorem 48 已完整机检。
+
+## 状态更新（2026-12-04）：Theorem 48 完整内核检查通过
+
+在实验室 Linux 服务器上，从提交 `91b788f0` 的全新检出开始完整构建，用的脚本是 `lean/scripts/verify_thm48_independent.sh`。构建范围包括 DualC 52 个、F42Run 77 个、PcRun 95 个、PbRun 35 个文件，以及各自的组装模块和 `Thm48`。完整构建于 2026-12-04 01:20 结束，审计结果为 **PASS**：
+
+- `UCFormal.thm48`、`thm48_of_arb`、`thm48_of_pointwise`、`FC.F42Nonneg_proof`、`PCC.interior_all`、`PCC.pointwise_of_interior` 都只依赖 `[propext, Classical.choice, Quot.sound]`。
+- 公理审计没有引用 `UnionClosed`、`freq`、`Thm48Claim`，而是把命题从头写出来，再直接以 `UCFormal.thm48` 作为证明项。类型检查通过，公理同样只有上面三个。
+- 构建前后 `Statements.lean`（sha256 `27b16a50…`）、`Thm48.lean`、`lean-toolchain`、`lake-manifest.json` 的哈希都没有变化，`git status` 为空。
+- 全程约 2 小时 13 分。并行数：F42 10 路，Pc 6 路，Pb 8 路。F42 开 16 路时，可用内存曾降到 6 GB。
+
+详细记录（审计文件、输出、哈希、时间线）在 `verification/lean-kernel-run-2026-12-04/`。
+
+**仍需人工完成**：确认 `Statements.lean` 中的定义符合数学意图。
+**可选的加强项**：用 `lean4lean` 或 `nanoda` 做外部内核重放。
+**发布前**：统一修正过时的注释，例如 `Statements.lean` 中的 "NOT proved"。改完要重新跑一遍完整验证。

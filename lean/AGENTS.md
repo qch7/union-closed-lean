@@ -94,9 +94,26 @@ lake build UCFormal.PbFinal
 
 ### 4.3 完整定理（重计算，建议在 Linux 服务器上跑）
 
+**推荐**：用 2026-12-04 完整验证时实际使用的脚本。它会新建工作目录、克隆固定提交、分批构建所有阶段，然后跑独立公理审计，把 `PASS` 或 `FAIL_<阶段>` 写到 `<工作目录>/evidence/STATUS`。验证记录见 `../verification/lean-kernel-run-2026-12-04/`。
+
+```sh
+tmux new -s thm48
+F42_JOBS=10 PC_JOBS=6 PB_JOBS=8 bash scripts/verify_thm48_independent.sh ~/thm48_verify
+```
+
+在可用内存约 50 GB 的共享服务器上，F42 开 16 个并行进程时，可用内存曾降到 6 GB；改成 10 个后最低 17 GB。全程约 2 小时 15 分。服务器连不上 GitHub 时，可以设 `REPO_URL=<本地路径或 git bundle>`。
+
+原有的分阶段脚本仍然可以用：
+
 ```sh
 scripts/run_thm48_server.sh
 ```
+
+在共享机器上要注意三点：
+
+- 它们按**总内存**估算 `JOBS`，要手动设置；
+- `run_f42_server.sh` 会让 Lake 同时启动 52 个 `DualC_*`，应先分批构建；
+- 执行 `lake exe cache get` 之前要把 `ulimit -n` 调到 1024 以上，否则解压时会报 EMFILE。
 
 依次执行：
 1. `scripts/run_f42_server.sh`：F42Nonneg，77 个文件，约 4 CPU 小时；
@@ -140,6 +157,8 @@ scripts/run_thm48_server.sh
 - `verification/` 里的 Arb 脚本全部通过。
 - 文件里的注释或 docstring 写着 "proved"。注释可能已经过时（例如 `Assembly.lean` 里提到 sorry 的段落），以 `#print axioms` 为准。
 - 用旧 olean 回放出来的结果，而源文件已经改过。lake 会按内容哈希重建，一般不会出这种事；有疑问就新 clone 再跑一遍。
+
+**当前状态**：2026-12-04 在提交 `91b788f0` 的全新检出上完成了完整构建，以上 1–4 条全部满足，并用不引用仓库定义的独立重述做了公理审计。记录见 `../verification/lean-kernel-run-2026-12-04/README.md`。之后修改任何 `.lean` 文件，都要重新跑一遍完整验证。
 
 **中间进度的审计点**（各自都应该只有 3 个标准公理）：
 
