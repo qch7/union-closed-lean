@@ -1,0 +1,2 @@
+# store every file byte-for-byte (generated Lean files must match the generators exactly)
+* -text
