@@ -1,0 +1,88 @@
+[2026-12-03 23:03:47] [+0s] host <lab server>; nproc 112; avail 52 GB; disk 60G free
+[2026-12-03 23:03:48] [+1s] keyword scan: 34 hits (review evidence/keyword_scan.txt)
+[2026-12-03 23:03:48] [+1s] versions: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[2026-12-03 23:03:48] [+1s] lake exe cache get
+[2026-12-03 23:05:44] [+117s] STATUS=FAIL_CACHE
+=== [2026-12-03 23:06:54] restart after FAIL_CACHE (EMFILE from leantar; soft open-file limit raised from 1024 to 65536)
+[2026-12-03 23:06:54] [+0s] host <lab server>; nproc 112; avail 52 GB; disk 52G free
+[2026-12-03 23:06:54] [+0s] keyword scan: 34 hits (review evidence/keyword_scan.txt)
+[2026-12-03 23:06:54] [+0s] versions: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[2026-12-03 23:06:54] [+0s] lake exe cache get
+[2026-12-03 23:06:59] [+5s] cache ok; .lake 7.4G
+[2026-12-03 23:06:59] [+5s] dualc: 52 modules, JOBS=16
+[2026-12-03 23:13:34] [+400s] dualc: 16 / 52 done
+[2026-12-03 23:16:20] [+566s] dualc: 32 / 52 done
+[2026-12-03 23:20:47] [+833s] dualc: 48 / 52 done
+[2026-12-03 23:24:34] [+1060s] dualc: 52 / 52 done
+[2026-12-03 23:24:34] [+1060s] default: lake build 
+[2026-12-03 23:29:29] [+1355s] default: ok
+[2026-12-03 23:29:29] [+1355s] f42: 77 modules, JOBS=16
+[2026-12-03 23:33:56] [+1622s] f42: 16 / 77 done
+=== [2026-12-03 23:35:42] stopped by operator during F42 batch 2: available memory fell to 6 GB at the end of batch 1 (JOBS=16); lowering JOBS
+=== [2026-12-03 23:36:01] restart: F42_JOBS=10 PC_JOBS=6 PB_JOBS=8, low-mem guard 8 GB
+[2026-12-03 23:36:02] [+0s] host <lab server>; nproc 112; avail 51 GB; disk 51G free
+[2026-12-03 23:36:02] [+0s] keyword scan: 34 hits (review evidence/keyword_scan.txt)
+[2026-12-03 23:36:02] [+0s] versions: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[2026-12-03 23:36:02] [+0s] lake exe cache get
+[2026-12-03 23:36:16] [+14s] cache ok; .lake 9.2G
+[2026-12-03 23:36:16] [+14s] dualc: 52 modules, JOBS=16
+[2026-12-03 23:36:25] [+23s] dualc: 16 / 52 done
+[2026-12-03 23:36:35] [+33s] dualc: 32 / 52 done
+[2026-12-03 23:36:44] [+42s] dualc: 48 / 52 done
+[2026-12-03 23:36:54] [+52s] dualc: 52 / 52 done
+[2026-12-03 23:36:54] [+52s] default: lake build 
+[2026-12-03 23:37:03] [+61s] default: ok
+[2026-12-03 23:37:03] [+61s] f42: 77 modules, JOBS=10
+[2026-12-03 23:37:05] [+63s] f42: 10 / 77 done
+[2026-12-03 23:40:39] [+277s] f42: 20 / 77 done
+[2026-12-03 23:44:55] [+533s] f42: 30 / 77 done
+[2026-12-03 23:48:40] [+758s] f42: 40 / 77 done
+[2026-12-03 23:52:30] [+988s] f42: 50 / 77 done
+[2026-12-03 23:56:13] [+1211s] f42: 60 / 77 done
+[2026-12-03 23:59:53] [+1431s] f42: 70 / 77 done
+[2026-12-04 00:02:57] [+1615s] f42: 77 / 77 done
+[2026-12-04 00:02:57] [+1615s] f42final: lake build UCFormal.F42Final
+[2026-12-04 00:04:09] [+1687s] f42final: ok
+[2026-12-04 00:04:09] [+1687s] pc: 95 modules, JOBS=6
+[2026-12-04 00:08:27] [+1945s] pc: 6 / 95 done
+[2026-12-04 00:11:56] [+2154s] pc: 12 / 95 done
+[2026-12-04 00:16:06] [+2404s] pc: 18 / 95 done
+[2026-12-04 00:19:54] [+2632s] pc: 24 / 95 done
+[2026-12-04 00:23:08] [+2826s] pc: 30 / 95 done
+[2026-12-04 00:25:43] [+2981s] pc: 36 / 95 done
+[2026-12-04 00:29:25] [+3203s] pc: 42 / 95 done
+[2026-12-04 00:33:25] [+3443s] pc: 48 / 95 done
+[2026-12-04 00:37:19] [+3677s] pc: 54 / 95 done
+[2026-12-04 00:40:48] [+3886s] pc: 60 / 95 done
+[2026-12-04 00:45:04] [+4142s] pc: 66 / 95 done
+[2026-12-04 00:49:58] [+4436s] pc: 72 / 95 done
+[2026-12-04 00:53:29] [+4647s] pc: 78 / 95 done
+[2026-12-04 00:56:37] [+4835s] pc: 84 / 95 done
+[2026-12-04 01:01:44] [+5142s] pc: 90 / 95 done
+[2026-12-04 01:05:34] [+5372s] pc: 95 / 95 done
+[2026-12-04 01:05:34] [+5372s] pcfinal: lake build UCFormal.PcFinal
+[2026-12-04 01:05:53] [+5391s] pcfinal: ok
+[2026-12-04 01:05:53] [+5391s] pb: 35 modules, JOBS=8
+[2026-12-04 01:07:56] [+5514s] pb: 8 / 35 done
+[2026-12-04 01:09:43] [+5621s] pb: 16 / 35 done
+[2026-12-04 01:11:51] [+5749s] pb: 24 / 35 done
+[2026-12-04 01:13:49] [+5867s] pb: 32 / 35 done
+[2026-12-04 01:15:32] [+5970s] pb: 35 / 35 done
+[2026-12-04 01:15:32] [+5970s] pball: lake build UCFormal.PbAll
+[2026-12-04 01:15:43] [+5981s] pball: ok
+[2026-12-04 01:15:43] [+5981s] pbfinal: lake build UCFormal.PbFinal
+[2026-12-04 01:19:42] [+6220s] pbfinal: ok
+[2026-12-04 01:19:42] [+6220s] thm48: lake build UCFormal.Thm48
+[2026-12-04 01:20:01] [+6239s] thm48: ok
+[2026-12-04 01:20:01] [+6239s] audit: AuditTerm.lean
+[2026-12-04 01:20:06] [+6244s] audit: AuditTactic.lean
+'indep_thm48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.thm48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.thm48_of_arb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.thm48_of_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.FC.F42Nonneg_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.PCC.interior_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.PCC.pointwise_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'indep_thm48'' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-04 01:20:10] [+6248s] audit result: term-restatement=1 tactic-restatement=1
+[2026-12-04 01:20:10] [+6248s] STATUS=PASS
