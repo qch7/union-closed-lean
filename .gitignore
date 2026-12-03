@@ -1,0 +1,20 @@
+# build outputs
+lean/.lake/
+*.olean
+*.ilean
+
+# Python
+__pycache__/
+*.pyc
+
+# logs, run outputs, packaged bundles
+*.log
+*.pkl
+*.tgz
+*.tar.gz
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

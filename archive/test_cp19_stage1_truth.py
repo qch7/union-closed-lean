@@ -1,0 +1,193 @@
+import math
+import numpy as np
+from scipy.optimize import minimize
+
+def h(x):
+    x = np.asarray(x, dtype=np.float64)
+    xc = np.clip(x, 1e-15, 1.0 - 1e-15)
+    return np.where((x <= 1e-14) | (x >= 1.0 - 1e-14), 0.0,
+                    -(xc * np.log2(xc) + (1.0 - xc) * np.log2(1.0 - xc)))
+
+c42 = 0.3828852599668
+th_star = 0.10604564474
+
+def r_th(x, y, th):
+    return th * np.maximum(x, y) + (1.0 - th) * (x + y - x * y)
+
+# ==============================================================================
+# TEST 1A: Exact single-letter LP/SDP over ALL (mu, J) with mu x mu <= J <= diag(mu)!
+#   Wait: ANY symmetric coupling J with mu x mu <= J <= diag(mu) can be written
+#   as J = (1 - a)*(mu x mu) + a*diag(mu) + PSD_correction, OR more generally
+#   J = sum_g w_g (nu_g x nu_g) (conditional i.i.d. mixtures!!)!
+#   By Theorem 32B/44, J_{theta} IS a conditional i.i.d. mixture J = sum_g w_g (nu_g x nu_g)!
+#   Let's optimize over BOTH:
+#     (i)  arbitrary conditional i.i.d. J = sum_{g=1}^G alpha_g (nu_g x nu_g)
+#     (ii) arbitrary convex combo of (mu x mu) and diag(mu)
+#   subject to:
+#     G1a (indep):   E_{mu x mu}[h(X+Y-XY)] <= E[h(X)]
+#     G1b (mix th*): E_{J}[h(r_{th*}(X,Y))] <= E[h(X)]
+#     G2  (no CovG): E[(1-X)h(X)] <= (1-c42) E[h(X)]
+# ==============================================================================
+print("=== TEST 1A: Single-letter min E[X] over ALL cond-iid (mu, J) ===", flush=True)
+
+def solve_cond_iid(G=4, K=5, thetas=(th_star,), g2_on=True, restarts=20):
+    # K support points x_1..x_K in [0, 1]
+    # G mixture components with weights alpha_g, each has prob vector nu_{g, k}
+    # Marginals mu_k = sum_g alpha_g nu_{g, k}
+    # J_{kl} = sum_g alpha_g nu_{g, k} nu_{g, l}  => AUTOMATICALLY mu x mu <= J <= diag(mu)!
+    rng = np.random.default_rng(1901)
+    best_p = 1.0
+    best_sol = None
+    n_par = K + G + G * K
+    for r in range(restarts):
+        z0 = rng.normal(0.0, 1.5, size=n_par)
+        if r == 0:
+            # Seed near {0.0, 0.25, 0.383, 0.55, 1.0}
+            xs0 = np.array([0.001, 0.25, 0.383, 0.65, 0.999][:K])
+            z0[:K] = np.log(xs0 / (1.0 - xs0))
+        def unpack(z):
+            x = 1.0 / (1.0 + np.exp(-np.clip(z[:K], -14, 14)))
+            la = z[K:K+G] - np.max(z[K:K+G])
+            alpha = np.exp(la); alpha /= np.sum(alpha)
+            lnu = z[K+G:].reshape(G, K)
+            lnu = lnu - np.max(lnu, axis=1, keepdims=True)
+            nu = np.exp(lnu); nu /= np.sum(nu, axis=1, keepdims=True)
+            mu = alpha @ nu
+            J = (nu.T * alpha) @ nu
+            return x, mu, J, alpha, nu
+        def eval_z(z):
+            x, mu, J, alpha, nu = unpack(z)
+            hx = h(x)
+            H = float(np.dot(mu, hx))
+            p = float(np.dot(mu, x))
+            viol = 0.0
+            if H < 0.05: viol += (0.05 - H)
+            # G1a: indep
+            W0 = np.outer(mu, mu)
+            E0 = float(np.sum(W0 * h(x[:, None] + x[None, :] - x[:, None] * x[None, :])))
+            if E0 > H: viol += (E0 - H)
+            # G1b: mix(th) with TRUE cond-iid J!
+            for th in thetas:
+                Eth = float(np.sum(J * h(r_th(x[:, None], x[None, :], th))))
+                if Eth > H: viol += (Eth - H)
+            # G2: E[(1-X)h(X)] <= (1-c42) H
+            if g2_on:
+                v2 = float(np.dot(mu, (1.0 - x) * hx)) - (1.0 - c42) * H
+                if v2 > 0: viol += v2
+            return p, viol, H, x, mu, J
+        def loss(z):
+            p, v, *_ = eval_z(z)
+            return p + 400.0 * v + 40000.0 * v * v
+        res = minimize(loss, z0, method='Powell', options={'maxiter': 250, 'ftol': 1e-9})
+        p, v, H, x, mu, J = eval_z(res.x)
+        if v < 1e-7 and p < best_p:
+            best_p = p
+            best_sol = (H, x, mu, J, v)
+    return best_p, best_sol
+
+for label, ths, g2 in [
+    ("SANITY: G1(0, th*) ONLY, cond-iid J",         (th_star,), False),
+    ("G1(0, th*) + G2(Thm42), cond-iid J",          (th_star,), True),
+    ("G1(0, 0.05, th*, 0.25) + G2, cond-iid J",     (0.05, th_star, 0.25), True),
+]:
+    pb, sol = solve_cond_iid(G=4, K=5, thetas=ths, g2_on=g2, restarts=16)
+    if sol:
+        H, x, mu, J, v = sol
+        idx = np.argsort(x)
+        x = x[idx]; mu = mu[idx]
+        keep = mu > 1e-4
+        diag_frac = float(np.trace(J) - np.sum(mu**2)) / max(1e-12, float(1.0 - np.sum(mu**2)))
+        print(f"  {label:42s} | min p = {pb:.8f} | H={H:.4f} | diag_frac={diag_frac:.3f}", flush=True)
+        print(f"     x={np.round(x[keep], 5)}  mu={np.round(mu[keep], 5)}", flush=True)
+
+# ==============================================================================
+# TEST 1B: Check on REAL UNION-CLOSED FAMILIES with p_max <= 0.50:
+#   Can R(F, pi) := sum_k E[(1 - X_k) h(X_k)] / H(F) EVER exceed (1 - c42) = 0.617115?!
+#   Test:
+#     (1) ALL n=3, 4 UC families with p_max <= 0.5 (or small p_max)
+#     (2) SA search over REAL UC families (generated by closure of generators!) for n = 5, 6, 7, 8
+#         MAXIMIZING R(F, pi) subject to p_max <= 0.50 (and also p_max <= 0.55)!
+# ==============================================================================
+print("\n=== TEST 1B: Can REAL UC families with p_max <= 0.50 violate E[(1-X)h(X)] <= (1-c42) H? ===", flush=True)
+
+def close_uc(gens):
+    S = set(gens)
+    changed = True
+    while changed:
+        changed = False
+        cur = list(S)
+        new_elems = set()
+        for i in range(len(cur)):
+            a = cur[i]
+            for j in range(i, len(cur)):
+                u = a | cur[j]
+                if u not in S:
+                    new_elems.add(u)
+        if new_elems:
+            S |= new_elems
+            changed = True
+    return sorted(S)
+
+def eval_uc_R(F, n, perm=None):
+    N = len(F)
+    if N <= 1: return 0.0, 1.0, 0.0
+    if perm is not None:
+        Fp = []
+        for s in F:
+            ns = 0
+            for k, orig in enumerate(perm):
+                if (s >> orig) & 1: ns |= (1 << k)
+            Fp.append(ns)
+    else:
+        Fp = F
+    pmax = max(sum(1 for s in Fp if (s >> k) & 1) / N for k in range(n))
+    # Prefix tree
+    by_pref = [{} for _ in range(n + 1)]
+    for s in Fp:
+        for L in range(n + 1):
+            pref = s & ((1 << L) - 1)
+            by_pref[L][pref] = by_pref[L].get(pref, 0) + 1
+    H = math.log2(N)
+    num = 0.0
+    for k in range(n):
+        for pref, tot in by_pref[k].items():
+            c1 = by_pref[k + 1].get(pref | (1 << k), 0)
+            x = c1 / tot
+            if 0 < c1 < tot:
+                num += (tot / N) * (1.0 - x) * float(h(x))
+    return num / H, pmax, H
+
+rng = np.random.default_rng(2026)
+for n in [5, 6, 7, 8]:
+    best_R_all = 0.0; best_info_all = None
+    best_R_half = 0.0; best_info_half = None
+    best_R_55 = 0.0; best_info_55 = None
+    # Random UC families from k generators (with 0 included, which is hardest for pmax!)
+    n_trials = 400 if n <= 6 else 250
+    for t in range(n_trials):
+        k_gen = int(rng.integers(3, min(10, n + 3)))
+        gens = [0] + [int(rng.integers(1, 1 << n)) for _ in range(k_gen)]
+        # Bias toward low Hamming weight generators to get p_max close to 0.5!
+        if t % 2 == 0:
+            gens = [0]
+            for _ in range(k_gen):
+                # 1 or 2 bits set
+                bits = rng.choice(n, size=int(rng.integers(1, 3)), replace=False)
+                g = 0
+                for b in bits: g |= (1 << int(b))
+                gens.append(g)
+        F = close_uc(gens)
+        if len(F) <= 2 or len(F) > 180: continue
+        # Check BOTH natural perm AND ascending-marginal perm (worst case: reverse of chain!)
+        ps = [sum(1 for s in F if (s >> i) & 1) / len(F) for i in range(n)]
+        perm_asc = list(np.argsort(ps))
+        perm_desc = perm_asc[::-1]
+        for perm in (perm_asc, perm_desc):
+            R, pm, H = eval_uc_R(F, n, perm)
+            if R > best_R_all:
+                best_R_all = R; best_info_all = (len(F), pm, H)
+            if pm <= 0.500001 and R > best_R_half:
+                best_R_half = R; best_info_half = (len(F), pm, H)
+            if pm <= 0.55 and R > best_R_55:
+                best_R_55 = R; best_info_55 = (len(F), pm, H)
+    print(f"  n={n} | max R (any pmax)={best_R_all:.5f} {best_info_all} | max R (pmax<=0.55)={best_R_55:.5f} {best_info_55} | max R (pmax<=0.50)={best_R_half:.5f} {best_info_half}", flush=True)
