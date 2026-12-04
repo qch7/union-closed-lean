@@ -29,7 +29,7 @@ least a `0.38318` fraction of the sets. The final theorem is `UCFormal.thm48 : T
 no `native_decide` (all large computations use `decide +kernel`, i.e. they are checked by the Lean kernel).
 
 **Full kernel check.** On 2026-12-04 the whole development, including all 259 heavy kernel-check files, was built
-from a fresh checkout of commit `91b788f0`. The run used an independent axiom audit that restates the theorem without
+from a fresh checkout of commit `9733211a` (recorded at run time as `91b788f0`; same files). The run used an independent axiom audit that restates the theorem without
 the repository's own definitions, and the result was
 `'UCFormal.thm48' depends on axioms: [propext, Classical.choice, Quot.sound]`.
 The setup, timings, audit files and outputs are in

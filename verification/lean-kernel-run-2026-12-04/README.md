@@ -1,7 +1,7 @@
 # Full kernel check of `UCFormal.thm48`, 2026-12-04
 
 **Result: PASS.** `UCFormal.thm48 : Thm48Claim` was built from a fresh checkout of commit
-`91b788f031f1671fd6c0be1b2d60a07dc3927972`, including all 259 heavy kernel-check files, and depends exactly on
+`9733211a88d6276fc67aafc3920d93f5173f3634`, including all 259 heavy kernel-check files, and depends exactly on
 the three standard axioms:
 
 ```
@@ -13,13 +13,20 @@ stages had not been run in full.
 
 The run was driven by [`lean/scripts/verify_thm48_independent.sh`](../../lean/scripts/verify_thm48_independent.sh).
 The files in this directory are its outputs, copied verbatim. The only edit is to `progress.txt`, where the hostname
-and three Chinese-locale timestamps were rewritten.
+and three Chinese-locale timestamps were rewritten. [`logs/`](logs/) holds the raw Lake build logs of every stage,
+the memory/load monitor (`mem.log`, one line every 20 s), the Mathlib cache log, `STATUS` and the two (empty)
+`git status --porcelain` outputs, all unedited.
+
+**Commit hash.** At run time this commit was `91b788f031f1671fd6c0be1b2d60a07dc3927972`, the hash that appears in
+the run's own outputs. Later on 2026-12-04 the repository history was rewritten to change author metadata only. The
+commit became `9733211a…`, and both have the same tree `3bc3d4aa82288fb53cf2bfe9f389942c5f69344c`, so every file
+that was checked is byte-for-byte the same.
 
 ## Setup
 
 | | |
 |---|---|
-| Commit | `91b788f031f1671fd6c0be1b2d60a07dc3927972` |
+| Commit | `9733211a88d6276fc67aafc3920d93f5173f3634` (tree `3bc3d4aa…`; `91b788f0…` at run time) |
 | `Statements.lean` sha256 | `27b16a50df616de8ee2c3346253fe2038cb1e812a55636256891b1b880743f91` (unchanged before/after) |
 | Toolchain | Lean 4.36.0 (`611c117b`), Lake 5.0.0, elan 4.5.0 ([`versions.txt`](versions.txt)) |
 | Mathlib | v4.36.0 (`fc4f59e5`), official pre-built cache (`lake exe cache get`) |
@@ -38,9 +45,10 @@ and three Chinese-locale timestamps were rewritten.
 | `UCFormal.Thm48` | 1 | – | 19 s |
 
 Every `lake build` exited with 0. The build logs contain no `error:` and no `declaration uses 'sorry'`. The roughly 2900
-warnings come in two kinds only: the module-system hint for `import Mathlib`, and linter/deprecation notices such as
-unused `simp` arguments or the deprecated `if_neg`/`push_neg`. The raw build logs are not committed (`*.log` is
-gitignored) and are available on request.
+warnings (2888 in [`logs/`](logs/)) come in two kinds only: the module-system hint for `import Mathlib`, and
+linter/deprecation notices such as unused `simp` arguments or the deprecated `if_neg`/`push_neg`.
+[`logs/build_thm48.log`](logs/build_thm48.log) contains the output of the `#print axioms UCFormal.thm48` at the end of
+`Thm48.lean`.
 
 ## Independent axiom audit
 

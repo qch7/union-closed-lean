@@ -4,8 +4,8 @@ import Mathlib
 # Statements for the Frankl union-closed sets problem (CP19 target)
 
 REVIEW CHECKLIST (human): the definitions below must be faithful to the textbook notions.
-Nothing in this file is a proof of the claimed bound; the headline statement `thm48` is left
-as `sorry` on purpose until the intermediate theorems are formalised.
+This file contains only definitions and sanity lemmas, no proof of the claimed bound; the headline
+statement `Thm48Claim` is proved as `UCFormal.thm48` in `Thm48.lean`.
 -/
 
 open Finset
@@ -27,7 +27,7 @@ def FranklConjecture : Prop :=
   ∀ (n : ℕ) (F : Finset (Finset (Fin n))), UnionClosed F → F.Nonempty → F ≠ {∅} →
     ∃ i : Fin n, (1 / 2 : ℝ) ≤ freq F i
 
-/-- The headline claim of Checkpoint 19 (NOT proved; stated for review). -/
+/-- The headline claim of Checkpoint 19 (proved as `UCFormal.thm48` in `Thm48.lean`). -/
 def Thm48Claim : Prop :=
   ∀ (n : ℕ) (F : Finset (Finset (Fin n))), UnionClosed F → 2 ≤ F.card →
     ∃ i : Fin n, (383180000 / 1000000000 : ℝ) ≤ freq F i

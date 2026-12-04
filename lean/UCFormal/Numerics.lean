@@ -1,7 +1,10 @@
 import Mathlib
 
 /-!
-# Numerical objects verified outside Lean (Arb): binary entropy, `F_42`, and the eight pointwise inequalities.
+# Numerical objects: binary entropy, `F_42`, and the eight pointwise inequalities.
+
+`F42Nonneg` and `PointwiseCerts` were first checked outside Lean with Arb; both are now proved in Lean
+(`FC.F42Nonneg_proof` in `F42Final.lean`, `pointwiseCerts_proof` in `Thm48.lean`).
 -/
 
 open Finset
@@ -24,7 +27,7 @@ noncomputable def theta42 : ℝ := 5302282237 / 50000000000
 noncomputable def F42 (x y : ℝ) : ℝ :=
   lam42 * K2 x y + (1 - lam42) * hb (theta42 * max x y + (1 - theta42) * (x + y - x * y))
 
-/-- Lemma L1.4: `F_42 ≥ 0` on `[0,1]^2` (analytic zones B1-B3 + Arb interior check, outside Lean). -/
+/-- Lemma L1.4: `F_42 ≥ 0` on `[0,1]^2` (analytic zones B1-B3 in `F42Bdry.lean` + kernel-checked interior; see `F42Final.lean`). -/
 def F42Nonneg : Prop := ∀ x y : ℝ, 0 ≤ x → x ≤ 1 → 0 ≤ y → y ≤ 1 → 0 ≤ F42 x y
 
 /-! ### The four continuous certificates (Blueprint 2.2), stated abstractly
@@ -96,7 +99,7 @@ def CertChi : Prop :=
           - (hb x - 21 / 25) * v y - (hb y - 21 / 25) * v x
 
 /-- The eight pointwise inequalities `G_{1,r}, G_{2,r} ≥ 0` of Blueprint 2.2 together with the PSD / sign
-conditions on the witnesses (verified outside Lean by Arb, stages 4-7). -/
+conditions on the witnesses (Arb stages 4-7; proved in Lean as `pointwiseCerts_proof` in `Thm48.lean`). -/
 def PointwiseCerts : Prop := CertLfl ∧ CertCs ∧ CertGt ∧ CertChi
 
 end UCFormal

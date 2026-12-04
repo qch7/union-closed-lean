@@ -508,7 +508,7 @@ N≥1300 的证明（蓝图 4.3，全部在 Lean 内，无积分/对数以外的
 
 ## 状态更新（2026-12-04）：Theorem 48 完整内核检查通过
 
-在实验室 Linux 服务器上，从提交 `91b788f0` 的全新检出开始完整构建，用的脚本是 `lean/scripts/verify_thm48_independent.sh`。构建范围包括 DualC 52 个、F42Run 77 个、PcRun 95 个、PbRun 35 个文件，以及各自的组装模块和 `Thm48`。完整构建于 2026-12-04 01:20 结束，审计结果为 **PASS**：
+在实验室 Linux 服务器上，从提交 `9733211a`（运行时记为 `91b788f0`，改写作者信息后 tree 不变）的全新检出开始完整构建，用的脚本是 `lean/scripts/verify_thm48_independent.sh`。构建范围包括 DualC 52 个、F42Run 77 个、PcRun 95 个、PbRun 35 个文件，以及各自的组装模块和 `Thm48`。完整构建于 2026-12-04 01:20 结束，审计结果为 **PASS**：
 
 - `UCFormal.thm48`、`thm48_of_arb`、`thm48_of_pointwise`、`FC.F42Nonneg_proof`、`PCC.interior_all`、`PCC.pointwise_of_interior` 都只依赖 `[propext, Classical.choice, Quot.sound]`。
 - 公理审计没有引用 `UnionClosed`、`freq`、`Thm48Claim`，而是把命题从头写出来，再直接以 `UCFormal.thm48` 作为证明项。类型检查通过，公理同样只有上面三个。

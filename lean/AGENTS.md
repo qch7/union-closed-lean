@@ -146,8 +146,10 @@ scripts/run_thm48_server.sh
    - `Lean.ofReduceBool` 或 `Lean.trustCompiler`：用了 `native_decide`，相当于信任编译器；
    - 任何其他名字：有人新增了 `axiom` 声明。
 3. **陈述没有被改动**：
-   - `UCFormal/Statements.lean` 与参考版本一致：`git diff <参考提交> -- UCFormal/Statements.lean` 为空。
-     首次公开提交时它的 sha256 是 `27b16a50df616de8ee2c3346253fe2038cb1e812a55636256891b1b880743f91`。
+   - `UCFormal/Statements.lean` 的代码与参考版本一致：`git diff <参考提交> -- UCFormal/Statements.lean` 只能改注释。
+     已审阅过的版本只差注释，sha256 分别是 `27b16a50df616de8ee2c3346253fe2038cb1e812a55636256891b1b880743f91`
+     （首次公开提交）和 `80d7582341b9d445f4e5182b3bd87f55f8e3f9b672e0bb96d54a8f5fbd41cc7b`（2026-12-04 更新过时注释后）。
+     验证脚本只接受这两个哈希（`STMT_SHAS`）。以后再改它的注释，要确认确实只改了注释，再把新哈希加进脚本。
    - `Thm48.lean` 里仍然是 `theorem thm48 : Thm48Claim`，类型没有被替换、弱化或加上额外假设。
 4. **工具链和依赖没有被偷偷换掉**：`lean-toolchain` 与 `lake-manifest.json` 不变。如果有意升级，要把 1–3 重新做一遍。
 
@@ -155,10 +157,10 @@ scripts/run_thm48_server.sh
 - 只 build 了部分目标，例如 `UCFormal`、`PbFinal`、`Check`。它们证明的是带假设的中间结论：`thm48_of_arb` 需要 `F42Nonneg` 和 `PointwiseCerts`；`pointwise_of_interior` 需要 `InteriorOK`。
 - 在 DRY 模式下（`F42_DRY=1`、`PC_DRY=1`、`PB_DRY=1`）生成的 `*Run_*.lean` 能编译。这只说明组装链能拼起来，公理里一定会有 `sorryAx`。
 - `verification/` 里的 Arb 脚本全部通过。
-- 文件里的注释或 docstring 写着 "proved"。注释可能已经过时（例如 `Assembly.lean` 里提到 sorry 的段落），以 `#print axioms` 为准。
+- 文件里的注释或 docstring 写着 "proved"。注释可能过时，以 `#print axioms` 为准。
 - 用旧 olean 回放出来的结果，而源文件已经改过。lake 会按内容哈希重建，一般不会出这种事；有疑问就新 clone 再跑一遍。
 
-**当前状态**：2026-12-04 在提交 `91b788f0` 的全新检出上完成了完整构建，以上 1–4 条全部满足，并用不引用仓库定义的独立重述做了公理审计。记录见 `../verification/lean-kernel-run-2026-12-04/README.md`。之后修改任何 `.lean` 文件，都要重新跑一遍完整验证。
+**当前状态**：2026-12-04 在提交 `9733211a` 的全新检出上完成了完整构建（运行时记为 `91b788f0`；之后改写历史只改了作者信息，两者的 tree 相同），以上 1–4 条全部满足，并用不引用仓库定义的独立重述做了公理审计。记录见 `../verification/lean-kernel-run-2026-12-04/README.md`。之后修改任何 `.lean` 文件，都要重新跑一遍完整验证。
 
 **中间进度的审计点**（各自都应该只有 3 个标准公理）：
 

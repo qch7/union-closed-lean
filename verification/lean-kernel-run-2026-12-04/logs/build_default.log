@@ -1,0 +1,2384 @@
+⚠ [18250/18462] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18462] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18462] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18462] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18462] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18462] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18462] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18462] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18462] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18462] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18462] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18462] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18462] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18462] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18462] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18462] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18462] Replayed UCFormal.DualC_1_25
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18462] Ran UCFormal.DualC_1_25:irArts
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18462] Replayed UCFormal.DualC_26_50
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18462] Ran UCFormal.DualC_26_50:irArts
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18462] Replayed UCFormal.DualC_51_75
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18462] Ran UCFormal.DualC_51_75:irArts
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18462] Replayed UCFormal.DualC_76_100
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18462] Ran UCFormal.DualC_76_100:irArts
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18462] Replayed UCFormal.DualC_101_125
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18462] Ran UCFormal.DualC_101_125:irArts
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18462] Replayed UCFormal.DualC_126_150
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18462] Ran UCFormal.DualC_126_150:irArts
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18462] Replayed UCFormal.DualC_151_175
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18462] Ran UCFormal.DualC_151_175:irArts
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18462] Replayed UCFormal.DualC_176_200
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18462] Ran UCFormal.DualC_176_200:irArts
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18462] Replayed UCFormal.DualC_201_225
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18462] Ran UCFormal.DualC_201_225:irArts
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18462] Replayed UCFormal.DualC_226_250
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18462] Ran UCFormal.DualC_226_250:irArts
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18462] Replayed UCFormal.DualC_251_275
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18462] Ran UCFormal.DualC_251_275:irArts
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18462] Replayed UCFormal.DualC_276_300
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18462] Ran UCFormal.DualC_276_300:irArts
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18462] Replayed UCFormal.DualC_301_325
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18291/18462] Ran UCFormal.DualC_301_325:irArts
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18462] Replayed UCFormal.DualC_326_350
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18462] Ran UCFormal.DualC_326_350:irArts
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18462] Replayed UCFormal.DualC_351_375
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18462] Ran UCFormal.DualC_351_375:irArts
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18462] Replayed UCFormal.DualC_376_400
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18462] Ran UCFormal.DualC_376_400:irArts
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18298/18462] Replayed UCFormal.DualC_401_425
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18299/18462] Ran UCFormal.DualC_401_425:irArts
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18300/18462] Replayed UCFormal.DualC_426_450
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18301/18462] Ran UCFormal.DualC_426_450:irArts
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18302/18462] Replayed UCFormal.DualC_451_475
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18303/18462] Ran UCFormal.DualC_451_475:irArts
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18304/18462] Replayed UCFormal.DualC_476_500
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18305/18462] Ran UCFormal.DualC_476_500:irArts
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18306/18462] Replayed UCFormal.DualC_501_525
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18307/18462] Ran UCFormal.DualC_501_525:irArts
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18308/18462] Replayed UCFormal.DualC_526_550
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18309/18462] Ran UCFormal.DualC_526_550:irArts
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18310/18462] Replayed UCFormal.DualC_551_575
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18311/18462] Ran UCFormal.DualC_551_575:irArts
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18312/18462] Replayed UCFormal.DualC_576_600
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18313/18462] Ran UCFormal.DualC_576_600:irArts
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18314/18462] Replayed UCFormal.DualC_601_625
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18315/18462] Ran UCFormal.DualC_601_625:irArts
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18316/18462] Replayed UCFormal.DualC_626_650
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18317/18462] Ran UCFormal.DualC_626_650:irArts
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18318/18462] Replayed UCFormal.DualC_651_675
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18319/18462] Ran UCFormal.DualC_651_675:irArts
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18320/18462] Replayed UCFormal.DualC_676_700
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18321/18462] Ran UCFormal.DualC_676_700:irArts
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18322/18462] Replayed UCFormal.DualC_701_725
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18323/18462] Ran UCFormal.DualC_701_725:irArts
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18324/18462] Replayed UCFormal.DualC_726_750
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18325/18462] Ran UCFormal.DualC_726_750:irArts
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18326/18462] Replayed UCFormal.DualC_751_775
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18327/18462] Ran UCFormal.DualC_751_775:irArts
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18328/18462] Replayed UCFormal.DualC_776_800
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18329/18462] Ran UCFormal.DualC_776_800:irArts
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18330/18462] Replayed UCFormal.DualC_801_825
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18331/18462] Ran UCFormal.DualC_801_825:irArts
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18332/18462] Replayed UCFormal.DualC_826_850
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18333/18462] Ran UCFormal.DualC_826_850:irArts
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18334/18462] Replayed UCFormal.DualC_851_875
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18335/18462] Ran UCFormal.DualC_851_875:irArts
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18336/18462] Replayed UCFormal.DualC_876_900
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18337/18462] Ran UCFormal.DualC_876_900:irArts
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18338/18462] Replayed UCFormal.DualC_901_925
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18339/18462] Ran UCFormal.DualC_901_925:irArts
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18340/18462] Replayed UCFormal.DualC_926_950
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18341/18462] Ran UCFormal.DualC_926_950:irArts
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18342/18462] Replayed UCFormal.DualC_951_975
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18343/18462] Ran UCFormal.DualC_951_975:irArts
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18344/18462] Replayed UCFormal.DualC_976_1000
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18345/18462] Ran UCFormal.DualC_976_1000:irArts
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18346/18462] Replayed UCFormal.DualC_1001_1025
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18347/18462] Ran UCFormal.DualC_1001_1025:irArts
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18348/18462] Replayed UCFormal.DualC_1026_1050
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18349/18462] Ran UCFormal.DualC_1026_1050:irArts
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18350/18462] Replayed UCFormal.DualC_1051_1075
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18351/18462] Ran UCFormal.DualC_1051_1075:irArts
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18352/18462] Replayed UCFormal.DualC_1076_1100
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18353/18462] Ran UCFormal.DualC_1076_1100:irArts
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18354/18462] Replayed UCFormal.DualC_1101_1125
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18355/18462] Ran UCFormal.DualC_1101_1125:irArts
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18356/18462] Replayed UCFormal.DualC_1126_1150
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18357/18462] Ran UCFormal.DualC_1126_1150:irArts
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18358/18462] Replayed UCFormal.DualC_1151_1175
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18359/18462] Ran UCFormal.DualC_1151_1175:irArts
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18360/18462] Replayed UCFormal.DualC_1176_1200
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18361/18462] Ran UCFormal.DualC_1176_1200:irArts
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18362/18462] Replayed UCFormal.DualC_1201_1225
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18363/18462] Ran UCFormal.DualC_1201_1225:irArts
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18364/18462] Replayed UCFormal.DualC_1226_1250
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18365/18462] Ran UCFormal.DualC_1226_1250:irArts
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18366/18462] Replayed UCFormal.DualC_1251_1275
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18367/18462] Ran UCFormal.DualC_1251_1275:irArts
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18368/18462] Replayed UCFormal.DualC_1276_1299
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18369/18462] Ran UCFormal.DualC_1276_1299:irArts
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18370/18462] Built UCFormal.Numerics (4.5s)
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18371/18462] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18372/18462] Built UCFormal.TailDef (4.7s)
+warning: UCFormal/TailDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18373/18462] Ran UCFormal.TailDef:irArts
+warning: UCFormal/TailDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18374/18462] Built UCFormal.Statements (5.2s)
+warning: UCFormal/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18375/18462] Ran UCFormal.Statements:irArts
+warning: UCFormal/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18376/18462] Built UCFormal.Ratio (5.2s)
+warning: UCFormal/Ratio.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Ratio.lean:30:0: automatically included section variable(s) unused in theorem `UCFormal.cn1_pos`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UCFormal/Ratio.lean:33:0: automatically included section variable(s) unused in theorem `UCFormal.cn2_pos`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UCFormal/Ratio.lean:38:0: automatically included section variable(s) unused in theorem `UCFormal.T_le`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UCFormal/Ratio.lean:39:54: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Ratio.lean:135:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Ratio.lean:135:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Ratio.lean:137:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/Ratio.lean:137:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18377/18462] Ran UCFormal.Ratio:irArts
+warning: UCFormal/Ratio.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18378/18462] Built UCFormal.HbBound (5.5s)
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18379/18462] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18380/18462] Built UCFormal.EntStep (5.5s)
+warning: UCFormal/EntStep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18381/18462] Ran UCFormal.EntStep:irArts
+warning: UCFormal/EntStep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18382/18462] Built UCFormal.MinKer (5.6s)
+warning: UCFormal/MinKer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/MinKer.lean:77:18: This simp argument is unused:
+  Measure.restrict_apply_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mu01]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/MinKer.lean:79:35: This simp argument is unused:
+  one_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ENNReal.toReal_one, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/MinKer.lean:79:45: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ENNReal.toReal_one, one_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18383/18462] Ran UCFormal.MinKer:irArts
+warning: UCFormal/MinKer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18384/18462] Built UCFormal.RInst1 (6.0s)
+warning: UCFormal/RInst1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18385/18462] Ran UCFormal.RInst1:irArts
+warning: UCFormal/RInst1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18386/18462] Built UCFormal.RInstN100 (6.3s)
+warning: UCFormal/RInstN100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18387/18462] Ran UCFormal.RInstN100:irArts
+warning: UCFormal/RInstN100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18388/18462] Built UCFormal.Thm46 (6.6s)
+warning: UCFormal/Thm46.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Thm46.lean:172:0: automatically included section variable(s) unused in theorem `UCFormal.avgSub_sub`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18389/18462] Ran UCFormal.Thm46:irArts
+warning: UCFormal/Thm46.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18390/18462] Built UCFormal.DualAll (7.6s)
+warning: UCFormal/DualAll.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18391/18462] Ran UCFormal.DualAll:irArts
+warning: UCFormal/DualAll.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18392/18462] Built UCFormal.K2Series (5.1s)
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18393/18462] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18394/18462] Built UCFormal.TailC (5.2s)
+warning: UCFormal/TailC.lean:44:51: Variable name `hcx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailC.lean:97:50: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailC.lean:129:51: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18396/18462] Built UCFormal.TailLog (4.9s)
+warning: UCFormal/TailLog.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18397/18462] Ran UCFormal.TailLog:irArts
+warning: UCFormal/TailLog.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18398/18462] Built UCFormal.Entropy (4.2s)
+warning: UCFormal/Entropy.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18399/18462] Ran UCFormal.Entropy:irArts
+warning: UCFormal/Entropy.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18400/18462] Built UCFormal.GreedyExist (4.4s)
+warning: UCFormal/GreedyExist.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/GreedyExist.lean:36:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/GreedyExist.lean:102:34: This simp argument is unused:
+  GoodPre
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18401/18462] Ran UCFormal.GreedyExist:irArts
+warning: UCFormal/GreedyExist.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18402/18462] Built UCFormal.Chain (4.4s)
+warning: UCFormal/Chain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18403/18462] Ran UCFormal.Chain:irArts
+warning: UCFormal/Chain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18404/18462] Built UCFormal.TailA (7.4s)
+⚠ [18406/18462] Built UCFormal.RInstN300 (13s)
+warning: UCFormal/RInstN300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18407/18462] Ran UCFormal.RInstN300:irArts
+warning: UCFormal/RInstN300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18408/18462] Built UCFormal.TailNum (4.8s)
+warning: UCFormal/TailNum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18409/18462] Ran UCFormal.TailNum:irArts
+warning: UCFormal/TailNum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18410/18462] Built UCFormal.EntropySubmod (4.8s)
+warning: UCFormal/EntropySubmod.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18411/18462] Ran UCFormal.EntropySubmod:irArts
+warning: UCFormal/EntropySubmod.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18412/18462] Built UCFormal.CondAnti (5.0s)
+warning: UCFormal/CondAnti.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18413/18462] Ran UCFormal.CondAnti:irArts
+warning: UCFormal/CondAnti.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18414/18462] Built UCFormal.CoupleDef (5.4s)
+warning: UCFormal/CoupleDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/CoupleDef.lean:81:16: Variable name `hy0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:81:30: Variable name `hy1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:86:16: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:86:30: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:184:66: This simp argument is unused:
+  Finset.erase_eq_of_notMem ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, ext, Finset.erase_insert ha, Finset.erase_insert hb, Finset.erase_eq_of_notMem hb, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:185:6: This simp argument is unused:
+  Finset.erase_eq_of_notMem hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, ext, Finset.erase_insert ha, Finset.erase_insert hb, Finset.erase_eq_of_notMem ha, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:301:77: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/CoupleDef.lean:301:86: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/CoupleDef.lean:301:77: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.sum_bool, ext, Bool.false_eq_true, ite_true, ite_false, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:301:86: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.sum_bool, ext, Bool.false_eq_true, ite_true, ite_false, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:305:68: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:305:82: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18415/18462] Ran UCFormal.CoupleDef:irArts
+warning: UCFormal/CoupleDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18416/18462] Built UCFormal.Inst (17s)
+warning: UCFormal/Inst.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Inst.lean:16:12: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:17:11: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:18:11: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:19:11: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:33:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:34:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:37:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:33:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:34:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:37:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:63:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:64:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:65:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:66:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:63:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:64:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:65:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:66:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:98:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:99:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:100:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:101:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:98:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:99:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:100:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:101:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:133:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:134:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:135:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:136:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:133:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:134:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:135:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:136:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18417/18462] Ran UCFormal.Inst:irArts
+warning: UCFormal/Inst.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18418/18462] Built UCFormal.F42Bdry (7.8s)
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18419/18462] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18420/18462] Built UCFormal.Thm46Ent (4.0s)
+warning: UCFormal/Thm46Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18421/18462] Ran UCFormal.Thm46Ent:irArts
+warning: UCFormal/Thm46Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18422/18462] Built UCFormal.TailB (4.8s)
+warning: UCFormal/TailB.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/TailB.lean:51:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/TailB.lean:55:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/TailB.lean:55:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/TailB.lean:59:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/TailB.lean:59:57: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/TailB.lean:199:6: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailB.lean:199:8: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailB.lean:206:49: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18423/18462] Ran UCFormal.TailB:irArts
+warning: UCFormal/TailB.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18424/18462] Built UCFormal.SingleEnt (4.7s)
+warning: UCFormal/SingleEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18425/18462] Ran UCFormal.SingleEnt:irArts
+warning: UCFormal/SingleEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18426/18462] Built UCFormal.UniChain (4.4s)
+warning: UCFormal/UniChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/UniChain.lean:145:18: This simp argument is unused:
+  Finset.erase_eq_of_notMem h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ext, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/UniChain.lean:157:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/UniChain.lean:255:49: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18427/18462] Ran UCFormal.UniChain:irArts
+warning: UCFormal/UniChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18428/18462] Built UCFormal.Loewner (4.6s)
+warning: UCFormal/Loewner.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Loewner.lean:91:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Loewner.lean:91:42: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/Loewner.lean:91:13: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true, if_false, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:91:42: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.true_eq_false, if_true, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:91:52: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.true_eq_false, if_true, if_false, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:91:62: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.true_eq_false, if_true, if_false, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:96:16: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Loewner.lean:96:30: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18429/18462] Ran UCFormal.Loewner:irArts
+warning: UCFormal/Loewner.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18430/18462] Built UCFormal.OrdAvg (5.1s)
+warning: UCFormal/OrdAvg.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18431/18462] Ran UCFormal.OrdAvg:irArts
+warning: UCFormal/OrdAvg.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18432/18462] Built UCFormal.Assembly (3.9s)
+warning: UCFormal/Assembly.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18433/18462] Ran UCFormal.Assembly:irArts
+warning: UCFormal/Assembly.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18434/18462] Built UCFormal.ZChain (4.9s)
+warning: UCFormal/ZChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ZChain.lean:65:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/ZChain.lean:66:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/ZChain.lean:83:68: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ext, Finset.mem_union]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/ZChain.lean:83:94: Unused tactic linter: there are no goals left for `try tauto`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/ZChain.lean:89:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:85:55: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/ZChain.lean:95:40: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:97:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:162:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/ZChain.lean:252:40: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:262:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:300:39: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:306:19: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:316:39: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:322:19: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:269:5: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/ZChain.lean:269:19: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/ZChain.lean:346:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/ZChain.lean:351:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18435/18462] Ran UCFormal.ZChain:irArts
+warning: UCFormal/ZChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18436/18462] Built UCFormal.Lift (6.7s)
+warning: UCFormal/Lift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Lift.lean:114:46: This simp argument is unused:
+  ← Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, Finset.sum_sub_distrib, d.hπ1, one_mul, mul_comm (d.pw _) c]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Lift.lean:114:64: This simp argument is unused:
+  d.hπ1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul, one_mul, mul_comm (d.pw _) c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Lift.lean:114:71: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul, d.hπ1, mul_comm (d.pw _) c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18437/18462] Ran UCFormal.Lift:irArts
+warning: UCFormal/Lift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18438/18462] Built UCFormal.TailG (9.2s)
+warning: UCFormal/TailG.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/TailG.lean:53:13: This simp argument is unused:
+  Fm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:80: This simp argument is unused:
+  yT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:84: This simp argument is unused:
+  cyT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:104: This simp argument is unused:
+  Cb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:142: This simp argument is unused:
+  tB1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:147: This simp argument is unused:
+  tB2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:80: This simp argument is unused:
+  yT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:84: This simp argument is unused:
+  cyT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:147: This simp argument is unused:
+  tB2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:97:80: This simp argument is unused:
+  yT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:97:84: This simp argument is unused:
+  cyT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:97:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:121:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:145:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:169:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:193:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:217:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:241:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18439/18462] Ran UCFormal.TailG:irArts
+warning: UCFormal/TailG.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18440/18462] Built UCFormal.Thm42Ent (5.7s)
+warning: UCFormal/Thm42Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Thm42Ent.lean:35:19: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18441/18462] Ran UCFormal.Thm42Ent:irArts
+warning: UCFormal/Thm42Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18442/18462] Built UCFormal.TailCert (10s)
+warning: UCFormal/TailCert.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18443/18462] Ran UCFormal.TailCert:irArts
+warning: UCFormal/TailCert.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18444/18462] Built UCFormal.ChainLift (11s)
+warning: UCFormal/ChainLift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18445/18462] Ran UCFormal.ChainLift:irArts
+warning: UCFormal/ChainLift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18446/18462] Built UCFormal.SumsEnt (15s)
+warning: UCFormal/SumsEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/SumsEnt.lean:88:22: Variable name `hF42` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF42
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18447/18462] Ran UCFormal.SumsEnt:irArts
+warning: UCFormal/SumsEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18448/18462] Built UCFormal.Fibre (16s)
+warning: UCFormal/Fibre.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18449/18462] Ran UCFormal.Fibre:irArts
+warning: UCFormal/Fibre.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18450/18462] Built UCFormal.Thm47 (40s)
+warning: UCFormal/Thm47.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18451/18462] Ran UCFormal.Thm47:irArts
+warning: UCFormal/Thm47.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18452/18462] Built UCFormal.Assembly2 (25s)
+warning: UCFormal/Assembly2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Assembly2.lean:26:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: UCFormal/Assembly2.lean:56:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Assembly2.lean:56:31: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Assembly2.lean:39:28: Variable name `hF42` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF42
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18453/18462] Ran UCFormal.Assembly2:irArts
+warning: UCFormal/Assembly2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18454/18462] Built UCFormal.Skeleton (13s)
+warning: UCFormal/Skeleton.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Skeleton.lean:49:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18455/18462] Ran UCFormal.Skeleton:irArts
+warning: UCFormal/Skeleton.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18456/18462] Built UCFormal.DualFinal (28s)
+warning: UCFormal/DualFinal.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18457/18462] Ran UCFormal.DualFinal:irArts
+warning: UCFormal/DualFinal.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18458/18462] Built UCFormal.RInstN1299 (280s)
+warning: UCFormal/RInstN1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18459/18462] Ran UCFormal.RInstN1299:irArts
+warning: UCFormal/RInstN1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18460/18462] Built UCFormal (4.4s)
+Build completed successfully (18462 jobs).
+⚠ [18250/18462] Replayed UCFormal.Statements
+warning: UCFormal/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18462] Ran UCFormal.Statements:irArts
+warning: UCFormal/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18462] Replayed UCFormal.Thm46
+warning: UCFormal/Thm46.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Thm46.lean:172:0: automatically included section variable(s) unused in theorem `UCFormal.avgSub_sub`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18253/18462] Ran UCFormal.Thm46:irArts
+warning: UCFormal/Thm46.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18462] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18255/18462] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18462] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18462] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18462] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18462] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18462] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18462] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18462] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18462] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18462] Replayed UCFormal.Inst
+warning: UCFormal/Inst.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Inst.lean:16:12: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:17:11: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:18:11: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:19:11: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Inst.lean:33:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:34:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:37:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:33:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:34:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:37:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:63:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:64:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:65:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:66:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:63:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:64:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:65:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:66:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:98:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:99:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:100:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:101:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:98:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:99:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:100:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:101:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:133:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:134:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:135:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:136:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: UCFormal/Inst.lean:133:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:134:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:135:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/Inst.lean:136:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18265/18462] Ran UCFormal.Inst:irArts
+warning: UCFormal/Inst.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18462] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18462] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18462] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18462] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18462] Replayed UCFormal.RInst1
+warning: UCFormal/RInst1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18462] Ran UCFormal.RInst1:irArts
+warning: UCFormal/RInst1.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18462] Replayed UCFormal.RInstN100
+warning: UCFormal/RInstN100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18462] Ran UCFormal.RInstN100:irArts
+warning: UCFormal/RInstN100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18462] Replayed UCFormal.RInstN300
+warning: UCFormal/RInstN300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18462] Ran UCFormal.RInstN300:irArts
+warning: UCFormal/RInstN300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18462] Replayed UCFormal.RInstN1299
+warning: UCFormal/RInstN1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18462] Ran UCFormal.RInstN1299:irArts
+warning: UCFormal/RInstN1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18462] Replayed UCFormal.Entropy
+warning: UCFormal/Entropy.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18462] Ran UCFormal.Entropy:irArts
+warning: UCFormal/Entropy.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18462] Replayed UCFormal.Ratio
+warning: UCFormal/Ratio.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Ratio.lean:30:0: automatically included section variable(s) unused in theorem `UCFormal.cn1_pos`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UCFormal/Ratio.lean:33:0: automatically included section variable(s) unused in theorem `UCFormal.cn2_pos`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UCFormal/Ratio.lean:38:0: automatically included section variable(s) unused in theorem `UCFormal.T_le`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: UCFormal/Ratio.lean:39:54: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Ratio.lean:135:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Ratio.lean:135:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Ratio.lean:137:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/Ratio.lean:137:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18281/18462] Ran UCFormal.Ratio:irArts
+warning: UCFormal/Ratio.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18462] Replayed UCFormal.EntropySubmod
+warning: UCFormal/EntropySubmod.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18462] Ran UCFormal.EntropySubmod:irArts
+warning: UCFormal/EntropySubmod.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18462] Replayed UCFormal.Chain
+warning: UCFormal/Chain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18462] Ran UCFormal.Chain:irArts
+warning: UCFormal/Chain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18462] Replayed UCFormal.Thm46Ent
+warning: UCFormal/Thm46Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18462] Ran UCFormal.Thm46Ent:irArts
+warning: UCFormal/Thm46Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18462] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18462] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18462] Replayed UCFormal.GreedyExist
+warning: UCFormal/GreedyExist.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/GreedyExist.lean:36:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/GreedyExist.lean:102:34: This simp argument is unused:
+  GoodPre
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18291/18462] Ran UCFormal.GreedyExist:irArts
+warning: UCFormal/GreedyExist.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18462] Replayed UCFormal.CondAnti
+warning: UCFormal/CondAnti.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18462] Ran UCFormal.CondAnti:irArts
+warning: UCFormal/CondAnti.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18462] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18462] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18462] Replayed UCFormal.SingleEnt
+warning: UCFormal/SingleEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18462] Ran UCFormal.SingleEnt:irArts
+warning: UCFormal/SingleEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18298/18462] Replayed UCFormal.MinKer
+warning: UCFormal/MinKer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/MinKer.lean:77:18: This simp argument is unused:
+  Measure.restrict_apply_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mu01]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/MinKer.lean:79:35: This simp argument is unused:
+  one_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ENNReal.toReal_one, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/MinKer.lean:79:45: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ENNReal.toReal_one, one_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18299/18462] Ran UCFormal.MinKer:irArts
+warning: UCFormal/MinKer.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18300/18462] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18301/18462] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18302/18462] Replayed UCFormal.CoupleDef
+warning: UCFormal/CoupleDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/CoupleDef.lean:81:16: Variable name `hy0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:81:30: Variable name `hy1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:86:16: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:86:30: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:184:66: This simp argument is unused:
+  Finset.erase_eq_of_notMem ha
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, ext, Finset.erase_insert ha, Finset.erase_insert hb, Finset.erase_eq_of_notMem hb, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:185:6: This simp argument is unused:
+  Finset.erase_eq_of_notMem hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [W, ext, Finset.erase_insert ha, Finset.erase_insert hb, Finset.erase_eq_of_notMem ha, ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:301:77: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/CoupleDef.lean:301:86: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/CoupleDef.lean:301:77: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.sum_bool, ext, Bool.false_eq_true, ite_true, ite_false, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:301:86: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.sum_bool, ext, Bool.false_eq_true, ite_true, ite_false, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/CoupleDef.lean:305:68: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/CoupleDef.lean:305:82: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18303/18462] Ran UCFormal.CoupleDef:irArts
+warning: UCFormal/CoupleDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18304/18462] Replayed UCFormal.Loewner
+warning: UCFormal/Loewner.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Loewner.lean:91:33: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Loewner.lean:91:42: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/Loewner.lean:91:13: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true, if_false, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:91:42: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.true_eq_false, if_true, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:91:52: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.true_eq_false, if_true, if_false, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:91:62: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.true_eq_false, if_true, if_false, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Loewner.lean:96:16: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/Loewner.lean:96:30: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18305/18462] Ran UCFormal.Loewner:irArts
+warning: UCFormal/Loewner.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18306/18462] Replayed UCFormal.EntStep
+warning: UCFormal/EntStep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18307/18462] Ran UCFormal.EntStep:irArts
+warning: UCFormal/EntStep.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18308/18462] Replayed UCFormal.UniChain
+warning: UCFormal/UniChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/UniChain.lean:145:18: This simp argument is unused:
+  Finset.erase_eq_of_notMem h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ext, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/UniChain.lean:157:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/UniChain.lean:255:49: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18309/18462] Ran UCFormal.UniChain:irArts
+warning: UCFormal/UniChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18310/18462] Replayed UCFormal.ZChain
+warning: UCFormal/ZChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ZChain.lean:65:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/ZChain.lean:66:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/ZChain.lean:83:68: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ext, Finset.mem_union]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/ZChain.lean:83:94: Unused tactic linter: there are no goals left for `try tauto`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/ZChain.lean:89:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:85:55: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/ZChain.lean:95:40: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:97:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:162:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/ZChain.lean:252:40: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:262:20: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:300:39: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:306:19: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:316:39: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: UCFormal/ZChain.lean:322:19: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/ZChain.lean:269:5: Variable name `hθ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/ZChain.lean:269:19: Variable name `hθ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/ZChain.lean:346:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/ZChain.lean:351:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18311/18462] Ran UCFormal.ZChain:irArts
+warning: UCFormal/ZChain.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18312/18462] Replayed UCFormal.Thm42Ent
+warning: UCFormal/Thm42Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Thm42Ent.lean:35:19: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18313/18462] Ran UCFormal.Thm42Ent:irArts
+warning: UCFormal/Thm42Ent.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18314/18462] Replayed UCFormal.Lift
+warning: UCFormal/Lift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Lift.lean:114:46: This simp argument is unused:
+  ← Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, Finset.sum_sub_distrib, d.hπ1, one_mul, mul_comm (d.pw _) c]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Lift.lean:114:64: This simp argument is unused:
+  d.hπ1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul, one_mul, mul_comm (d.pw _) c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/Lift.lean:114:71: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, Finset.sum_sub_distrib, ← Finset.sum_mul, d.hπ1, mul_comm (d.pw _) c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18315/18462] Ran UCFormal.Lift:irArts
+warning: UCFormal/Lift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18316/18462] Replayed UCFormal.Assembly
+warning: UCFormal/Assembly.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18317/18462] Ran UCFormal.Assembly:irArts
+warning: UCFormal/Assembly.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18318/18462] Replayed UCFormal.ChainLift
+warning: UCFormal/ChainLift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18319/18462] Ran UCFormal.ChainLift:irArts
+warning: UCFormal/ChainLift.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18320/18462] Replayed UCFormal.OrdAvg
+warning: UCFormal/OrdAvg.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18321/18462] Ran UCFormal.OrdAvg:irArts
+warning: UCFormal/OrdAvg.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18322/18462] Replayed UCFormal.SumsEnt
+warning: UCFormal/SumsEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/SumsEnt.lean:88:22: Variable name `hF42` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF42
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18323/18462] Ran UCFormal.SumsEnt:irArts
+warning: UCFormal/SumsEnt.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18324/18462] Replayed UCFormal.Fibre
+warning: UCFormal/Fibre.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18325/18462] Ran UCFormal.Fibre:irArts
+warning: UCFormal/Fibre.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18326/18462] Replayed UCFormal.Thm47
+warning: UCFormal/Thm47.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18327/18462] Ran UCFormal.Thm47:irArts
+warning: UCFormal/Thm47.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18328/18462] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18329/18462] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18330/18462] Replayed UCFormal.Assembly2
+warning: UCFormal/Assembly2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Assembly2.lean:26:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: UCFormal/Assembly2.lean:56:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Assembly2.lean:56:31: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/Assembly2.lean:39:28: Variable name `hF42` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF42
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18331/18462] Ran UCFormal.Assembly2:irArts
+warning: UCFormal/Assembly2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18332/18462] Replayed UCFormal.Skeleton
+warning: UCFormal/Skeleton.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Skeleton.lean:49:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18333/18462] Ran UCFormal.Skeleton:irArts
+warning: UCFormal/Skeleton.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18334/18462] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18335/18462] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18336/18462] Replayed UCFormal.TailLog
+warning: UCFormal/TailLog.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18337/18462] Ran UCFormal.TailLog:irArts
+warning: UCFormal/TailLog.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18338/18462] Replayed UCFormal.TailNum
+warning: UCFormal/TailNum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18339/18462] Ran UCFormal.TailNum:irArts
+warning: UCFormal/TailNum.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18340/18462] Replayed UCFormal.TailDef
+warning: UCFormal/TailDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18341/18462] Ran UCFormal.TailDef:irArts
+warning: UCFormal/TailDef.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18344/18462] Replayed UCFormal.TailB
+warning: UCFormal/TailB.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/TailB.lean:51:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/TailB.lean:55:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/TailB.lean:55:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/TailB.lean:59:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/TailB.lean:59:57: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/TailB.lean:199:6: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailB.lean:199:8: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailB.lean:206:49: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18345/18462] Ran UCFormal.TailB:irArts
+warning: UCFormal/TailB.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18346/18462] Replayed UCFormal.TailC
+warning: UCFormal/TailC.lean:44:51: Variable name `hcx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailC.lean:97:50: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/TailC.lean:129:51: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18348/18462] Replayed UCFormal.TailG
+warning: UCFormal/TailG.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/TailG.lean:53:13: This simp argument is unused:
+  Fm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:80: This simp argument is unused:
+  yT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:84: This simp argument is unused:
+  cyT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:104: This simp argument is unused:
+  Cb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:142: This simp argument is unused:
+  tB1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:147: This simp argument is unused:
+  tB2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:53:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:80: This simp argument is unused:
+  yT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:84: This simp argument is unused:
+  cyT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:147: This simp argument is unused:
+  tB2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:74:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:97:80: This simp argument is unused:
+  yT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, cyT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:97:84: This simp argument is unused:
+  cyT
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, Mc, kap, capB, Cb, αA, αB,
+    c42R, t0R, csR, chiR, LR, tB1, tB2, tA]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:97:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:121:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:145:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:169:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:193:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:217:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/TailG.lean:241:152: This simp argument is unused:
+  tA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fm, Lam, Finset.sum_range_succ, Finset.sum_range_zero, nuT, chatT, yT, cyT, Mc, kap, capB, Cb, αA,
+    αB, c42R, t0R, csR, chiR, LR, tB1, tB2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18349/18462] Ran UCFormal.TailG:irArts
+warning: UCFormal/TailG.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18350/18462] Replayed UCFormal.TailCert
+warning: UCFormal/TailCert.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18351/18462] Ran UCFormal.TailCert:irArts
+warning: UCFormal/TailCert.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18352/18462] Replayed UCFormal.DualC_1_25
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18353/18462] Ran UCFormal.DualC_1_25:irArts
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18354/18462] Replayed UCFormal.DualC_26_50
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18355/18462] Ran UCFormal.DualC_26_50:irArts
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18356/18462] Replayed UCFormal.DualC_51_75
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18357/18462] Ran UCFormal.DualC_51_75:irArts
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18358/18462] Replayed UCFormal.DualC_76_100
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18359/18462] Ran UCFormal.DualC_76_100:irArts
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18360/18462] Replayed UCFormal.DualC_101_125
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18361/18462] Ran UCFormal.DualC_101_125:irArts
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18362/18462] Replayed UCFormal.DualC_126_150
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18363/18462] Ran UCFormal.DualC_126_150:irArts
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18364/18462] Replayed UCFormal.DualC_151_175
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18365/18462] Ran UCFormal.DualC_151_175:irArts
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18366/18462] Replayed UCFormal.DualC_176_200
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18367/18462] Ran UCFormal.DualC_176_200:irArts
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18368/18462] Replayed UCFormal.DualC_201_225
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18369/18462] Ran UCFormal.DualC_201_225:irArts
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18370/18462] Replayed UCFormal.DualC_226_250
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18371/18462] Ran UCFormal.DualC_226_250:irArts
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18372/18462] Replayed UCFormal.DualC_251_275
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18373/18462] Ran UCFormal.DualC_251_275:irArts
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18374/18462] Replayed UCFormal.DualC_276_300
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18375/18462] Ran UCFormal.DualC_276_300:irArts
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18376/18462] Replayed UCFormal.DualC_301_325
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18377/18462] Ran UCFormal.DualC_301_325:irArts
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18378/18462] Replayed UCFormal.DualC_326_350
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18379/18462] Ran UCFormal.DualC_326_350:irArts
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18380/18462] Replayed UCFormal.DualC_351_375
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18381/18462] Ran UCFormal.DualC_351_375:irArts
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18382/18462] Replayed UCFormal.DualC_376_400
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18383/18462] Ran UCFormal.DualC_376_400:irArts
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18384/18462] Replayed UCFormal.DualC_401_425
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18385/18462] Ran UCFormal.DualC_401_425:irArts
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18386/18462] Replayed UCFormal.DualC_426_450
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18387/18462] Ran UCFormal.DualC_426_450:irArts
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18388/18462] Replayed UCFormal.DualC_451_475
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18389/18462] Ran UCFormal.DualC_451_475:irArts
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18390/18462] Replayed UCFormal.DualC_476_500
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18391/18462] Ran UCFormal.DualC_476_500:irArts
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18392/18462] Replayed UCFormal.DualC_501_525
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18393/18462] Ran UCFormal.DualC_501_525:irArts
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18394/18462] Replayed UCFormal.DualC_526_550
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18395/18462] Ran UCFormal.DualC_526_550:irArts
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18396/18462] Replayed UCFormal.DualC_551_575
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18397/18462] Ran UCFormal.DualC_551_575:irArts
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18398/18462] Replayed UCFormal.DualC_576_600
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18399/18462] Ran UCFormal.DualC_576_600:irArts
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18400/18462] Replayed UCFormal.DualC_601_625
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18401/18462] Ran UCFormal.DualC_601_625:irArts
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18402/18462] Replayed UCFormal.DualC_626_650
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18403/18462] Ran UCFormal.DualC_626_650:irArts
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18404/18462] Replayed UCFormal.DualC_651_675
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18405/18462] Ran UCFormal.DualC_651_675:irArts
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18406/18462] Replayed UCFormal.DualC_676_700
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18407/18462] Ran UCFormal.DualC_676_700:irArts
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18408/18462] Replayed UCFormal.DualC_701_725
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18409/18462] Ran UCFormal.DualC_701_725:irArts
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18410/18462] Replayed UCFormal.DualC_726_750
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18411/18462] Ran UCFormal.DualC_726_750:irArts
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18412/18462] Replayed UCFormal.DualC_751_775
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18413/18462] Ran UCFormal.DualC_751_775:irArts
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18414/18462] Replayed UCFormal.DualC_776_800
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18415/18462] Ran UCFormal.DualC_776_800:irArts
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18416/18462] Replayed UCFormal.DualC_801_825
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18417/18462] Ran UCFormal.DualC_801_825:irArts
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18418/18462] Replayed UCFormal.DualC_826_850
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18419/18462] Ran UCFormal.DualC_826_850:irArts
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18420/18462] Replayed UCFormal.DualC_851_875
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18421/18462] Ran UCFormal.DualC_851_875:irArts
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18422/18462] Replayed UCFormal.DualC_876_900
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18423/18462] Ran UCFormal.DualC_876_900:irArts
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18424/18462] Replayed UCFormal.DualC_901_925
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18425/18462] Ran UCFormal.DualC_901_925:irArts
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18426/18462] Replayed UCFormal.DualC_926_950
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18427/18462] Ran UCFormal.DualC_926_950:irArts
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18428/18462] Replayed UCFormal.DualC_951_975
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18429/18462] Ran UCFormal.DualC_951_975:irArts
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18430/18462] Replayed UCFormal.DualC_976_1000
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18431/18462] Ran UCFormal.DualC_976_1000:irArts
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18432/18462] Replayed UCFormal.DualC_1001_1025
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18433/18462] Ran UCFormal.DualC_1001_1025:irArts
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18434/18462] Replayed UCFormal.DualC_1026_1050
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18435/18462] Ran UCFormal.DualC_1026_1050:irArts
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18436/18462] Replayed UCFormal.DualC_1051_1075
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18437/18462] Ran UCFormal.DualC_1051_1075:irArts
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18438/18462] Replayed UCFormal.DualC_1076_1100
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18439/18462] Ran UCFormal.DualC_1076_1100:irArts
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18440/18462] Replayed UCFormal.DualC_1101_1125
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18441/18462] Ran UCFormal.DualC_1101_1125:irArts
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18442/18462] Replayed UCFormal.DualC_1126_1150
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18443/18462] Ran UCFormal.DualC_1126_1150:irArts
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18444/18462] Replayed UCFormal.DualC_1151_1175
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18445/18462] Ran UCFormal.DualC_1151_1175:irArts
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18446/18462] Replayed UCFormal.DualC_1176_1200
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18447/18462] Ran UCFormal.DualC_1176_1200:irArts
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18448/18462] Replayed UCFormal.DualC_1201_1225
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18449/18462] Ran UCFormal.DualC_1201_1225:irArts
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18450/18462] Replayed UCFormal.DualC_1226_1250
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18451/18462] Ran UCFormal.DualC_1226_1250:irArts
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18452/18462] Replayed UCFormal.DualC_1251_1275
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18453/18462] Ran UCFormal.DualC_1251_1275:irArts
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18454/18462] Replayed UCFormal.DualC_1276_1299
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18455/18462] Ran UCFormal.DualC_1276_1299:irArts
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18456/18462] Replayed UCFormal.DualAll
+warning: UCFormal/DualAll.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18457/18462] Ran UCFormal.DualAll:irArts
+warning: UCFormal/DualAll.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18458/18462] Replayed UCFormal.DualFinal
+warning: UCFormal/DualFinal.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18459/18462] Ran UCFormal.DualFinal:irArts
+warning: UCFormal/DualFinal.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18462 jobs).

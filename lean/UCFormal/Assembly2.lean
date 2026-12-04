@@ -17,7 +17,7 @@ namespace UCFormal
 
 variable {n : ℕ}
 
-/-! ### sub-lemmas still to be proved (explicit statements) -/
+/-! ### sub-lemmas (explicit statements; all proved, here or in the files named below) -/
 
 /-- Existence of a threshold-greedy universe (finite argmax recursion); proved in `GreedyExist.lean`.
 (`0 < n` is needed so that a sequence `j : ℕ → Fin n` exists at all.) -/

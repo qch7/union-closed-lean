@@ -172,7 +172,7 @@ theorem coupling_bits (hF : F.Nonempty) (hU : UnionClosed F) {θ : ℝ} (hθ0 : 
         rw [hb_eq]; field_simp
     _ ≤ Real.log F.card := h
 
-/-- **Theorem 42 (entropy version).**  Assuming Lemma L1.4 (`F42Nonneg`, checked outside Lean by Arb). -/
+/-- **Theorem 42 (entropy version).**  Assuming Lemma L1.4 (`F42Nonneg`, proved as `FC.F42Nonneg_proof` in `F42Final.lean`). -/
 theorem thm42_core (hF42 : F42Nonneg) (hF : F.Nonempty) (hU : UnionClosed F)
     (hj : Set.InjOn j (Finset.range n : Set ℕ)) :
     par.c42 * jointEnt F Finset.univ ≤

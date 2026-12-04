@@ -38,7 +38,7 @@ import UCFormal.RInstN1299
 #print axioms UCFormal.noFeas_8
 
 #print axioms UCFormal.noFeasible_of_dual
-#print axioms UCFormal.thm48_of_numerics   -- expected to show sorryAx (exists_feasible is a sorry)
+#print axioms UCFormal.thm48_of_numerics
 
 #print axioms UCFormal.QCert.go_sound
 #print axioms UCFormal.ok_sound
@@ -110,6 +110,7 @@ import UCFormal.RInstN1299
 #print axioms UCFormal.dualCerts_all
 #print axioms UCFormal.thm48_of_arb
 
--- F42 boundary zones B1-B3 (interior [1e-4,1-1e-4]^2 still left to Arb)
+-- F42 boundary zones B1-B3 (the interior is covered by the kernel checks F42Run_* / F42Final)
+-- `UCFormal.thm48` itself is audited at the end of `Thm48.lean` (it needs the heavy *Run_* modules)
 #print axioms UCFormal.F42_symm
 #print axioms UCFormal.F42_bdry
