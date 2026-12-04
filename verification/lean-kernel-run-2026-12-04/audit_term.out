@@ -1,0 +1,7 @@
+'indep_thm48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.thm48' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.thm48_of_arb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.thm48_of_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.FC.F42Nonneg_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.PCC.interior_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UCFormal.PCC.pointwise_of_interior' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,34 @@
+lean/UCFormal/Assembly.lean:17:PROVED here (no sorry): nonnegativity of `h_k, q_k, r_k, B`; `delta`; `nwf` (via `thm46_entropy`); `chi`.
+lean/UCFormal/Assembly.lean:18:Stated with `sorry` (each is a separate task, Blueprint reference in the docstring):
+lean/UCFormal/Chain.lean:10:No `sorry` in this file.
+lean/UCFormal/ChainLift.lean:14:No `sorry`.
+lean/UCFormal/Check.lean:23:`propext`, `Classical.choice`, `Quot.sound` (no `sorryAx`, no `Lean.ofReduceBool`). -/
+lean/UCFormal/Check.lean:41:#print axioms UCFormal.thm48_of_numerics   -- expected to show sorryAx (exists_feasible is a sorry)
+lean/UCFormal/Check.lean:67:-- ordering average / sums / Theorem 47 (new): no sorry expected
+lean/UCFormal/CondAnti.lean:10:`S ↦ g(S,e)` is antitone, so `(k+1) Σ_{C(T\e,k+1)} ≤ (|T|-1-k) Σ_{C(T\e,k)}` (via `sum_pairs`).  No `sorry`.
+lean/UCFormal/CoupleDef.lean:13:No `sorry`.
+lean/UCFormal/DualFinal.lean:12:What remains of `DualCerts` is exactly the tail `N ≥ 1300` (`DualCertsTail`).   No `sorry`.
+lean/UCFormal/Dual.lean:10:This file contains NO `sorry`.
+lean/UCFormal/DualProof.lean:6:No `sorry` in this file.
+lean/UCFormal/EntropySubmod.lean:9:No `sorry` in this file.
+lean/UCFormal/EntStep.lean:9:No `sorry`.
+lean/UCFormal/Fibre.lean:11:    `Σ_a π_S(a) · H(fib a; P) = H(F; P) − H(F; S)`.   No `sorry`.
+lean/UCFormal/GreedyExist.lean:9:marginal gain `> δ` (the stopping rule).  No `sorry`.
+lean/UCFormal/HbBound.lean:8:`log((1+x)/(1-x)) = 2 Σ x^(2k+1)/(2k+1)` with an explicit geometric tail bound.  No `sorry`.
+lean/UCFormal/Lift.lean:12:`Es = λ Σ pw pw R_0 + (1-λ) Σ Wt R_θ - H`.   No `sorry`.
+lean/UCFormal/Loewner.lean:12:No `sorry`.
+lean/UCFormal/OrdAvg.lean:13:Also: extension of partial orderings (`extend_to`).   No `sorry`.
+lean/UCFormal/ReflectFast.lean:14:`ok2_sound : C.Ok2 N → (C.ofQ N).Valid`.  No `sorry`.
+lean/UCFormal/ReflectSound.lean:6:No `sorry` in this file.
+lean/UCFormal/SingleEnt.lean:17:No `sorry`.
+lean/UCFormal/Skeleton.lean:11:PROVED in Lean (no `sorry` in this file): weak duality (`infeasible_of_cert`), the reduction
+lean/UCFormal/Skeleton.lean:15:  * `exists_feasible`  -- assembled in `Assembly.lean` from six explicit sub-lemmas that are still `sorry`
+lean/UCFormal/Statements.lean:8:as `sorry` on purpose until the intermediate theorems are formalised.
+lean/UCFormal/SumsEnt.lean:11:and Jensen for `max(·-H_c,0)` give `sumA`, `sumB`.   No `sorry`.
+lean/UCFormal/TailCert.lean:14:No `sorry`.
+lean/UCFormal/TailLog.lean:9:Individual numerical instances are produced by `norm_num [Finset.sum_range_succ]` (see `TailNum.lean`).  No `sorry`.
+lean/UCFormal/Thm42Ent.lean:17:`∬K₂ dJ_θ ≤ ∬K₂ d(μ⊗μ)` (Lemmas L1.1 + L1.2), and `F_42 ≥ 0`.   No `sorry`.
+lean/UCFormal/Thm46Ent.lean:13:No `sorry`.
+lean/UCFormal/Thm47.lean:12:Averaging over `S ∈ C(T',k)` gives `thm47_entropy`.   No `sorry`.
+lean/UCFormal/UniChain.lean:8:# one-step entropy increment `Σ_a π(a) h(x(a))`.   No `sorry`.
+lean/UCFormal/ZChain.lean:12:No `sorry`.

@@ -19,20 +19,30 @@ least a `0.38318` fraction of the sets. The final theorem is `UCFormal.thm48 : T
 |---|---|---|
 | Statement and reduction `F42Nonneg → PointwiseCerts → Thm48Claim` | `Statements`, `Thm46`, `Thm47`, `Assembly*`, … | proved, standard axioms only |
 | Finite-`N` dual certificates (`N ≤ 1299`) and analytic tail (`N ≥ 1300`) | `DualC_*`, `DualAll`, `Tail*`, `DualFinal` | proved, standard axioms only |
-| `F42Nonneg` (interval-arithmetic kernel checks) | `F42Comp`, `F42Sound*`, `F42Run_*`, `F42Final` | soundness proved; **77 kernel-check files pending a full run** |
+| `F42Nonneg` (interval-arithmetic kernel checks) | `F42Comp`, `F42Sound*`, `F42Run_*`, `F42Final` | proved, standard axioms only (`FC.F42Nonneg_proof`) |
 | `PointwiseCerts`: PSD part | `PcPsd`, `PcPsdCheck` | proved, standard axioms only |
-| `PointwiseCerts`: interior cells | `PcComp`, `PcSound*`, `PcReduce*`, `PcSplit`, `PcRun_*`, `PcFinal` | soundness proved; **95 kernel-check files pending a full run** |
+| `PointwiseCerts`: interior cells | `PcComp`, `PcSound*`, `PcReduce*`, `PcSplit`, `PcRun_*`, `PcFinal` | proved, standard axioms only (`PCC.interior_all`) |
 | `PointwiseCerts`: boundary cells and assembly | `PbComp`, `PbSound*`, `PbRun_*`, `PbAll`, `PbFinal` | proved, standard axioms only (`pointwise_of_interior`) |
-| Final theorem | `Thm48` | waits for the two pending runs above |
+| Final theorem | `Thm48` | **proved, standard axioms only (`UCFormal.thm48`)** |
 
 "Standard axioms" means `#print axioms` reports exactly `propext`, `Classical.choice`, `Quot.sound`: no `sorry`,
 no `native_decide` (all large computations use `decide +kernel`, i.e. they are checked by the Lean kernel).
 
-The theorem counts as machine-checked only once `lean/scripts/run_thm48_server.sh` finishes with
-`DONE: UCFormal.thm48 is kernel-checked` and the axiom audit shows the three standard axioms.
+**Full kernel check.** On 2026-12-04 the whole development, including all 259 heavy kernel-check files, was built
+from a fresh checkout of commit `91b788f0`. The run used an independent axiom audit that restates the theorem without
+the repository's own definitions, and the result was
+`'UCFormal.thm48' depends on axioms: [propext, Classical.choice, Quot.sound]`.
+The setup, timings, audit files and outputs are in
+[`verification/lean-kernel-run-2026-12-04/`](verification/lean-kernel-run-2026-12-04/README.md). No `.lean` file has
+changed since that commit.
 
 What the kernel check does **not** cover: that the definitions in `lean/UCFormal/Statements.lean`
 (`UnionClosed`, `freq`, `Thm48Claim`) say what is intended. They are short and meant to be read by a human.
+
+Some comments and docstrings predate the completed proof and are out of date. `Statements.lean`, for example, still
+says the claim is "NOT proved" and "left as `sorry`", and parts of `Assembly.lean` and `Check.lean` mention `sorry`s
+that no longer exist. `#print axioms` is authoritative. These comments were deliberately left untouched: editing any
+`.lean` file changes the module hashes, so every dependent kernel check would have to be run again.
 
 ## Repository layout
 
@@ -47,7 +57,8 @@ generators/      Python scripts that write the generated Lean files (bit-exact m
   pc_proto/      PcData, PcPsdData, PcRun_*, PcTree, PcFinal
   pb_proto/      PbRun_*, PbTree, PbAll
 certificates/    numerical certificate data (cp19_clean_certs_0383180.npz) and the script that produced it
-verification/    independent checks outside Lean (Arb / python-flint ball arithmetic, exact rationals)
+verification/    independent checks outside Lean (Arb / python-flint ball arithmetic, exact rationals),
+                 plus the record of the full Lean kernel check (lean-kernel-run-2026-12-04/)
 docs/            proof blueprint, proofs of Theorems 46/47, formalization log, audit notes (in Chinese)
 archive/         research history: exploratory experiments, prototypes, drafts (not maintained)
 ```
@@ -70,17 +81,35 @@ JOBS=2 scripts/run_pb_local.sh && lake build UCFormal.PbFinal
 (`run_pb_local.sh` builds the boundary check files `JOBS` at a time; a plain `lake build UCFormal.PbFinal` would
 start all of them in parallel.)
 
-Full theorem (heavy; meant for a Linux server):
+Full theorem (heavy; meant for a Linux server). The script that produced the 2026-12-04 verification record clones
+the pinned commit into a fresh work directory, builds every stage in memory-bounded batches, runs an independent axiom
+audit and writes `PASS` or `FAIL_<stage>` to `<workdir>/evidence/STATUS`:
+
+```sh
+tmux new -s thm48
+F42_JOBS=10 PC_JOBS=6 PB_JOBS=8 bash lean/scripts/verify_thm48_independent.sh ~/thm48_verify
+```
+
+On a 2 × Xeon Gold 6330 server with about 50 GB of free memory, this took about 2 h 15 min. The comment block at the
+top of the script lists the measured memory headroom per stage. Use `REPO_URL=/path/to/bundle` if the server cannot
+clone from GitHub.
+
+The older per-stage drivers still work:
 
 ```sh
 cd lean
 scripts/run_thm48_server.sh
 ```
 
-It runs `F42Nonneg` (~4 CPU-hours, ~3.5 GB per Lean process), the interior cells (~2.2 CPU-hours, ~7 GB per process),
-the boundary cells, then builds `UCFormal.Thm48` and checks its axioms. Parallelism defaults to what the machine's
-RAM allows (override with `JOBS=k`); every stage can be re-run and skips finished modules. Do not build all
-`*Run_*` modules at once on a desktop machine: each Lean process needs several GB.
+They run `F42Nonneg` (~4 CPU-hours), the interior cells (~2.2 CPU-hours) and the boundary cells, then build
+`UCFormal.Thm48` and check its axioms. Every stage can be re-run and skips finished modules. On a shared machine,
+watch out for three things:
+
+- set `JOBS` explicitly, because the default is derived from *total* RAM, not available RAM;
+- build `UCFormal.DualC_*` in batches first, because `run_f42_server.sh` otherwise starts all 52 of them at once;
+- raise `ulimit -n` above 1024 before `lake exe cache get`.
+
+Do not build all `*Run_*` modules at once on a desktop machine: each Lean process needs several GB.
 
 ## Regenerating the generated Lean files
 
