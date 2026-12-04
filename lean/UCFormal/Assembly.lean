@@ -15,8 +15,9 @@ From a finite union-closed family `F` (`|F| ≥ 2`) all of whose frequencies are
 `(h_k, q_k, r_k, B)` of the constraint system `P_N` and show it is feasible.
 
 PROVED here (no sorry): nonnegativity of `h_k, q_k, r_k, B`; `delta`; `nwf` (via `thm46_entropy`); `chi`.
-Stated with `sorry` (each is a separate task, Blueprint reference in the docstring):
-  `exists_greedy`, `condAvg_antitone`, `condAvg_le_Hmax`, `thm47_entropy`, `sums_entropy`, `greedy_empty_false`.
+The remaining sub-lemmas are proved in their own files: `exists_greedy`, `greedy_empty_false` (`Assembly2.lean`),
+  `condAvg_antitone` (`CondAnti.lean`), `condAvg_le_Hmax` (`SingleEnt.lean`), `thm47_entropy` (`Thm47.lean`),
+  `sums_entropy` (`SumsEnt.lean`).
 -/
 
 open Finset
