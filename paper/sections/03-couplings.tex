@@ -1,0 +1,165 @@
+\section{Couplings of two copies}\label{sec:couplings}
+
+Gilmer's argument compares $A$ with the union $A\vee B$ of two random members of $\cF$. In this section
+we fix the coupling of $A$ and $B$ that we use, show that the joint law of the two conditional
+probabilities it produces dominates the independent one in the order of \cref{def:loewner}, and
+derive the basic inequality~\eqref{eq:coupling}.
+
+Throughout this section $\cF\subseteq\{0,1\}^n$ is finite and nonempty and the coordinates are
+processed in the order $1,\dots,n$; any other order is handled by relabelling. For $k\in[n]$ and
+$a\in\{0,1\}^{k-1}$ put
+\[
+  x_k(a)=\Pr[A_k=1\mid A_{<k}=a]\quad\text{if }\Pr[A_{<k}=a]>0,\qquad x_k(a)=0\text{ otherwise},
+\]
+and let $\mu_k$ be the law of $x_k(A_{<k})$. Thus $\mu_k=\mu_{k\mid[k-1]}$ in the notation of
+\cref{sec:prelim}, and $\int h\,d\mu_k=H(A_k\mid A_{<k})$.
+
+\subsection{The causal mixture $\mix(\theta)$}
+
+\begin{definition}\label{def:mix}
+  Let $\theta\in[0,1]$, and let $(C_k,U_k,V_k)_{k\le n}$ be independent with $C_k\sim\Bern(\theta)$ and
+  $U_k,V_k\sim\Unif[0,1]$. Define $(A_k,B_k)$ recursively for $k=1,\dots,n$: given
+  $(A_{<k},B_{<k})=(a,b)$,
+  \[
+    A_k=\mathbf 1\{U_k<x_k(a)\},\qquad
+    B_k=\begin{cases}\mathbf 1\{U_k<x_k(b)\}&\text{if }C_k=1,\\ \mathbf 1\{V_k<x_k(b)\}&\text{if }C_k=0.\end{cases}
+  \]
+  We write $(A,B)\sim\mix(\theta)$.
+\end{definition}
+
+\begin{lemma}\label{lem:mix-basic}
+  Let $(A,B)\sim\mix(\theta)$.
+  \begin{enumerate}[label=\textup{(\alph*)}]
+    \item $A$ and $B$ are both uniformly distributed on $\cF$.
+    \item For every $k$ and $(a,b)$ with $\Pr[A_{<k}=a,B_{<k}=b]>0$,
+    \[
+      \Pr[A_k\vee B_k=1\mid A_{<k}=a,B_{<k}=b]=r_\theta\bigl(x_k(a),x_k(b)\bigr),
+    \]
+    where $r_\theta(x,y)=\theta\max(x,y)+(1-\theta)u_0(x,y)$.
+    \item If $\theta=0$, then $A$ and $B$ are independent.
+  \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+  (a) Conditionally on $(A_{<k},B_{<k})=(a,b)$ we have $\Pr[A_k=1]=\Pr[U_k<x_k(a)]=x_k(a)$, which
+  depends on $a$ only. Hence the conditional law of $A_k$ given $(A_{<k},B_{<k})$ is that of $A_k$
+  given $A_{<k}$ under $\Unif(\cF)$, and by induction on $k$ the law of $A$ is $\Unif(\cF)$. The same
+  argument applies to $B$, since $\Pr[U_k<x_k(b)]=\Pr[V_k<x_k(b)]=x_k(b)$.
+
+  (b) Write $x=x_k(a)$, $y=x_k(b)$. If $C_k=1$ then $A_k\vee B_k=1$ if and only if
+  $U_k<\max(x,y)$, an event of probability $\max(x,y)$. If $C_k=0$ the two events $\{U_k<x\}$ and
+  $\{V_k<y\}$ are independent and their union has probability $x+y-xy$.
+
+  (c) If $\theta=0$ then $A$ is a function of $(U_k)_k$ and $B$ of $(V_k)_k$.
+\end{proof}
+
+\begin{remark}[relation to earlier couplings]\label{rem:mix-liu}
+The coupling $\mix(\theta)$ of \cref{def:mix} is not new. At each coordinate it uses, with
+probability $\theta$, the comonotone coupling of the two bits and otherwise the independent one. In
+the terminology of Liu~\cite{Liu2023} (see also~\cite[Definition~2.1]{Moffat2026}) it is a
+\emph{protocol}: the conditional law of $(A_k,B_k)$ given the two prefixes depends only on the two
+conditional probabilities $x=x_k(a)$ and $y=x_k(b)$, and
+\[
+  \Pr[A_k=B_k=0\mid A_{<k}=a,\,B_{<k}=b]=(1-x)(1-y)+\theta\bigl(\min(x,y)-xy\bigr).
+\]
+This is the protocol of~\cite[Example~4]{Liu2023} (numbering of the arXiv version) with the constant
+function $a\equiv\sqrt\theta$, so it is conditionally i.i.d.\ in the sense
+of~\cite[Definition~2]{Liu2023}. Liu chooses $a$ to depend on the conditional probability. Costa and
+Sadhu~\cite{CostaSadhu2026} instead combine the independent protocol with Liu's Example~5, whose
+correction term $f(1-x)f(1-y)$ is a kernel of rank one; the correction term $\theta(\min(x,y)-xy)$ of
+$\mix(\theta)$ is not of finite rank. For the class of admissible joint laws, Liu uses the mixtures of
+symmetric product laws with marginal $\mu$. We use only the weaker property $J\succeq\mu\otimes\mu$
+of \cref{def:loewner}, which every such mixture has and which $\mix(\theta)$ satisfies by
+\cref{lem:loewner}. Besides the marginals, it is the only property of the joint laws used in
+\cref{sec:weighted,sec:certificates}.
+\end{remark}
+
+\subsection{Loewner monotonicity}
+
+For $k\in[n]$ let $J^{(k)}_\theta$ be the $2^{k-1}\times2^{k-1}$ matrix with entries
+$J^{(k)}_\theta(a,b)=\Pr[A_{<k}=a,\,B_{<k}=b]$ under $\mix(\theta)$ (for $k=1$ it is the $1\times1$
+matrix $(1)$), and let
+\[
+  J_{\theta,k}=\sum_{a,b}J^{(k)}_\theta(a,b)\,\delta_{(x_k(a),\,x_k(b))}
+\]
+be the joint law of $(x_k(A_{<k}),x_k(B_{<k}))$. Its two marginals are $\mu_k$ by
+\cref{lem:mix-basic}(a), and $J_{0,k}=\mu_k\otimes\mu_k$ by \cref{lem:mix-basic}(c).
+
+\begin{lemma}[Loewner monotonicity]\label{lem:loewner}
+  For $0\le\theta_1\le\theta_2\le1$ and every $k\in[n]$, $J^{(k)}_{\theta_2}\succeq J^{(k)}_{\theta_1}\succeq0$
+  as matrices. Consequently $J_{\theta,k}\succeq\mu_k\otimes\mu_k$ for every $\theta\in[0,1]$ and every $k$.
+\end{lemma}
+
+\begin{proof}
+  For $k<n$ index the rows of $J^{(k+1)}_\theta$ by pairs $(\alpha,a)\in\{0,1\}\times\{0,1\}^{k-1}$, where
+  $\alpha$ is the value of coordinate $k$. Let $T_\theta$ be the matrix with entries
+  \[
+    T_\theta\bigl((\alpha,a),(\beta,b)\bigr)=\Pr[A_k=\alpha,\,B_k=\beta\mid A_{<k}=a,\,B_{<k}=b],
+  \]
+  computed from \cref{def:mix} (it depends only on $x_k(a)$, $x_k(b)$ and $\theta$, so it is defined for
+  all $a,b$). Then $J^{(k+1)}_\theta\bigl((\alpha,a),(\beta,b)\bigr)=J^{(k)}_\theta(a,b)\,T_\theta\bigl((\alpha,a),(\beta,b)\bigr)$,
+  that is,
+  \begin{equation}\label{eq:J-recursion}
+    J^{(k+1)}_\theta=\bigl(\mathbf 1_{2\times2}\otimes J^{(k)}_\theta\bigr)\circ T_\theta ,
+  \end{equation}
+  where $\mathbf 1_{2\times2}$ is the all-ones matrix, $\otimes$ the Kronecker product and $\circ$ the
+  entrywise product.
+
+  We claim that $T_{\theta_2}\succeq T_{\theta_1}\succeq0$. For $u\in[0,1]$ let
+  $\psi_{(1,a)}(u)=\mathbf 1\{u<x_k(a)\}$ and $\psi_{(0,a)}(u)=\mathbf 1\{u\ge x_k(a)\}$, and let $U$ be uniform
+  on $[0,1]$. By \cref{def:mix}, $T_\theta=(1-\theta)T_{\mathrm{ind}}+\theta T_{\mathrm{com}}$ with
+  \[
+    T_{\mathrm{ind}}\bigl((\alpha,a),(\beta,b)\bigr)=\E\psi_{(\alpha,a)}(U)\;\E\psi_{(\beta,b)}(U),\qquad
+    T_{\mathrm{com}}\bigl((\alpha,a),(\beta,b)\bigr)=\E\bigl[\psi_{(\alpha,a)}(U)\psi_{(\beta,b)}(U)\bigr].
+  \]
+  For a vector $c$ put $Z=\sum_{(\alpha,a)}c_{(\alpha,a)}\psi_{(\alpha,a)}(U)$. Then
+  $c^\top T_{\mathrm{ind}}c=(\E Z)^2\ge0$ and $c^\top(T_{\mathrm{com}}-T_{\mathrm{ind}})c=\operatorname{Var}Z\ge0$.
+  Hence $T_{\theta_1}\succeq0$ and $T_{\theta_2}-T_{\theta_1}=(\theta_2-\theta_1)(T_{\mathrm{com}}-T_{\mathrm{ind}})\succeq0$.
+
+  Now induct on $k$; the case $k=1$ is trivial. If $J^{(k)}_{\theta_2}\succeq J^{(k)}_{\theta_1}\succeq0$, then
+  by~\eqref{eq:J-recursion}
+  \[
+    J^{(k+1)}_{\theta_2}-J^{(k+1)}_{\theta_1}
+    =\bigl(\mathbf 1_{2\times2}\otimes(J^{(k)}_{\theta_2}-J^{(k)}_{\theta_1})\bigr)\circ T_{\theta_2}
+     +\bigl(\mathbf 1_{2\times2}\otimes J^{(k)}_{\theta_1}\bigr)\circ(T_{\theta_2}-T_{\theta_1}).
+  \]
+  Kronecker products and (by the Schur product theorem) entrywise products of positive semidefinite
+  matrices are positive semidefinite, so both terms are, and so is
+  $J^{(k+1)}_{\theta_1}=(\mathbf 1_{2\times2}\otimes J^{(k)}_{\theta_1})\circ T_{\theta_1}$.
+
+  For the consequence take $\theta_1=0$, $\theta_2=\theta$. Given $\varphi:[0,1]\to\R$ let
+  $v_a=\varphi(x_k(a))$. Then
+  \[
+    \iint\varphi(x)\varphi(y)\,d\bigl(J_{\theta,k}-\mu_k\otimes\mu_k\bigr)
+    =v^\top\bigl(J^{(k)}_\theta-J^{(k)}_0\bigr)v\ \ge\ 0. \qedhere
+  \]
+\end{proof}
+
+\subsection{The basic coupling inequality}
+
+\begin{lemma}\label{lem:coupling}
+  Let $\cF$ be union-closed and nonempty, and $\theta\in[0,1]$. Then
+  \begin{equation}\label{eq:coupling}
+    H(A)\ \ge\ \sum_{k=1}^n\iint h\bigl(r_\theta(x,y)\bigr)\,dJ_{\theta,k}(x,y).
+  \end{equation}
+  For $\theta=0$, writing $H_k=H(A_k\mid A_{<k})$, this reads
+  \begin{equation}\label{eq:coupling0}
+    H(A)\ \ge\ \sum_{k=1}^n\Bigl[2(1-p_k)H_k+\iint K_2\,d(\mu_k\otimes\mu_k)\Bigr].
+  \end{equation}
+\end{lemma}
+
+\begin{proof}
+  Let $(A,B)\sim\mix(\theta)$. Since $A,B\in\cF$ and $\cF$ is union-closed, $A\vee B$ takes values in
+  $\cF$, so $H(A\vee B)\le\log_2|\cF|=H(A)$. By the chain rule, and because $(A\vee B)_{<k}$ is a function
+  of $(A_{<k},B_{<k})$,
+  \[
+    H(A\vee B)=\sum_{k}H\bigl(A_k\vee B_k\mid(A\vee B)_{<k}\bigr)\ \ge\ \sum_kH\bigl(A_k\vee B_k\mid A_{<k},B_{<k}\bigr).
+  \]
+  By \cref{lem:mix-basic}(b) the $k$-th term equals
+  $\sum_{a,b}J^{(k)}_\theta(a,b)\,h\bigl(r_\theta(x_k(a),x_k(b))\bigr)=\iint h(r_\theta)\,dJ_{\theta,k}$.
+  This proves~\eqref{eq:coupling}.
+
+  For $\theta=0$ we have $r_0=u_0$, $J_{0,k}=\mu_k\otimes\mu_k$, and by definition of $K_2$,
+  $h(u_0(x,y))=(1-y)h(x)+(1-x)h(y)+K_2(x,y)$. Integrating against $\mu_k\otimes\mu_k$ and
+  using~\eqref{eq:moments} ($\int x\,d\mu_k=p_k$, $\int h\,d\mu_k=H_k$) gives~\eqref{eq:coupling0}.
+\end{proof}

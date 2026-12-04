@@ -1,0 +1,113 @@
+\section{A weighted conditional-entropy inequality}\label{sec:weighted}
+
+In this section we prove an inequality for an arbitrary union-closed family and an arbitrary order of
+its coordinates, weighting the conditional entropy of each coordinate by its frequency
+(\cref{thm:weighted}). Its constant $\cw$ lies just below the single-letter limit $\cstar$, so on its
+own it gives nothing new; its role is that it holds for \emph{every} union-closed family, and in
+\cref{sec:active} it is applied to all conditional fibres of $\cF$ at once.
+
+Let
+\[
+  \thw=\frac{5302282237}{50000000000},\qquad
+  \cw=\frac{382885259}{1000000000},\qquad
+  \lamw=\frac1{2(1-\cw)}=\frac{500000000}{617114741},
+\]
+and define the symmetric function
+\[
+  F_{\mathrm w}(x,y)=\lamw\,K_2(x,y)+(1-\lamw)\,h\bigl(r_{\thw}(x,y)\bigr),\qquad(x,y)\in[0,1]^2 .
+\]
+
+\begin{complemma}\label{clem:F}
+  $F_{\mathrm w}(x,y)\ge0$ for all $(x,y)\in[0,1]^2$.
+\end{complemma}
+
+By symmetry it suffices to consider $x\le y$. If $x=0$ or $y=1$ then $K_2(x,y)=0$ (see the proof of
+\cref{lem:K2-series}) and $F_{\mathrm w}(x,y)=(1-\lamw)h(r_{\thw}(x,y))\ge0$. The part of
+$\{0<x\le y<1\}$ outside the square $[10^{-4},1-10^{-4}]^2$, where $h$ is singular, is handled by
+elementary estimates in \cref{app:elementary} (\cref{prop:F-boundary}). On the square itself
+$F_{\mathrm w}$ is smooth and the inequality is verified by interval arithmetic
+(\cref{sec:verification}); the minimum of $F_{\mathrm w}$ there is positive but very small, because
+$\cw$ was chosen as close to the diagonal optimum as the computation allows (\cref{rem:diagonal}).
+
+\begin{theorem}[weighted inequality]\label{thm:weighted}
+  Let $\cG\subseteq\{0,1\}^m$ be a nonempty union-closed family, $Y\sim\Unif(\cG)$, and let
+  $s_1,\dots,s_m$ be any ordering of $[m]$. Then
+  \[
+    \sum_{j=1}^m\Pr[Y_{s_j}=1]\;H\bigl(Y_{s_j}\mid Y_{s_1},\dots,Y_{s_{j-1}}\bigr)\ \ge\ \cw\,H(Y).
+  \]
+\end{theorem}
+
+\begin{proof}
+  Relabel so that $s_j=j$, and write $p_j=\Pr[Y_j=1]$, $H_j=H(Y_j\mid Y_{<j})$, and $\mu_j$,
+  $J_{\theta,j}$ for the measures of \cref{sec:couplings} built from $\cG$. Apply
+  \cref{lem:coupling} to $\cG$ with $\theta=0$, in the form~\eqref{eq:coupling0}, and with
+  $\theta=\thw$, in the form~\eqref{eq:coupling}, and take the convex combination with weights $\lamw$
+  and $1-\lamw$ (both lie in $(0,1)$):
+  \[
+    H(Y)\ \ge\ 2\lamw\sum_j(1-p_j)H_j+\sum_j\Bigl[\lamw\iint K_2\,d(\mu_j\otimes\mu_j)
+      +(1-\lamw)\iint h(r_{\thw})\,dJ_{\thw,j}\Bigr].
+  \]
+  By \cref{lem:loewner}, $J_{\thw,j}\succeq\mu_j\otimes\mu_j$, so \cref{lem:K2-series} gives
+  $\iint K_2\,d(\mu_j\otimes\mu_j)\ge\iint K_2\,dJ_{\thw,j}$. Hence the $j$-th bracket is at least
+  \[
+    \iint\bigl[\lamw K_2+(1-\lamw)h(r_{\thw})\bigr]\,dJ_{\thw,j}=\iint F_{\mathrm w}\,dJ_{\thw,j}\ \ge\ 0
+  \]
+  by \cref{clem:F}, since $J_{\thw,j}$ is a probability measure. Therefore, using
+  $2\lamw=1/(1-\cw)$ and the chain rule $\sum_jH_j=H(Y)$,
+  \[
+    H(Y)\ \ge\ \frac1{1-\cw}\sum_j(1-p_j)H_j=\frac1{1-\cw}\Bigl(H(Y)-\sum_jp_jH_j\Bigr),
+  \]
+  which rearranges to $\sum_jp_jH_j\ge\cw H(Y)$.
+\end{proof}
+
+Since $\sum_jH_j=H(Y)>0$ when $|\cG|\ge2$, \cref{thm:weighted} alone shows that some coordinate has
+frequency at least $\cw$.
+
+\begin{remark}\label{rem:diagonal}
+  The weight $\lamw=1/(2(1-\cw))$ is forced by the last step of the proof; it is exactly the lower
+  bound on the weight of the independent coupling that Moffat's component-hiding argument imposes on
+  any single-letter certificate of the constant $\cw$ that uses the independent protocol and whose
+  other classes admit component hiding~\cite{Moffat2026}. On the
+  diagonal, $r_\theta(x,x)=\theta x+(1-\theta)(2x-x^2)$, and the condition
+  $\inf_{0<x<1}F_{\mathrm w}(x,x)\ge0$ is equivalent to
+  \[
+    \cw\ \le\ \frac12\Bigl(1-\sup_{0<x<1}\frac{-K_2(x,x)}{h(r_{\thw}(x,x))}\Bigr).
+  \]
+  Numerically the supremum is attained at $x\approx0.30909$, and the right-hand side equals
+  \[
+    0.38288525996679779\ldots,
+  \]
+  which agrees in all digits given in~\cite{CostaSadhu2026,Quantavane2026}
+  with the limit $\cstar$ of Costa and Sadhu. The constant $\cw$ lies about $10^{-9}$ below it, which
+  leaves a margin for the interval computation. Thus \cref{thm:weighted} sits at the single-letter
+  limit and not beyond it.
+\end{remark}
+
+\begin{remark}[relation to Costa--Sadhu]\label{rem:cs}
+  The proof of \cref{thm:weighted} is a sum of per-coordinate inequalities. For every finitely
+  supported probability measure $\mu$ on $[0,1]$ with mean $p$ and every finitely supported
+  self-coupling $J$ of $\mu$ with $J\succeq\mu\otimes\mu$,
+  \begin{equation}\label{eq:weighted-local}
+    \lamw\iint h(u_0)\,d(\mu\otimes\mu)+(1-\lamw)\iint h(r_{\thw})\,dJ\ \ge\ \frac{1-p}{1-\cw}\,H(\mu).
+  \end{equation}
+  Indeed, the left-hand side equals $2\lamw(1-p)H(\mu)+\lamw\iint K_2\,d(\mu\otimes\mu)+(1-\lamw)\iint
+  h(r_{\thw})\,dJ$ (\cref{sec:prelim}), and the last two terms together are at least
+  $\iint F_{\mathrm w}\,dJ\ge0$, exactly as in the proof. \Cref{thm:weighted} follows by
+  applying~\eqref{eq:weighted-local} at every coordinate, adding, and using Gilmer's inequality.
+
+  Costa and Sadhu~\cite[Proposition~6.3]{CostaSadhu2026} prove an inequality of the same form for the
+  independent protocol and Liu's Example~5, with weight $1/(2m_0)$ plus a small rational on the
+  independent term and the constant $1-m_0=0.3828852549667978$ in place of $\cw$, for all joint laws in
+  Liu's class (written in terms of the conditional probabilities of absence, $m_0$ plays the role of
+  $1-\cw$). Adding their inequality along an order in the same way gives the conclusion of
+  \cref{thm:weighted} with constant $1-m_0$. The local inequality that Sadhu and Ursin apply to the
+  fibres~\cite[Lemma~3.1]{SadhuUrsin2026} is of this summed form, at the constant $\cstar$.
+
+  The two proofs remove the unknown joint law in different ways. Costa and Sadhu bound the entropy
+  term of Example~5 from below by a product $\varphi(x)\varphi(y)$ and integrate the product against the
+  joint law using positive correlation~\cite[Lemma~2.3]{CostaSadhu2026}; they show that estimates of
+  this product type cannot go beyond $\cstar$~\cite[Section~7]{CostaSadhu2026}. Here, instead, the
+  series~\eqref{eq:K2-series}, which exhibits $-K_2$ as a positive semidefinite kernel
+  (\cref{lem:K2-series}), moves the $K_2$ term from $\mu\otimes\mu$ to $J$, after which a single pointwise inequality, \cref{clem:F}, suffices. Both constants lie within
+  $10^{-8}$ of $\cstar$.
+\end{remark}

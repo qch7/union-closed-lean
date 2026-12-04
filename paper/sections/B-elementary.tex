@@ -1,0 +1,101 @@
+\section{Elementary estimates near the boundary}\label{app:elementary}
+
+In this appendix we prove \cref{clem:F} outside the square $[10^{-4},1-10^{-4}]^2$. Recall
+$F_{\mathrm w}=\lamw K_2+(1-\lamw)h(r_{\thw})$ with $\lamw=500000000/617114741\approx0.81022$ and
+$\thw\approx0.10605$; note $1-\lamw=117114741/617114741\approx0.18978$.
+
+\begin{lemma}\label{lem:K2-bounds}
+  For all $x,y\in(0,1)$,
+  \begin{enumerate}[label=\textup{(\alph*)}]
+    \item $K_2(x,y)\ge-(x+y)$;
+    \item $0\le-K_2(x,y)\le(1-y)\,x\log_2(1/x)\le\min\Bigl(x\log_2(1/x),\ \dfrac{(1-x)(1-y)}{\ln2}\Bigr)$.
+  \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+  (a) Put $s=u_0(x,y)$, so $1-s=(1-x)(1-y)$. As in the proof of~\eqref{eq:K2-closed}, the terms of the
+  form $w\ln w$ with $w\in\{1-x,1-y,1-s\}$ cancel, and
+  \[
+    (\ln2)K_2(x,y)=-s\ln s+(1-y)\,x\ln x+(1-x)\,y\ln y .
+  \]
+  Using $s=(1-y)x+(1-x)y+xy$ this becomes
+  \[
+    (\ln2)K_2(x,y)=(1-y)\,x\ln\frac xs+(1-x)\,y\ln\frac ys-xy\ln s .
+  \]
+  Here $-xy\ln s>0$. Since $x\le s<x+y$, the logarithm $\ln(x/s)$ is nonpositive and greater than
+  $\ln(x/(x+y))$; as $0<1-y<1$, it follows that $(1-y)x\ln(x/s)\ge x\ln(x/s)\ge x\ln(x/(x+y))$, and
+  similarly for the second term. Hence
+  \[
+    (\ln2)K_2(x,y)\ \ge\ x\ln\frac x{x+y}+y\ln\frac y{x+y}=-(x+y)(\ln2)\,h\Bigl(\frac x{x+y}\Bigr)\ \ge\ -(x+y)\ln2 .
+  \]
+
+  (b) With $u=1-x$, $v=1-y$, \cref{lem:K2-series} gives
+  $-(\ln2)K_2(x,y)=\sum_{m\ge2}(u-u^m)(v-v^m)/(m(m-1))$. Each term is nonnegative and
+  $v-v^m\le v$, so by~\eqref{eq:series-sums}
+  \[
+    -(\ln2)K_2(x,y)\ \le\ v\sum_{m\ge2}\frac{u-u^m}{m(m-1)}=v\bigl(u-u-(1-u)\ln(1-u)\bigr)=v\,x\ln(1/x).
+  \]
+  Finally $v\le1$, and $x\ln(1/x)\le1-x$ because $\ln t\le t-1$ for $t=1/x$.
+\end{proof}
+
+We also use: $h(z)\ge z\log_2(1/z)$ and $h(z)=h(1-z)\ge(1-z)\log_2(1/(1-z))$ for $z\in(0,1)$; and
+$t\mapsto t\log_2(1/t)$ is increasing on $(0,1/e]$. The numerical checks below use only the
+following rational bounds:
+\begin{enumerate}[label=\textup{(R\arabic*)}]
+  \item $\log_21000>249/25$, since $1000^{25}>2^{249}$;
+  \item $\log_2(10^4)<133/10$, since $10^{40}<2^{133}$;
+  \item $1/\ln2<1443/1000$, since $\ln2=\sum_{k\ge1}1/(k2^k)$ exceeds its partial sum up to $k=10$,
+  which is $0.69306\ldots>1000/1443$;
+  \item $h(9999\cdot10^{-7})\ge9999\cdot10^{-7}\log_2\bigl(10^7/9999\bigr)>9999\cdot10^{-7}\cdot249/25$,
+  by $h(z)\ge z\log_2(1/z)$, $10^7/9999>1000$ and~(R1).
+\end{enumerate}
+With these, each of the three cases below ends in an inequality between explicit rationals.
+
+\begin{proposition}\label{prop:F-boundary}
+  $F_{\mathrm w}(x,y)>0$ whenever $0<x\le y<1$ and $(x,y)\notin[10^{-4},1-10^{-4}]^2$.
+\end{proposition}
+
+\begin{proof}
+  Write $s=u_0(x,y)$ and $r=r_{\thw}(x,y)=\thw y+(1-\thw)s$ (recall $x\le y$). Since $y\le s$ we
+  have $y\le r\le s$. A point as in the statement has $x<10^{-4}$ or $y>1-10^{-4}$, so it lies in one of
+  the following regions: if $y\ge1-10^{-3}$ in (E3); otherwise $x<10^{-4}$, and it lies in (E1) or (E2)
+  according as $y\le10^{-3}$ or not.
+
+  \emph{(E1) $0<x\le y\le10^{-3}$.} Then $y\le r\le s<2\cdot10^{-3}<1/2$, so
+  $h(r)\ge h(y)\ge y\log_2(1/y)\ge y\log_2 1000$, and $K_2\ge-(x+y)\ge-2y$ by \cref{lem:K2-bounds}(a).
+  Hence
+  \[
+    F_{\mathrm w}(x,y)\ \ge\ y\bigl[(1-\lamw)\log_21000-2\lamw\bigr]
+      \ >\ y\Bigl[(1-\lamw)\frac{249}{25}-2\lamw\Bigr]\ >\ 0.2697\,y>0
+  \]
+  by~(R1).
+
+  \emph{(E2) $0<x\le10^{-4}$, $10^{-3}<y<1-10^{-3}$.} Then $r\ge y>10^{-3}$, and
+  $1-r=\thw(1-y)+(1-\thw)(1-s)\ge1-s=(1-x)(1-y)\ge(1-10^{-4})10^{-3}=9999\cdot10^{-7}$. By concavity
+  and symmetry of $h$, $h(r)\ge\min\bigl(h(10^{-3}),h(9999\cdot10^{-7})\bigr)=h(9999\cdot10^{-7})$. By
+  \cref{lem:K2-bounds}(b) and monotonicity of $t\log_2(1/t)$,
+  $-K_2\le x\log_2(1/x)\le10^{-4}\log_2(10^4)$. Hence
+  \[
+    \begin{aligned}
+    F_{\mathrm w}(x,y)\ &\ge\ (1-\lamw)\,h\bigl(9999\cdot10^{-7}\bigr)-\lamw\,10^{-4}\log_2(10^4)\\
+      &>\ (1-\lamw)\cdot9999\cdot10^{-7}\cdot\frac{249}{25}-\lamw\cdot10^{-4}\cdot\frac{133}{10}
+      \ >\ 8\cdot10^{-4}>0
+    \end{aligned}
+  \]
+  by~(R4) and~(R2).
+
+  \emph{(E3) $0<x\le y<1$, $v:=1-y\le10^{-3}$.} With $u=1-x$,
+  $1-r=\thw v+(1-\thw)uv=v\bigl(\thw+(1-\thw)u\bigr)$, so $(1-\thw)uv\le1-r\le v\le10^{-3}$. Therefore
+  \[
+    h(r)\ \ge\ (1-r)\log_2\frac1{1-r}\ \ge\ (1-r)\log_21000\ \ge\ (1-\thw)\,uv\log_21000,
+  \]
+  while $-K_2\le uv/\ln2$ by \cref{lem:K2-bounds}(b). Hence
+  \[
+    \begin{aligned}
+    F_{\mathrm w}(x,y)\ &\ge\ uv\Bigl[(1-\lamw)(1-\thw)\log_21000-\frac{\lamw}{\ln2}\Bigr]\\
+      &>\ uv\Bigl[(1-\lamw)(1-\thw)\frac{249}{25}-\lamw\frac{1443}{1000}\Bigr]\ >\ 0.52\,uv>0
+    \end{aligned}
+  \]
+  by~(R1) and~(R3). The exact values of the three brackets are $0.27084\ldots$,
+  $0.0010881\ldots$ and $0.52181\ldots$. \qedhere
+\end{proof}

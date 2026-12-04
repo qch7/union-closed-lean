@@ -1,0 +1,66 @@
+\section{Discussion}\label{sec:discussion}
+
+\subsection{Where the argument is tight}
+
+Three places in the proof leave very little room.
+\begin{itemize}[leftmargin=*]
+  \item \emph{The weighted inequality.} The constant $\cw$ lies about $10^{-9}$ below the diagonal
+  optimum $\cstar$ (\cref{rem:diagonal}), and the computation of \cref{clem:F} fails when $\cw$ is
+  increased by $10^{-9}$ (\cref{sec:verification}). Nothing is gained by improving \cref{thm:weighted}
+  within the present couplings: its value is already the single-letter limit.
+  \item \emph{The per-step loss.} The certificates bound the loss of a single step by $\Lf H(\mu)$
+  with $\Lf\approx6.6\cdot10^{-4}$ (\cref{lem:lift}). Every unit of entropy in the active set costs this
+  much, and the gains $c_s\bar q$, $\chi\bar r$ and $g_tB$ in \cref{lem:sumAB} have to pay for it.
+  \item \emph{The dual certificates.} The smallest margin of the rational certificates for
+  $N\le1299$ is about $2\cdot10^{-8}$. In the tail, \cref{clem:tail}(c) holds with margin about
+  $9.12\cdot10^{-7}$, and the two inequalities of \cref{clem:tail}(b) with margins about
+  $1.2\cdot10^{-9}$ and $3.0\cdot10^{-10}$ (\cref{subsec:tail}).
+\end{itemize}
+We have not determined how much larger $\plim$ could be taken with the present parameters
+$\lambda,\theta,\delta,t_0,\Hc$ and the present grid of $45$ points, and we make no claim that these
+parameters are optimal. Each of them enters through a trade-off that is visible in \cref{tab:PN}.
+For example, a smaller $t_0$ increases the coefficient $\cw-t_0$ of the fibre inequality but enlarges
+the support of $\psi$, on which the certificate $\crtcs$ has to produce the gain $c_s\Psi(\mu)$.
+Similarly, a larger $\delta$ strengthens the constraint $\bh\ge\delta$ and the random-subset
+inequality, but (B3) must then hold for laws of larger entropy, which lowers the gain $g_t$ that the
+certificate $\crtgt$ can provide.
+
+\subsection{A barrier for the inputs}
+
+Quantavane~\cite{Quantavane2026} observes that the product measure $\mathrm{Bern}(p)^{\otimes n}$
+satisfies every input of the method of~\cite{SadhuUrsin2026} and of its own refinement when
+$p\ge\cstar+1.205\cdot10^{-3}$. Hence no argument built only on those inputs can go beyond that value.
+
+The same reasoning applies to the present argument. The hypothesis that $\cF$ is union-closed enters
+in two places only: in the surplus inequality \cref{lem:surplus-sum} along every order, and in the
+weighted inequality \cref{thm:weighted} for every fibre. Everything else uses only general
+properties of entropy. Under $\mathrm{Bern}(p)^{\otimes n}$ every step law is the point mass
+$\delta_p$, every self-coupling is $\delta_{(p,p)}$, and every fibre is again a product measure.
+So the conclusion of \cref{thm:weighted} holds for every fibre exactly when $p\ge\cw$, and
+the inequality of \cref{lem:surplus-sum} holds exactly when
+\[
+  \lambda\,h(2p-p^2)+(1-\lambda)\,h\bigl(\theta p+(1-\theta)(2p-p^2)\bigr)\ \le\ h(p).
+\]
+For $\lambda=209/250$, $\theta=4/25$ and $\cw\le p\le1/2$ this holds exactly when $p\ge p_0=0.3843528\ldots
+=\cstar+1.468\cdot10^{-3}$. Therefore no improvement of the certificates or of the linear system
+alone, with these two couplings and parameters, can prove a constant above $p_0$. Our constant
+$\cstar+2.947\cdot10^{-4}$ uses about a fifth of the room between $\cstar$ and $p_0$. Moving past
+$p_0$, or past the barrier of~\cite{Quantavane2026}, requires an input that product measures
+violate, that is, a further consequence of union-closedness.
+
+\subsection{Open problems}
+
+\begin{enumerate}[label=(\arabic*)]
+  \item Close the gap between our constant and the barrier $p_0$. The constraints of \cref{tab:PN}
+  use only uniformly random orders of the active set and discard the order of the suffix through the
+  truncation at $t_0$ (\cref{rem:fibre}). Finer statistics of the step laws, and the estimates for
+  high- and low-entropy coordinates of~\cite{Quantavane2026}, are natural candidates.
+  \item Find an input that excludes product measures. Moffat~\cite[Section~7]{Moffat2026} suggests
+  using the closure hypothesis through the divergence term in
+  $H(A\cup B)\le\log_2|\cF|-D\bigl(\mathrm{law}(A\cup B)\,\big\|\,\Unif(\cF)\bigr)$, which Gilmer's
+  inequality discards. We do not know how to combine such a term with the step-by-step analysis.
+  \item Verify independently the larger bounds announced in~\cite{Quantavane2026}, which are not yet
+  refereed.
+  \item Prove Frankl's conjecture, $c_{\mathrm{UC}}=1/2$. The barriers above show that the entropy
+  arguments discussed here, in their present form, stop far below $1/2$.
+\end{enumerate}

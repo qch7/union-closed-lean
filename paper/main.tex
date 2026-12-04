@@ -1,0 +1,94 @@
+\documentclass[11pt,reqno]{amsart}
+
+% ---------------------------------------------------------------------------
+% Engine: LuaLaTeX (see latexmkrc). Build: `latexmk` inside paper/.
+% ---------------------------------------------------------------------------
+\usepackage{amssymb,mathtools}
+% no-math: keep the traditional Computer Modern math fonts (with plain fontspec the math digits
+% move to a family that amsart's boxed abstract does not set up -> "\textfont6 is undefined").
+\usepackage[no-math]{fontspec}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{booktabs,array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[backend=biber,style=alphabetic,maxbibnames=10,giveninits=true]{biblatex}
+\addbibresource{refs.bib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
+\usepackage[capitalise,nameinlink]{cleveref}
+
+% ---------------------------------------------------------------------------
+% Theorem environments
+% ---------------------------------------------------------------------------
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{claim}[theorem]{Claim}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{assumption}[theorem]{Hypothesis}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\newtheorem*{theorem*}{Theorem}
+% Lemmas whose proof is a finite computation (see Section 10)
+\theoremstyle{plain}
+\newtheorem{complemma}[theorem]{Computational Lemma}
+\crefname{complemma}{Computational Lemma}{Computational Lemmas}
+
+\input{macros}
+
+\title[Beyond the single-coordinate ceiling for union-closed families]{A lower bound beyond the
+single-coordinate ceiling for the union-closed sets conjecture}
+% Note: no \TODO inside \author/\address (amsart uppercases the running head).
+\author[H. Chen]{Huaiyu Chen}
+\address{School of Computer Science, Hangzhou Dianzi University, Hangzhou, China}
+\email{huaiyuchen996@gmail.com}
+\thanks{Corresponding author: Huaiyu Chen, \texttt{huaiyuchen996@gmail.com}.}
+\author[Y. Zhang]{Yaowen Zhang}
+\address{School of Computer Science and Technology, Zhejiang Gongshang University, Hangzhou, China}
+\email{orionwen5@gmail.com}
+\date{\today}
+
+\begin{document}
+
+\begin{abstract}
+  We prove that every union-closed family of at least two finite sets has an element contained in at
+  least $0.38318$ of its members. The constant exceeds $1-h(1/\sqrt2)/\sqrt2\approx0.383099$, which
+  Moffat showed to be the limit of every single-coordinate entropy certificate whose coupling classes
+  contain product laws. The argument combines Gilmer's entropy method with a weighted
+  conditional-entropy inequality applied to the conditional fibres of the family, a threshold-greedy
+  choice of high-entropy coordinates, and a linear system indexed by the number $N$ of such
+  coordinates, which we show is infeasible for every $N$ by explicit dual certificates. The proof
+  reduces to finitely many explicit inequalities, which are verified by interval arithmetic. The whole
+  argument has in addition been checked in the Lean proof assistant.
+\end{abstract}
+
+\maketitle
+\raggedbottom
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/01-introduction}
+\input{sections/02-preliminaries}
+\input{sections/03-couplings}
+\input{sections/04-weighted-entropy}
+\input{sections/05-active-set}
+\input{sections/06-certificates}
+\input{sections/07-linear-system}
+\input{sections/08-infeasibility}
+\input{sections/09-proof-of-main}
+\input{sections/10-verification}
+\input{sections/11-discussion}
+
+\appendix
+\input{sections/A-constants}
+\input{sections/B-elementary}
+\input{sections/D-data}
+
+\printbibliography
+
+\end{document}

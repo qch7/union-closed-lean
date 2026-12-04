@@ -1,0 +1,40 @@
+\section{Proof of the main theorem}\label{sec:proof}
+
+\begin{proof}[Proof of \cref{thm:main}]
+  Identify the members of $\cF$ with their indicator vectors, so that $\cF\subseteq\{0,1\}^n$ is
+  union-closed with $|\cF|\ge2$, and the frequency of $i$ is $p_i=\Pr[A_i=1]$ for $A\sim\Unif(\cF)$.
+  Suppose, for contradiction, that $p_i\le\plim=19159/50000$ for every $i\in[n]$. We use the
+  computational lemmas \cref{clem:F,clem:certs,clem:finiteN,clem:tail}.
+
+  Run the threshold greedy procedure of \cref{sec:active} with $\delta=3/10$, and let $N$ be the
+  number of coordinates it selects. By \cref{lem:N0}, $N\ge1$. By \cref{cor:PN}, the polyhedron $\cP_N$
+  of \cref{def:PN} is nonempty. On the other hand, if $N\le1299$ then \cref{clem:finiteN} provides a
+  dual certificate satisfying~\eqref{eq:cert-ok}, and if $N\ge1300$ then \cref{prop:tail} does; in
+  either case $\cP_N=\emptyset$ by \cref{lem:weak-duality}. This contradiction shows that some
+  $p_i>\plim$.
+\end{proof}
+
+The hypothesis we refute is the non-strict inequality $p_i\le\plim$ for all $i$, and it leads to a
+strict contradiction ($0\ge g_t>0$ in \cref{lem:N0}, $0\ge\mathrm{Const}+\Hmax M>0$ in
+\cref{lem:weak-duality}); this is why the conclusion is the strict inequality $\max_ip_i>\plim$.
+
+\subsection*{Degenerate cases}
+For the reader's convenience we note how the boundary cases are covered by the general argument;
+none of them needs separate treatment.
+\begin{itemize}
+  \item \emph{Small families.} If $|\cF|=2$, say $\cF=\{a,b\}$ with $a\ne b$, then union-closedness forces
+  $a\vee b\in\{a,b\}$, so one of them contains the other, and every coordinate where they differ has
+  frequency $1/2$. The general argument applies as well: $H(A)=1>0$ is all that \cref{lem:N0} uses.
+  \item \emph{Constant coordinates.} A coordinate with $p_i=0$ has $H(A_i)=0\le\delta$, so it is never
+  selected by the greedy procedure and lies in $\bar T$. A coordinate with $p_i=1$ is excluded by the
+  hypothesis $p_i\le\plim$; in \cref{thm:weighted}, where no such hypothesis is made, conditional
+  probabilities equal to $0$ or $1$ are harmless because $h(0)=h(1)=0$ and $K_2$ vanishes on the
+  boundary of the square (\cref{lem:K2-series}).
+  \item \emph{Empty remainder.} If $\bar T=\emptyset$ then $B=0$; the tail sum~\eqref{eq:tail-sum} is
+  empty, and in the proof of \cref{thm:fibre} the terms indexed by $\bar T$ are absent.
+  \item \emph{Trivial fibres.} A fibre $\cF_a$ in the proof of \cref{thm:fibre} may consist of a single
+  vector. \Cref{thm:weighted} holds for it trivially, both sides being $0$.
+  \item \emph{$N=1$.} The rows \emph{mono} and \emph{nwf} of \cref{tab:PN} are then empty, every
+  certificate has $R=0$, and the summation by parts in \cref{lem:weak-duality} has the single term
+  $\Delta_0S_0$.
+\end{itemize}

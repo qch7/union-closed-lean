@@ -1,0 +1,225 @@
+\section{One-step surplus bounds from certificates}\label{sec:certificates}
+
+\Cref{sec:active} produced inequalities between the numbers $h_k,q_k,r_k,B$ that come from
+\cref{thm:weighted} and from the greedy construction. The remaining inequalities come from
+Gilmer's comparison of $A$ with the union of two random members of $\cF$ itself, applied step by step along an order of the
+coordinates. In this section we isolate the contribution of one step, the \emph{one-step surplus}
+$\cE(\mu,J)$, and bound it from below in terms of simple functionals of the conditional law $\mu$
+(\cref{lem:lift}). The bounds are obtained from four finite-dimensional certificates, whose
+validity is a computation (\cref{clem:certs}).
+
+\subsection{The one-step surplus}
+
+Fix
+\[
+  \lambda=\frac{209}{250},\qquad\theta=\frac4{25},\qquad t_0=\frac{83}{250},\qquad
+  \delta=\frac3{10},\qquad\Hc=\frac{21}{25}.
+\]
+By a \emph{self-coupling} of a probability measure $\mu$ on $[0,1]$ we mean a probability measure on
+$[0,1]^2$ both of whose marginals are $\mu$. For a finitely supported probability measure $\mu$ on
+$[0,1]$ and a finitely supported self-coupling $J$ of $\mu$ put
+\[
+  \cE(\mu,J)=\lambda\iint h(u_0)\,d(\mu\otimes\mu)+(1-\lambda)\iint h(r_\theta)\,dJ-H(\mu),
+\]
+where, here and below,
+\[
+  H(\mu)=\int h\,d\mu,\qquad \psi(x)=\pos{x-t_0}h(x),\qquad \Psi(\mu)=\int\psi\,d\mu .
+\]
+Thus $q_k=\E_\pi\Psi(\mu_{\pi,k})$ in the notation of \cref{sec:active}.
+
+\begin{lemma}[surplus along an order]\label{lem:surplus-sum}
+  Let $\cF$ be union-closed and nonempty, and let $\mu_k$ and $J_{\theta,k}$ be the measures of
+  \cref{sec:couplings} for some order of the coordinates. Then $J_{\theta,k}$ is a self-coupling of
+  $\mu_k$ with $J_{\theta,k}\succeq\mu_k\otimes\mu_k$, and
+  \[
+    \sum_{k=1}^n\cE(\mu_k,J_{\theta,k})\ \le\ 0 .
+  \]
+\end{lemma}
+
+\begin{proof}
+  The first two assertions were noted before \cref{lem:loewner} and in that lemma. Take the
+  convex combination, with weights $\lambda$ and $1-\lambda$, of~\eqref{eq:coupling} for $\theta=0$
+  (where $r_0=u_0$ and $J_{0,k}=\mu_k\otimes\mu_k$) and for $\theta=4/25$:
+  \[
+    H(A)\ \ge\ \sum_k\Bigl[\lambda\iint h(u_0)\,d(\mu_k\otimes\mu_k)+(1-\lambda)\iint h(r_\theta)\,dJ_{\theta,k}\Bigr].
+  \]
+  By the chain rule $H(A)=\sum_kH(A_k\mid A_{<k})=\sum_kH(\mu_k)$; subtracting gives the claim.
+\end{proof}
+
+So the surpluses along any order sum to at most zero. If every step had nonnegative surplus with a
+little to spare, this would be a contradiction; the difficulty is that a single step may have
+slightly negative surplus. \Cref{lem:lift} below shows that the loss of one step is at most
+$\Lf H(\mu)$ with a tiny constant $\Lf$, and that the bound gains a positive term when the
+step has low entropy, high entropy, or mass of $\mu$ above $t_0$. In \cref{sec:linear} these bounds
+are summed along the orders of \cref{sec:active}.
+
+The difficulty in bounding $\cE(\mu,J)$ from below is that nothing is known about $J$ beyond its
+marginals and the Loewner inequality $J\succeq\mu\otimes\mu$. A certificate removes $J$ in two moves:
+it bounds $h(r_\theta)$ pointwise from below by a positive semidefinite kernel plus a separable
+function, whose integral against $J$ is at least its integral against $\mu\otimes\mu$; what remains is
+an integral against $\mu\otimes\mu$ only, and is bounded below by a second pointwise inequality, using
+the constraint $\int x\,d\mu\le\plim$ through nonnegative multipliers.
+
+\subsection{Basis functions}
+
+Let $0=g_0<g_1<\dots<g_{44}=1$ be the $45$ rational grid points listed in
+\cref{app:constants}. Note $g_1=1/500$, $g_{19}=t_0$, $g_{32}=23/50$, $g_{33}=1/2$ and
+$g_{34}=27/50$. For $x\in[g_i,g_{i+1}]$ define
+\[
+  t(x)=\begin{cases}
+    \dfrac{h(x)-h(g_i)}{h(g_{i+1})-h(g_i)}, & i\notin\{32,33\},\\[2ex]
+    \dfrac{x-g_i}{g_{i+1}-g_i}, & i\in\{32,33\},
+  \end{cases}
+\]
+and let $\elin(x)\in\R^{45}$ be the vector with entries $1-t(x)$ in position $i$, $t(x)$ in position
+$i+1$, and $0$ elsewhere (positions are numbered $0,\dots,44$). Every interval
+$[g_i,g_{i+1}]$ lies in $[0,1/2]$ or in $[1/2,1]$, where $h$ is strictly monotone, so
+$t(x)\in[0,1]$ in both cases of the definition; at a grid point both adjacent definitions give the same vector, so
+$\elin:[0,1]\to\R^{45}$ is well defined and continuous, with nonnegative entries summing to $1$.
+Interpolating in $h$ rather than in $x$ lets the basis follow the infinite slope of $h$ at $0$ and
+$1$; on the two intervals adjacent to $1/2$ we interpolate linearly in $x$ instead.
+
+The second map $\epsd:[0,1]\to\R^{45}$ agrees with $\elin$ on $[g_1,1]$, while for $x\in[0,g_1]$ it has
+entries $1-s(x)$ and $s(x)$ in positions $0$ and $1$, where
+\[
+  s(x)=\sqrt{h(x)/h(g_1)}\in[0,1].
+\]
+The square root ensures that a quadratic form $\epsd(x)^\top P\,\epsd(x)$ can be of order $h(x)$
+near $x=0$, which is the order of the other terms in the certificates, rather than of order
+$h(x)^2$.
+
+For a vector $a\in\R^{45}$ and a symmetric matrix $M\in\R^{45\times45}$ we write
+\[
+  a(x)=a^\top\elin(x),\qquad M(x,y)=\epsd(x)^\top M\,\epsd(y).
+\]
+If $a\ge0$ entrywise then $a(x)\ge0$ for all $x$, and $M(x,y)$ is symmetric in $(x,y)$.
+
+\subsection{The certificates}
+
+A certificate $r\in\{\crtL,\crtcs,\crtgt,\crtchi\}$ consists of symmetric rational matrices
+$P_r,S_r\in\Q^{45\times45}$ and rational vectors $\phi_r,w_r,v_r\in\Q^{45}$, with $v_r=0$ for
+$r\in\{\crtL,\crtcs\}$; the data are given in the accompanying files (\cref{app:data}). Put
+\begin{align*}
+  G_{1,r}(x,y)&=h\bigl(r_\theta(x,y)\bigr)-P_r(x,y)-\phi_r(x)-\phi_r(y),\\
+  Q_r(x,y)&=\lambda\,h\bigl(u_0(x,y)\bigr)+(1-\lambda)\bigl(P_r(x,y)+\phi_r(x)+\phi_r(y)\bigr)-\tfrac12\bigl(h(x)+h(y)\bigr)\\
+  &\quad-S_r(x,y)-(\plim-x)\,w_r(y)-(\plim-y)\,w_r(x),
+\end{align*}
+and, with $\tilde h(x,y)=\frac12(h(x)+h(y))$ and $\tilde\psi(x,y)=\frac12(\psi(x)+\psi(y))$,
+\begin{align*}
+  G_{2,\crtL}&=Q_{\crtL}+\Lf\,\tilde h,\\
+  G_{2,\crtcs}&=Q_{\crtcs}+\Lf\,\tilde h-c_s\,\tilde\psi,\\
+  G_{2,\crtgt}(x,y)&=Q_{\crtgt}(x,y)-g_t\,\tilde h(x,y)\\
+  &\quad-\bigl(\delta-h(x)\bigr)v_{\crtgt}(y)-\bigl(\delta-h(y)\bigr)v_{\crtgt}(x),\\
+  G_{2,\crtchi}(x,y)&=Q_{\crtchi}(x,y)+\Lf\,\tilde h(x,y)-\chi\bigl(\tilde h(x,y)-\Hc\bigr)\\
+  &\quad-\bigl(h(x)-\Hc\bigr)v_{\crtchi}(y)-\bigl(h(y)-\Hc\bigr)v_{\crtchi}(x),
+\end{align*}
+where
+\[
+  \Lf=\frac{33083}{50000000},\qquad c_s=\frac{94691}{2000000},\qquad
+  g_t=\frac{152303}{10000000},\qquad \chi=\frac{36061}{2000000}.
+\]
+All these functions are continuous and symmetric on $[0,1]^2$.
+
+\begin{complemma}\label{clem:certs}
+  For each $r\in\{\crtL,\crtcs,\crtgt,\crtchi\}$: the matrices $P_r$ and $S_r$ are positive
+  semidefinite, the vectors $w_r$ and $v_r$ are entrywise nonnegative, and
+  \[
+    G_{1,r}(x,y)\ge0,\qquad G_{2,r}(x,y)\ge0\qquad\text{for all }(x,y)\in[0,1]^2 .
+  \]
+\end{complemma}
+
+The sign conditions are finite checks in exact arithmetic, and positive semidefiniteness is
+certified by a Cholesky factorisation in interval arithmetic. The eight two-variable
+inequalities are verified by interval arithmetic on a subdivision of $[0,1]^2$ into boxes, with
+separate estimates near the edges where $h$ is singular; see \cref{sec:verification}.
+
+The four certificates play different roles. $\crtL$ shows that a single step loses at most
+$\Lf H(\mu)$; since $\Lf\approx6.6\cdot10^{-4}$, this loss is very small. $\crtcs$ adds a gain
+proportional to the mass of $\mu$ above $t_0$, measured by $\Psi(\mu)$. $\crtgt$ shows that a step
+of low entropy, $H(\mu)\le\delta$, has a definite gain $g_tH(\mu)$; the multiplier $v_{\crtgt}$ is
+how the condition $H(\mu)\le\delta$ enters. $\crtchi$ similarly rewards a step of high entropy,
+$H(\mu)\ge\Hc$, in proportion to the excess $H(\mu)-\Hc$.
+
+\subsection{The lifting lemma}
+
+\begin{lemma}\label{lem:lift}
+  Assume \cref{clem:certs}. Let $\mu$ be a finitely supported probability measure on $[0,1]$ with
+  $\int x\,d\mu\le\plim$, and let $J$ be a finitely supported self-coupling of $\mu$ with
+  $J\succeq\mu\otimes\mu$. Then
+  \begin{enumerate}[label=\textup{(B\arabic*)}]
+    \item $\cE(\mu,J)\ge-\Lf H(\mu)$;
+    \item $\cE(\mu,J)\ge-\Lf H(\mu)+c_s\Psi(\mu)$;
+    \item if $H(\mu)\le\delta$, then $\cE(\mu,J)\ge g_tH(\mu)$;
+    \item $\cE(\mu,J)\ge-\Lf H(\mu)+\chi\,\pos{H(\mu)-\Hc}$.
+  \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+  \emph{Step 1: the core bound.} We show that for every $r$,
+  \begin{equation}\label{eq:core}
+    \cE(\mu,J)\ \ge\ \iint Q_r\,d(\mu\otimes\mu).
+  \end{equation}
+  Since $J$ is a nonnegative measure and $G_{1,r}\ge0$,
+  \[
+    \iint h(r_\theta)\,dJ\ \ge\ \iint\bigl(P_r(x,y)+\phi_r(x)+\phi_r(y)\bigr)\,dJ(x,y).
+  \]
+  Write $P_r=\sum_\ell\kappa_\ell\,b_\ell b_\ell^\top$ with $\kappa_\ell\ge0$ (spectral decomposition), and
+  $\varphi_\ell(x)=b_\ell^\top\epsd(x)$, so that $P_r(x,y)=\sum_\ell\kappa_\ell\varphi_\ell(x)\varphi_\ell(y)$. By
+  \cref{def:loewner}, applied to each $\varphi_\ell$,
+  \[
+    \iint P_r\,dJ=\sum_\ell\kappa_\ell\iint\varphi_\ell(x)\varphi_\ell(y)\,dJ
+      \ \ge\ \sum_\ell\kappa_\ell\iint\varphi_\ell(x)\varphi_\ell(y)\,d(\mu\otimes\mu)=\iint P_r\,d(\mu\otimes\mu).
+  \]
+  Since $J$ and $\mu\otimes\mu$ both have marginals $\mu$,
+  \[
+    \iint\bigl(\phi_r(x)+\phi_r(y)\bigr)\,dJ=2\int\phi_r\,d\mu=\iint\bigl(\phi_r(x)+\phi_r(y)\bigr)\,d(\mu\otimes\mu);
+  \]
+  this is why $\phi_r$ needs no sign condition. As $1-\lambda>0$ and
+  $\iint\tilde h\,d(\mu\otimes\mu)=H(\mu)$, we obtain
+  \[
+    \cE(\mu,J)\ \ge\ \iint\Bigl[\lambda h(u_0)+(1-\lambda)\bigl(P_r(x,y)+\phi_r(x)+\phi_r(y)\bigr)-\tilde h\Bigr]\,d(\mu\otimes\mu).
+  \]
+  The integrand differs from $Q_r$ by $S_r(x,y)+(\plim-x)w_r(y)+(\plim-y)w_r(x)$, whose integral is
+  nonnegative: with $\bar e=\int\epsd\,d\mu\in\R^{45}$,
+  \[
+    \iint S_r\,d(\mu\otimes\mu)=\bar e^\top S_r\,\bar e\ \ge\ 0,
+  \]
+  because $S_r\succeq0$, and
+  \[
+    \iint\bigl[(\plim-x)w_r(y)+(\plim-y)w_r(x)\bigr]\,d(\mu\otimes\mu)
+      =2\Bigl(\plim-\int x\,d\mu\Bigr)\int w_r\,d\mu\ \ge\ 0,
+  \]
+  because $\int x\,d\mu\le\plim$ and $w_r(y)\ge0$. This proves~\eqref{eq:core}.
+
+  \emph{Step 2: the four bounds.} In each case we integrate the inequality $G_{2,r}\ge0$ against
+  $\mu\otimes\mu$ and combine it with~\eqref{eq:core}, using
+  $\iint\tilde h\,d(\mu\otimes\mu)=H(\mu)$ and $\iint\tilde\psi\,d(\mu\otimes\mu)=\Psi(\mu)$.
+
+  (B1) With $r=\crtL$: $\iint Q_{\crtL}\,d(\mu\otimes\mu)\ge-\Lf H(\mu)$.
+
+  (B2) With $r=\crtcs$: $\iint Q_{\crtcs}\,d(\mu\otimes\mu)\ge-\Lf H(\mu)+c_s\Psi(\mu)$.
+
+  (B3) With $r=\crtgt$:
+  \[
+    \iint Q_{\crtgt}\,d(\mu\otimes\mu)\ \ge\ g_tH(\mu)+2\bigl(\delta-H(\mu)\bigr)\int v_{\crtgt}\,d\mu\ \ge\ g_tH(\mu),
+  \]
+  since $H(\mu)\le\delta$ and $v_{\crtgt}(y)\ge0$.
+
+  (B4) If $H(\mu)<\Hc$ the claim is (B1). If $H(\mu)\ge\Hc$, take $r=\crtchi$:
+  \begin{align*}
+    \iint Q_{\crtchi}\,d(\mu\otimes\mu)&\ \ge\ -\Lf H(\mu)+\chi\bigl(H(\mu)-\Hc\bigr)
+      +2\bigl(H(\mu)-\Hc\bigr)\int v_{\crtchi}\,d\mu\\
+    &\ \ge\ -\Lf H(\mu)+\chi\bigl(H(\mu)-\Hc\bigr),
+  \end{align*}
+  since $v_{\crtchi}(y)\ge0$.
+\end{proof}
+
+\begin{remark}\label{rem:lift}
+  The multipliers $w_r$ and $v_r$ are the reason the certificates can be valid at all: without them,
+  $G_{2,r}\ge0$ would have to hold also at points $(x,y)$ that cannot come from a law with mean at
+  most $\plim$ (resp.\ with $H(\mu)\le\delta$ or $H(\mu)\ge\Hc$), and in particular at $x=y$ close to
+  $1/2$, where the surplus is negative. Multiplying the constraint $\plim-x\ge0$ (which holds on
+  average) by a nonnegative function of $y$ and symmetrising is the continuous analogue of the
+  reformulation--linearisation technique for quadratic programs. In the same way the matrix $S_r$ is
+  a positive semidefinite slack that is integrated away.
+\end{remark}
