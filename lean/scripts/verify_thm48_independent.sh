@@ -7,7 +7,7 @@
 #
 # What it does (all output goes to <workdir>/evidence):
 #   * clones REPO_URL into <workdir>/union-closed-lean and checks out COMMIT (detached); refuses to run
-#     if Statements.lean does not have the reference sha256 or Thm48.lean no longer states
+#     if Statements.lean does not have one of the reviewed sha256 values (STMT_SHAS) or Thm48.lean no longer states
 #     `theorem thm48 : Thm48Claim`;
 #   * records hashes, git status, toolchain versions and a keyword scan (sorry/axiom/native_decide/...);
 #   * builds every heavy stage in batches of *_JOBS modules (Lake itself starts all modules at once):
@@ -29,8 +29,14 @@
 set -uo pipefail
 W=${1:?usage: verify_thm48_independent.sh <workdir>}
 REPO_URL=${REPO_URL:-https://github.com/qch7/union-closed-lean.git}
-COMMIT=${COMMIT:-91b788f031f1671fd6c0be1b2d60a07dc3927972}
-STMT_SHA=27b16a50df616de8ee2c3346253fe2038cb1e812a55636256891b1b880743f91
+# default: the commit of the 2026-12-04 run (recorded then as 91b788f0; same tree 3bc3d4aa after the
+# author-metadata rewrite of the history)
+COMMIT=${COMMIT:-9733211a88d6276fc67aafc3920d93f5173f3634}
+# sha256 of every reviewed version of Statements.lean; the versions differ only in comments
+#   27b16a50...  first public commit (used by the 2026-12-04 run)
+#   80d75823...  stale proof-status comments updated (2026-12-04)
+STMT_SHAS="27b16a50df616de8ee2c3346253fe2038cb1e812a55636256891b1b880743f91
+80d7582341b9d445f4e5182b3bd87f55f8e3f9b672e0bb96d54a8f5fbd41cc7b"
 EV=$W/evidence; AUD=$W/audit; REPO=$W/union-closed-lean; L=$REPO/lean
 mkdir -p "$EV" "$AUD"
 export PATH=$HOME/.elan/bin:$PATH
@@ -107,7 +113,7 @@ fi
 cd "$REPO" && git checkout -q --detach "$COMMIT" || finish FAIL_CHECKOUT 1
 [ "$(git rev-parse HEAD)" = "$COMMIT" ] || finish FAIL_COMMIT 1
 sha256sum lean/UCFormal/Statements.lean lean/UCFormal/Thm48.lean lean/lean-toolchain lean/lake-manifest.json lean/lakefile.toml > "$EV/hashes_before.txt"
-[ "$(sha256sum lean/UCFormal/Statements.lean | cut -d' ' -f1)" = "$STMT_SHA" ] || finish FAIL_STATEMENT_SHA 1
+echo "$STMT_SHAS" | grep -qx "$(sha256sum lean/UCFormal/Statements.lean | cut -d' ' -f1)" || finish FAIL_STATEMENT_SHA 1
 grep -q '^theorem thm48 : Thm48Claim :=' lean/UCFormal/Thm48.lean || finish FAIL_THM48_TYPE 1
 git status --porcelain > "$EV/git_status_before.txt"
 # keyword scan: code lines only (lines that are not inside comments are hard to isolate in bash, so we

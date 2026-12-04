@@ -1,0 +1,3035 @@
+✔ [18250/18307] Built UCFormal.PcComp (598ms)
+⚠ [18254/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18257/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18259/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18266/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18268/18307] Built UCFormal.PcSound1 (3.7s)
+✔ [18270/18307] Built UCFormal.PcData (8.8s)
+✔ [18272/18307] Built UCFormal.PcSound2 (4.2s)
+✔ [18274/18307] Built UCFormal.PcCoef (785ms)
+✔ [18276/18307] Built UCFormal.PcSound3 (4.2s)
+✔ [18278/18307] Built UCFormal.PcSound4 (5.4s)
+⚠ [18280/18307] Built UCFormal.PcDefs (15s)
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18281/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18282/18307] Built UCFormal.PcSound5 (8.1s)
+✔ [18284/18307] Built UCFormal.PcSound6 (7.9s)
+✔ [18286/18307] Built UCFormal.PcSound7 (4.5s)
+✔ [18288/18307] Built UCFormal.PcReduce1 (12s)
+⚠ [18290/18307] Built UCFormal.PcReduce2 (6.4s)
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Built UCFormal.PcReduce3 (3.6s)
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18294/18307] Built UCFormal.PcSplit (4.2s)
+✔ [18296/18307] Built UCFormal.PcRun_000 (163s)
+✔ [18298/18307] Built UCFormal.PcRun_003 (170s)
+✔ [18300/18307] Built UCFormal.PcRun_004 (172s)
+✔ [18302/18307] Built UCFormal.PcRun_002 (172s)
+✔ [18304/18307] Built UCFormal.PcRun_001 (174s)
+✔ [18306/18307] Built UCFormal.PcRun_005 (183s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_010 (134s)
+✔ [18298/18307] Built UCFormal.PcRun_009 (162s)
+✔ [18300/18307] Built UCFormal.PcRun_006 (180s)
+✔ [18302/18307] Built UCFormal.PcRun_008 (189s)
+✔ [18304/18307] Built UCFormal.PcRun_011 (195s)
+✔ [18306/18307] Built UCFormal.PcRun_007 (199s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_014 (170s)
+✔ [18298/18307] Built UCFormal.PcRun_015 (211s)
+✔ [18300/18307] Built UCFormal.PcRun_016 (214s)
+✔ [18302/18307] Built UCFormal.PcRun_013 (223s)
+✔ [18304/18307] Built UCFormal.PcRun_017 (225s)
+✔ [18306/18307] Built UCFormal.PcRun_012 (240s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_023 (179s)
+✔ [18298/18307] Built UCFormal.PcRun_020 (182s)
+✔ [18300/18307] Built UCFormal.PcRun_021 (183s)
+✔ [18302/18307] Built UCFormal.PcRun_022 (197s)
+✔ [18304/18307] Built UCFormal.PcRun_019 (214s)
+✔ [18306/18307] Built UCFormal.PcRun_018 (218s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_024 (162s)
+✔ [18298/18307] Built UCFormal.PcRun_025 (168s)
+✔ [18300/18307] Built UCFormal.PcRun_029 (175s)
+✔ [18302/18307] Built UCFormal.PcRun_027 (180s)
+✔ [18304/18307] Built UCFormal.PcRun_026 (182s)
+✔ [18306/18307] Built UCFormal.PcRun_028 (184s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_035 (113s)
+✔ [18298/18307] Built UCFormal.PcRun_031 (117s)
+✔ [18300/18307] Built UCFormal.PcRun_030 (127s)
+✔ [18302/18307] Built UCFormal.PcRun_032 (132s)
+✔ [18304/18307] Built UCFormal.PcRun_034 (140s)
+✔ [18306/18307] Built UCFormal.PcRun_033 (145s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_036 (154s)
+✔ [18298/18307] Built UCFormal.PcRun_041 (154s)
+✔ [18300/18307] Built UCFormal.PcRun_040 (173s)
+✔ [18302/18307] Built UCFormal.PcRun_038 (206s)
+✔ [18304/18307] Built UCFormal.PcRun_037 (211s)
+✔ [18306/18307] Built UCFormal.PcRun_039 (212s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_045 (171s)
+✔ [18298/18307] Built UCFormal.PcRun_047 (180s)
+✔ [18300/18307] Built UCFormal.PcRun_046 (186s)
+✔ [18302/18307] Built UCFormal.PcRun_042 (207s)
+✔ [18304/18307] Built UCFormal.PcRun_043 (229s)
+✔ [18306/18307] Built UCFormal.PcRun_044 (230s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_050 (144s)
+✔ [18298/18307] Built UCFormal.PcRun_053 (172s)
+✔ [18300/18307] Built UCFormal.PcRun_051 (181s)
+✔ [18302/18307] Built UCFormal.PcRun_052 (187s)
+✔ [18304/18307] Built UCFormal.PcRun_049 (202s)
+✔ [18306/18307] Built UCFormal.PcRun_048 (224s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_054 (172s)
+✔ [18298/18307] Built UCFormal.PcRun_059 (179s)
+✔ [18300/18307] Built UCFormal.PcRun_056 (180s)
+✔ [18302/18307] Built UCFormal.PcRun_058 (190s)
+✔ [18304/18307] Built UCFormal.PcRun_055 (193s)
+✔ [18306/18307] Built UCFormal.PcRun_057 (199s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_064 (177s)
+✔ [18298/18307] Built UCFormal.PcRun_060 (180s)
+✔ [18300/18307] Built UCFormal.PcRun_063 (215s)
+✔ [18302/18307] Built UCFormal.PcRun_061 (237s)
+✔ [18304/18307] Built UCFormal.PcRun_065 (245s)
+✔ [18306/18307] Built UCFormal.PcRun_062 (246s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_071 (195s)
+✔ [18298/18307] Built UCFormal.PcRun_070 (212s)
+✔ [18300/18307] Built UCFormal.PcRun_069 (268s)
+✔ [18302/18307] Built UCFormal.PcRun_068 (279s)
+✔ [18304/18307] Built UCFormal.PcRun_067 (280s)
+✔ [18306/18307] Built UCFormal.PcRun_066 (284s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_077 (162s)
+✔ [18298/18307] Built UCFormal.PcRun_073 (179s)
+✔ [18300/18307] Built UCFormal.PcRun_075 (186s)
+✔ [18302/18307] Built UCFormal.PcRun_074 (190s)
+✔ [18304/18307] Built UCFormal.PcRun_072 (190s)
+✔ [18306/18307] Built UCFormal.PcRun_076 (201s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_079 (150s)
+✔ [18298/18307] Built UCFormal.PcRun_080 (167s)
+✔ [18300/18307] Built UCFormal.PcRun_082 (168s)
+✔ [18302/18307] Built UCFormal.PcRun_083 (172s)
+✔ [18304/18307] Built UCFormal.PcRun_078 (172s)
+✔ [18306/18307] Built UCFormal.PcRun_081 (178s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18307] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18307] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18307] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18307] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18307] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18307] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18307] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18307] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18307] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18307] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18307] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18307] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18307] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18307] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18307] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18307] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18307] Built UCFormal.PcRun_084 (206s)
+✔ [18298/18307] Built UCFormal.PcRun_089 (267s)
+✔ [18300/18307] Built UCFormal.PcRun_085 (275s)
+✔ [18302/18307] Built UCFormal.PcRun_088 (282s)
+✔ [18304/18307] Built UCFormal.PcRun_086 (283s)
+✔ [18306/18307] Built UCFormal.PcRun_087 (297s)
+Build completed successfully (18307 jobs).
+⚠ [18258/18305] Replayed UCFormal.Numerics
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18305] Ran UCFormal.Numerics:irArts
+warning: UCFormal/Numerics.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18305] Replayed UCFormal.K2Series
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/K2Series.lean:57:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/K2Series.lean:67:38: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18261/18305] Ran UCFormal.K2Series:irArts
+warning: UCFormal/K2Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18305] Replayed UCFormal.F42Bdry
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/F42Bdry.lean:63:39: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:25: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:90:52: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/F42Bdry.lean:308:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:313:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:320:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Bdry.lean:299:18: This simp argument is unused:
+  hb0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K2, hb1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18263/18305] Ran UCFormal.F42Bdry:irArts
+warning: UCFormal/F42Bdry.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18305] Replayed UCFormal.HbBound
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18305] Ran UCFormal.HbBound:irArts
+warning: UCFormal/HbBound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/HbBound.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18305] Replayed UCFormal.F42Sound
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18305] Ran UCFormal.F42Sound:irArts
+warning: UCFormal/F42Sound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18305] Replayed UCFormal.F42Sound2
+warning: UCFormal/F42Sound2.lean:68:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:76:20: `Int.ofNat_eq_coe` has been deprecated: Use `Int.ofNat_eq_natCast` instead
+
+Hint: Replace the deprecated name:
+  Int.ofNat_eq_c̵o̵e̵n̲a̲t̲C̲a̲s̲t̲
+warning: UCFormal/F42Sound2.lean:88:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: UCFormal/F42Sound2.lean:89:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18278/18305] Replayed UCFormal.F42Sound3
+warning: UCFormal/F42Sound3.lean:219:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: UCFormal/F42Sound3.lean:230:8: Unused tactic linter: `dsimp only at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18286/18305] Replayed UCFormal.PcDefs
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/PcDefs.lean:140:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcDefs.lean:141:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcDefs.lean:144:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18305] Ran UCFormal.PcDefs:irArts
+warning: UCFormal/PcDefs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18305] Replayed UCFormal.PcReduce2
+warning: UCFormal/PcReduce2.lean:32:52: This simp argument is unused:
+  Finset.sum_range_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Lin.ev, Lin.var, rops]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: UCFormal/PcReduce2.lean:143:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:152:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: UCFormal/PcReduce2.lean:195:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:70: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:195:86: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: UCFormal/PcReduce2.lean:222:21: This simp argument is unused:
+  hs'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hs, ite_false, Bool.false_eq_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18292/18305] Replayed UCFormal.PcReduce3
+warning: UCFormal/PcReduce3.lean:33:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: UCFormal/PcReduce3.lean:37:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18296/18305] Built UCFormal.PcRun_094 (33s)
+✔ [18298/18305] Built UCFormal.PcRun_090 (161s)
+✔ [18300/18305] Built UCFormal.PcRun_093 (170s)
+✔ [18302/18305] Built UCFormal.PcRun_091 (182s)
+✔ [18304/18305] Built UCFormal.PcRun_092 (217s)
+Build completed successfully (18305 jobs).

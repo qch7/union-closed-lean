@@ -1,0 +1,832 @@
+⚠ [18250/18297] Built UCFormal.Abel (8.5s)
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18297] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18297] Built UCFormal.Dual (3.9s)
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18297] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18297] Built UCFormal.Params (3.9s)
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18297] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18297] Built UCFormal.CertLemmas (4.1s)
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18297] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18297] Built UCFormal.DualProof (5.9s)
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18297] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18297] Built UCFormal.Reflect (3.9s)
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18297] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18297] Built UCFormal.ReflectSound (3.8s)
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18297] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18297] Built UCFormal.ReflectFast (4.6s)
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18297] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18297] Built UCFormal.DualC_1_25 (21s)
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18297] Ran UCFormal.DualC_1_25:irArts
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18297] Built UCFormal.DualC_101_125 (50s)
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18297] Ran UCFormal.DualC_101_125:irArts
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18297] Built UCFormal.DualC_126_150 (55s)
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18297] Ran UCFormal.DualC_126_150:irArts
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18297] Built UCFormal.DualC_151_175 (61s)
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18297] Ran UCFormal.DualC_151_175:irArts
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18297] Built UCFormal.DualC_1026_1050 (272s)
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18297] Ran UCFormal.DualC_1026_1050:irArts
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18297] Built UCFormal.DualC_1076_1100 (280s)
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18297] Ran UCFormal.DualC_1076_1100:irArts
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18297] Built UCFormal.DualC_1051_1075 (286s)
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18297] Ran UCFormal.DualC_1051_1075:irArts
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18297] Built UCFormal.DualC_1001_1025 (296s)
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18297] Ran UCFormal.DualC_1001_1025:irArts
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18297] Built UCFormal.DualC_1101_1125 (302s)
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18297] Ran UCFormal.DualC_1101_1125:irArts
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18297] Built UCFormal.DualC_1151_1175 (312s)
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18297] Ran UCFormal.DualC_1151_1175:irArts
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18297] Built UCFormal.DualC_1176_1200 (329s)
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18297] Ran UCFormal.DualC_1176_1200:irArts
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18297] Built UCFormal.DualC_1226_1250 (331s)
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18297] Ran UCFormal.DualC_1226_1250:irArts
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18297] Built UCFormal.DualC_1126_1150 (335s)
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18291/18297] Ran UCFormal.DualC_1126_1150:irArts
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18297] Built UCFormal.DualC_1251_1275 (351s)
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18297] Ran UCFormal.DualC_1251_1275:irArts
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18297] Built UCFormal.DualC_1276_1299 (352s)
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18297] Ran UCFormal.DualC_1276_1299:irArts
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18297] Built UCFormal.DualC_1201_1225 (354s)
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18297] Ran UCFormal.DualC_1201_1225:irArts
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).
+⚠ [18250/18297] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18297] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18297] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18297] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18297] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18297] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18297] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18297] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18297] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18297] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18297] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18297] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18297] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18297] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18297] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18297] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18297] Built UCFormal.DualC_26_50 (32s)
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18297] Ran UCFormal.DualC_26_50:irArts
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18297] Built UCFormal.DualC_51_75 (34s)
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18297] Ran UCFormal.DualC_51_75:irArts
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18297] Built UCFormal.DualC_176_200 (70s)
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18297] Ran UCFormal.DualC_176_200:irArts
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18297] Built UCFormal.DualC_226_250 (71s)
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18297] Ran UCFormal.DualC_226_250:irArts
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18297] Built UCFormal.DualC_201_225 (72s)
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18297] Ran UCFormal.DualC_201_225:irArts
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18297] Built UCFormal.DualC_251_275 (75s)
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18297] Ran UCFormal.DualC_251_275:irArts
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18297] Built UCFormal.DualC_276_300 (101s)
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18297] Ran UCFormal.DualC_276_300:irArts
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18297] Built UCFormal.DualC_326_350 (102s)
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18297] Ran UCFormal.DualC_326_350:irArts
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18297] Built UCFormal.DualC_301_325 (105s)
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18297] Ran UCFormal.DualC_301_325:irArts
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18297] Built UCFormal.DualC_376_400 (114s)
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18297] Ran UCFormal.DualC_376_400:irArts
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18297] Built UCFormal.DualC_351_375 (115s)
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18297] Ran UCFormal.DualC_351_375:irArts
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18297] Built UCFormal.DualC_401_425 (120s)
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18297] Ran UCFormal.DualC_401_425:irArts
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18297] Built UCFormal.DualC_426_450 (129s)
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18291/18297] Ran UCFormal.DualC_426_450:irArts
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18297] Built UCFormal.DualC_451_475 (130s)
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18297] Ran UCFormal.DualC_451_475:irArts
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18297] Built UCFormal.DualC_476_500 (142s)
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18297] Ran UCFormal.DualC_476_500:irArts
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18297] Built UCFormal.DualC_501_525 (151s)
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18297] Ran UCFormal.DualC_501_525:irArts
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).
+⚠ [18250/18297] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18297] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18297] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18297] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18297] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18297] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18297] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18297] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18297] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18297] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18297] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18297] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18297] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18297] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18297] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18297] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18297] Built UCFormal.DualC_76_100 (36s)
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18297] Ran UCFormal.DualC_76_100:irArts
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18297] Built UCFormal.DualC_526_550 (156s)
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18297] Ran UCFormal.DualC_526_550:irArts
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18297] Built UCFormal.DualC_551_575 (161s)
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18297] Ran UCFormal.DualC_551_575:irArts
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18297] Built UCFormal.DualC_601_625 (180s)
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18297] Ran UCFormal.DualC_601_625:irArts
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18297] Built UCFormal.DualC_576_600 (186s)
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18297] Ran UCFormal.DualC_576_600:irArts
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18297] Built UCFormal.DualC_701_725 (199s)
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18297] Ran UCFormal.DualC_701_725:irArts
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18297] Built UCFormal.DualC_626_650 (202s)
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18297] Ran UCFormal.DualC_626_650:irArts
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18297] Built UCFormal.DualC_676_700 (203s)
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18297] Ran UCFormal.DualC_676_700:irArts
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18297] Built UCFormal.DualC_651_675 (211s)
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18297] Ran UCFormal.DualC_651_675:irArts
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18297] Built UCFormal.DualC_776_800 (214s)
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18297] Ran UCFormal.DualC_776_800:irArts
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18297] Built UCFormal.DualC_751_775 (217s)
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18297] Ran UCFormal.DualC_751_775:irArts
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18297] Built UCFormal.DualC_801_825 (221s)
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18297] Ran UCFormal.DualC_801_825:irArts
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18297] Built UCFormal.DualC_826_850 (228s)
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18291/18297] Ran UCFormal.DualC_826_850:irArts
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18297] Built UCFormal.DualC_726_750 (229s)
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18297] Ran UCFormal.DualC_726_750:irArts
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18297] Built UCFormal.DualC_851_875 (246s)
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18297] Ran UCFormal.DualC_851_875:irArts
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18297] Built UCFormal.DualC_876_900 (256s)
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18297] Ran UCFormal.DualC_876_900:irArts
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).
+⚠ [18250/18273] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18273] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18273] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18273] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18273] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18273] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18273] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18273] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18273] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18273] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18273] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18273] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18273] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18273] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18273] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18273] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18273] Built UCFormal.DualC_901_925 (200s)
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18273] Ran UCFormal.DualC_901_925:irArts
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18273] Built UCFormal.DualC_926_950 (208s)
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18273] Ran UCFormal.DualC_926_950:irArts
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18273] Built UCFormal.DualC_951_975 (209s)
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18273] Ran UCFormal.DualC_951_975:irArts
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18273] Built UCFormal.DualC_976_1000 (217s)
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18273] Ran UCFormal.DualC_976_1000:irArts
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18273 jobs).
+⚠ [18250/18297] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18297] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18297] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18297] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18297] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18297] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18297] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18297] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18297] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18297] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18297] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18297] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18297] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18297] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18297] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18297] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18297] Replayed UCFormal.DualC_1001_1025
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18297] Ran UCFormal.DualC_1001_1025:irArts
+warning: UCFormal/DualC_1001_1025.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18297] Replayed UCFormal.DualC_101_125
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18297] Ran UCFormal.DualC_101_125:irArts
+warning: UCFormal/DualC_101_125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18297] Replayed UCFormal.DualC_1026_1050
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18297] Ran UCFormal.DualC_1026_1050:irArts
+warning: UCFormal/DualC_1026_1050.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18297] Replayed UCFormal.DualC_1051_1075
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18297] Ran UCFormal.DualC_1051_1075:irArts
+warning: UCFormal/DualC_1051_1075.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18297] Replayed UCFormal.DualC_1076_1100
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18297] Ran UCFormal.DualC_1076_1100:irArts
+warning: UCFormal/DualC_1076_1100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18297] Replayed UCFormal.DualC_1101_1125
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18297] Ran UCFormal.DualC_1101_1125:irArts
+warning: UCFormal/DualC_1101_1125.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18297] Replayed UCFormal.DualC_1126_1150
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18297] Ran UCFormal.DualC_1126_1150:irArts
+warning: UCFormal/DualC_1126_1150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18297] Replayed UCFormal.DualC_1151_1175
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18297] Ran UCFormal.DualC_1151_1175:irArts
+warning: UCFormal/DualC_1151_1175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18297] Replayed UCFormal.DualC_1176_1200
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18297] Ran UCFormal.DualC_1176_1200:irArts
+warning: UCFormal/DualC_1176_1200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18297] Replayed UCFormal.DualC_1201_1225
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18297] Ran UCFormal.DualC_1201_1225:irArts
+warning: UCFormal/DualC_1201_1225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18297] Replayed UCFormal.DualC_1226_1250
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18297] Ran UCFormal.DualC_1226_1250:irArts
+warning: UCFormal/DualC_1226_1250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18297] Replayed UCFormal.DualC_1251_1275
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18297] Ran UCFormal.DualC_1251_1275:irArts
+warning: UCFormal/DualC_1251_1275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18297] Replayed UCFormal.DualC_1_25
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18291/18297] Ran UCFormal.DualC_1_25:irArts
+warning: UCFormal/DualC_1_25.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18297] Replayed UCFormal.DualC_126_150
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18297] Replayed UCFormal.DualC_1276_1299
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18297] Ran UCFormal.DualC_1276_1299:irArts
+warning: UCFormal/DualC_1276_1299.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18297] Replayed UCFormal.DualC_151_175
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18297] Ran UCFormal.DualC_151_175:irArts
+warning: UCFormal/DualC_151_175.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18297] Ran UCFormal.DualC_126_150:irArts
+warning: UCFormal/DualC_126_150.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).
+⚠ [18250/18297] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18297] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18297] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18297] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18297] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18297] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18297] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18297] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18297] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18297] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18297] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18297] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18297] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18297] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18297] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18297] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18297] Replayed UCFormal.DualC_176_200
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18297] Ran UCFormal.DualC_176_200:irArts
+warning: UCFormal/DualC_176_200.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18297] Replayed UCFormal.DualC_201_225
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18297] Ran UCFormal.DualC_201_225:irArts
+warning: UCFormal/DualC_201_225.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18297] Replayed UCFormal.DualC_226_250
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18297] Ran UCFormal.DualC_226_250:irArts
+warning: UCFormal/DualC_226_250.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18297] Replayed UCFormal.DualC_251_275
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18297] Ran UCFormal.DualC_251_275:irArts
+warning: UCFormal/DualC_251_275.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18297] Replayed UCFormal.DualC_26_50
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18297] Ran UCFormal.DualC_26_50:irArts
+warning: UCFormal/DualC_26_50.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18297] Replayed UCFormal.DualC_276_300
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18297] Ran UCFormal.DualC_276_300:irArts
+warning: UCFormal/DualC_276_300.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18297] Replayed UCFormal.DualC_301_325
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18297] Ran UCFormal.DualC_301_325:irArts
+warning: UCFormal/DualC_301_325.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18297] Replayed UCFormal.DualC_326_350
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18297] Ran UCFormal.DualC_326_350:irArts
+warning: UCFormal/DualC_326_350.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18297] Replayed UCFormal.DualC_351_375
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18297] Ran UCFormal.DualC_351_375:irArts
+warning: UCFormal/DualC_351_375.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18297] Replayed UCFormal.DualC_376_400
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18297] Ran UCFormal.DualC_376_400:irArts
+warning: UCFormal/DualC_376_400.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18297] Replayed UCFormal.DualC_401_425
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18297] Ran UCFormal.DualC_401_425:irArts
+warning: UCFormal/DualC_401_425.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18297] Replayed UCFormal.DualC_426_450
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18297] Ran UCFormal.DualC_426_450:irArts
+warning: UCFormal/DualC_426_450.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18297] Replayed UCFormal.DualC_451_475
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18291/18297] Ran UCFormal.DualC_451_475:irArts
+warning: UCFormal/DualC_451_475.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18297] Replayed UCFormal.DualC_476_500
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18297] Replayed UCFormal.DualC_501_525
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18297] Ran UCFormal.DualC_501_525:irArts
+warning: UCFormal/DualC_501_525.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18297] Replayed UCFormal.DualC_51_75
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18297] Ran UCFormal.DualC_51_75:irArts
+warning: UCFormal/DualC_51_75.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18297] Ran UCFormal.DualC_476_500:irArts
+warning: UCFormal/DualC_476_500.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).
+⚠ [18250/18297] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18297] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18297] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18297] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18297] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18297] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18297] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18297] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18297] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18297] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18297] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18297] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18297] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18297] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18297] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18297] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18297] Replayed UCFormal.DualC_526_550
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18297] Replayed UCFormal.DualC_551_575
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18297] Ran UCFormal.DualC_551_575:irArts
+warning: UCFormal/DualC_551_575.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18297] Replayed UCFormal.DualC_576_600
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18297] Ran UCFormal.DualC_576_600:irArts
+warning: UCFormal/DualC_576_600.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18297] Replayed UCFormal.DualC_601_625
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18297] Ran UCFormal.DualC_601_625:irArts
+warning: UCFormal/DualC_601_625.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18297] Replayed UCFormal.DualC_626_650
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18274/18297] Ran UCFormal.DualC_626_650:irArts
+warning: UCFormal/DualC_626_650.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18275/18297] Replayed UCFormal.DualC_651_675
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18297] Ran UCFormal.DualC_651_675:irArts
+warning: UCFormal/DualC_651_675.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18277/18297] Replayed UCFormal.DualC_676_700
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18278/18297] Ran UCFormal.DualC_676_700:irArts
+warning: UCFormal/DualC_676_700.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18279/18297] Replayed UCFormal.DualC_701_725
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18280/18297] Ran UCFormal.DualC_701_725:irArts
+warning: UCFormal/DualC_701_725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18281/18297] Replayed UCFormal.DualC_726_750
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18282/18297] Ran UCFormal.DualC_726_750:irArts
+warning: UCFormal/DualC_726_750.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18283/18297] Replayed UCFormal.DualC_751_775
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18284/18297] Ran UCFormal.DualC_751_775:irArts
+warning: UCFormal/DualC_751_775.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18297] Replayed UCFormal.DualC_76_100
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18297] Ran UCFormal.DualC_76_100:irArts
+warning: UCFormal/DualC_76_100.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18297] Replayed UCFormal.DualC_776_800
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18288/18297] Ran UCFormal.DualC_776_800:irArts
+warning: UCFormal/DualC_776_800.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18289/18297] Replayed UCFormal.DualC_801_825
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18290/18297] Ran UCFormal.DualC_801_825:irArts
+warning: UCFormal/DualC_801_825.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18291/18297] Replayed UCFormal.DualC_826_850
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18292/18297] Ran UCFormal.DualC_826_850:irArts
+warning: UCFormal/DualC_826_850.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18293/18297] Replayed UCFormal.DualC_851_875
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18294/18297] Ran UCFormal.DualC_851_875:irArts
+warning: UCFormal/DualC_851_875.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18295/18297] Replayed UCFormal.DualC_876_900
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18296/18297] Ran UCFormal.DualC_876_900:irArts
+warning: UCFormal/DualC_876_900.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18297/18297] Ran UCFormal.DualC_526_550:irArts
+warning: UCFormal/DualC_526_550.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18297 jobs).
+⚠ [18250/18273] Replayed UCFormal.Abel
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/Abel.lean:42:32: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:44: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: UCFormal/Abel.lean:45:53: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [18251/18273] Ran UCFormal.Abel:irArts
+warning: UCFormal/Abel.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18273] Replayed UCFormal.Dual
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18273] Ran UCFormal.Dual:irArts
+warning: UCFormal/Dual.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18273] Replayed UCFormal.DualProof
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18273] Ran UCFormal.DualProof:irArts
+warning: UCFormal/DualProof.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18273] Replayed UCFormal.CertLemmas
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18273] Ran UCFormal.CertLemmas:irArts
+warning: UCFormal/CertLemmas.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18273] Replayed UCFormal.Params
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18273] Ran UCFormal.Params:irArts
+warning: UCFormal/Params.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18273] Replayed UCFormal.Reflect
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18261/18273] Ran UCFormal.Reflect:irArts
+warning: UCFormal/Reflect.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18273] Replayed UCFormal.ReflectSound
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18263/18273] Ran UCFormal.ReflectSound:irArts
+warning: UCFormal/ReflectSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18273] Replayed UCFormal.ReflectFast
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: UCFormal/ReflectFast.lean:122:57: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_cons_succ, List.getD_cons_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18265/18273] Ran UCFormal.ReflectFast:irArts
+warning: UCFormal/ReflectFast.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18273] Replayed UCFormal.DualC_901_925
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18273] Replayed UCFormal.DualC_926_950
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18273] Ran UCFormal.DualC_926_950:irArts
+warning: UCFormal/DualC_926_950.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18273] Replayed UCFormal.DualC_951_975
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18273] Ran UCFormal.DualC_951_975:irArts
+warning: UCFormal/DualC_951_975.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18273] Replayed UCFormal.DualC_976_1000
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18273] Ran UCFormal.DualC_976_1000:irArts
+warning: UCFormal/DualC_976_1000.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18273] Ran UCFormal.DualC_901_925:irArts
+warning: UCFormal/DualC_901_925.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18273 jobs).

@@ -9,6 +9,7 @@ __pycache__/
 
 # logs, run outputs, packaged bundles
 *.log
+!verification/*/logs/*.log
 *.pkl
 *.tgz
 *.tar.gz
