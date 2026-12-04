@@ -1,0 +1,244 @@
+\section{The active set and per-step quantities}\label{sec:active}
+
+The three global ideas of this section, namely conditional fibres, coordinate orders that share a
+fixed set of high-entropy coordinates, and averages over random subsets of that set, were first
+used for this problem by Sadhu and Ursin~\cite{SadhuUrsin2026}; see \cref{subsec:relation}.
+
+\Cref{thm:weighted} controls one order of the coordinates at a time, and on its own cannot go beyond
+the single-letter limit. In this section we select a set $T$ of coordinates that carry most of the
+entropy of $A$, order $T$ uniformly at random, and record how the conditional entropy is spread
+along the random order. The result is a short list of numbers $h_k,q_k,r_k,B$ together with linear
+and nonlinear inequalities between them (\cref{lem:basic-constraints,thm:nwf,thm:fibre}). In
+\cref{sec:certificates,sec:linear} further inequalities between the same numbers are derived from
+\cref{lem:coupling}, and \cref{sec:infeasibility} shows that the whole system is
+inconsistent when every frequency is at most $\plim$.
+
+Throughout this section $\cF\subseteq\{0,1\}^n$ is union-closed with $|\cF|\ge2$, $A\sim\Unif(\cF)$,
+and
+\[
+  f(S)=H(A_S),\qquad f(j\mid S)=f(S\cup\{j\})-f(S)=H(A_j\mid A_S)\qquad(S\subseteq[n],\ j\in[n]).
+\]
+By the facts listed in \cref{sec:prelim}, $f$ is \emph{normalised} ($f(\emptyset)=0$),
+\emph{monotone} ($f(S)\le f(U)$ for $S\subseteq U$) and \emph{submodular}: $f(j\mid U)\le f(j\mid S)$
+for $S\subseteq U$, since conditioning does not increase entropy.
+
+\subsection{Threshold greedy}
+Fix $\delta=3/10$. Put $T_0=\emptyset$, and for $s=0,1,\dots$, as long as $T_s\ne[n]$ and
+$\max_{j\notin T_s}f(j\mid T_s)>\delta$, choose a maximiser
+\[
+  j_{s+1}\in\operatorname*{arg\,max}_{j\notin T_s}f(j\mid T_s),\qquad T_{s+1}=T_s\cup\{j_{s+1}\}.
+\]
+The procedure stops after at most $n$ steps. Let $N$ be the number of steps, $T=T_N$ the
+\emph{active set}, and $\bar T=[n]\setminus T$. By construction
+\begin{equation}\label{eq:greedy}
+  f(T_{s+1})-f(T_s)=\max_{j\notin T_s}f(j\mid T_s)>\delta\quad(0\le s<N),\qquad
+  H(A_j\mid A_T)\le\delta\quad(j\in\bar T).
+\end{equation}
+The case $N=0$ is disposed of in \cref{lem:N0}; from now on we assume $N\ge1$.
+
+\subsection{Per-step quantities}
+Let $\pi$ be a uniformly random bijection $\{1,\dots,N\}\to T$, independent of everything else, and
+$\pi(\le k)=\{\pi(1),\dots,\pi(k)\}$, with $\pi(\le0)=\emptyset$. All entropies below are computed
+for a fixed $\pi$, and $\E_\pi$ then averages over $\pi$. For $0\le k<N$ let
+\[
+  X_{\pi,k}=\Pr\bigl[A_{\pi(k+1)}=1\mid A_{\pi(\le k)}\bigr],
+\]
+a function of $A_{\pi(\le k)}$, and let $\mu_{\pi,k}=\mu_{\pi(k+1)\mid\pi(\le k)}$ be its law. Fix
+$t_0\in(0,\cw)$; we shall use $t_0=83/250$. Define
+\begin{align*}
+  h_k&=\E_\pi\bigl[H(A_{\pi(k+1)}\mid A_{\pi(\le k)})\bigr]=\E_\pi\Bigl[\int h\,d\mu_{\pi,k}\Bigr], &
+  q_k&=\E_\pi\Bigl[\int\pos{x-t_0}h(x)\,d\mu_{\pi,k}(x)\Bigr],\\
+  r_k&=\pos{h_k-\Hc}, &
+  B&=\tfrac1N H(A_{\bar T}\mid A_T),
+\end{align*}
+with $\Hc=21/25$. Thus $h_k$ is the average entropy contributed by the $(k+1)$-st coordinate of a
+random order of $T$; $q_k$ is the part of it carried by conditional probabilities above $t_0$,
+weighted by their excess over $t_0$; $r_k$ measures how far $h_k$ exceeds the high-entropy threshold
+$\Hc$; and $B\ge0$ is the entropy left outside $T$, normalised by $N$.
+
+\begin{lemma}\label{lem:basic-constraints}
+  Suppose $p_i\le\plim$ for all $i\in[n]$. Then for $0\le k<N$,
+  \begin{enumerate}[label=\textup{(\roman*)}]
+    \item $0\le h_k\le h(\plim)<\Hmax$;
+    \item $h_0\ge h_1\ge\dots\ge h_{N-1}$;
+    \item $\frac1N\sum_{k=0}^{N-1}h_k=\frac1N H(A_T)>\delta$;
+    \item $h_k-r_k\le\Hc$, and $q_k,r_k,B\ge0$.
+  \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+  (i) Conditioning does not increase entropy, so for every $\pi$
+  \[
+    0\le H(A_{\pi(k+1)}\mid A_{\pi(\le k)})\le H(A_{\pi(k+1)})=h(p_{\pi(k+1)})\le h(\plim),
+  \]
+  since $p_{\pi(k+1)}\le\plim<1/2$ and $h$ is increasing on $[0,1/2]$. Averaging over $\pi$ gives
+  $0\le h_k\le h(\plim)$. Finally $h(\plim)=0.96025702\ldots<\Hmax=480129/500000$, a single
+  evaluation of $h$ at a rational point.
+
+  (ii) Let $\pi'$ be $\pi$ with the values at positions $k+1$ and $k+2$ exchanged; it is again
+  uniformly distributed. Since $\pi'(\le k)=\pi(\le k)$ and $\pi'(k+1)=\pi(k+2)$,
+  \[
+    h_{k+1}=\E_\pi H\bigl(A_{\pi(k+2)}\mid A_{\pi(\le k+1)}\bigr)
+      \le\E_\pi H\bigl(A_{\pi(k+2)}\mid A_{\pi(\le k)}\bigr)
+      =\E_{\pi'} H\bigl(A_{\pi'(k+1)}\mid A_{\pi'(\le k)}\bigr)=h_k ,
+  \]
+  where the inequality is again because conditioning does not increase entropy.
+
+  (iii) For every fixed $\pi$ the chain rule gives
+  $\sum_{k<N}H(A_{\pi(k+1)}\mid A_{\pi(\le k)})=H(A_T)$, so $\sum_kh_k=H(A_T)=f(T)$. Applying the
+  chain rule instead along the greedy order and using~\eqref{eq:greedy},
+  $f(T)=\sum_{s<N}\bigl(f(T_{s+1})-f(T_s)\bigr)>N\delta$.
+
+  (iv) If $h_k\ge\Hc$ then $h_k-r_k=\Hc$; otherwise $r_k=0$ and $h_k<\Hc$. Nonnegativity of
+  $q_k$, $r_k$ and $B$ is clear from the definitions.
+\end{proof}
+
+\subsection{The random-subset inequality}
+
+The first inequality uses only that $f$ is monotone and submodular, that $T$ was built greedily, and
+that $\pi$ is uniform.
+It says that a coordinate chosen at a late step of the greedy procedure still adds more than
+$\delta$, while the early greedy steps add at least as much as a random choice would; comparing the
+two with the profile $h_0\ge h_1\ge\cdots$ bounds the average of the $h_k$ from below in terms of
+its first $m$ terms.
+
+\begin{theorem}[random-subset inequality]\label{thm:nwf}
+  For all integers $1\le m\le N$ and $0\le k\le N$,
+  \[
+    \frac1N\sum_{j<N}h_j\ \ge\ \Bigl(1-\bigl(1-\tfrac kN\bigr)^{N/m}\Bigr)\frac1N\sum_{j<m}h_j
+      +\Bigl(1-\frac kN\Bigr)\delta .
+  \]
+\end{theorem}
+
+\begin{proof}
+  Fix $m$ and $k$. Let $R$ be a uniformly random $m$-element subset of $T$, and put
+  $F=\E f(R)$. The set $\pi(\le m)$ is a uniformly random $m$-subset of $T$, and by the chain rule
+  $f(\pi(\le m))=\sum_{j<m}H(A_{\pi(j+1)}\mid A_{\pi(\le j)})$; hence
+  \begin{equation}\label{eq:Fm}
+    F=\sum_{j<m}h_j\ \ge\ 0 .
+  \end{equation}
+
+  \emph{Step 1: one greedy step.} Let $0\le s<k$ and let $R\subseteq T$ be any $m$-subset. Write
+  $R\setminus T_s=\{x_1,\dots,x_t\}$. By monotonicity, the chain rule and submodularity,
+  \[
+    f(R)-f(T_s)\le f(R\cup T_s)-f(T_s)=\sum_{\ell=1}^tf\bigl(x_\ell\mid T_s\cup\{x_1,\dots,x_{\ell-1}\}\bigr)
+      \le\sum_{\ell=1}^tf(x_\ell\mid T_s).
+  \]
+  Each $x_\ell$ lies outside $T_s$, so by the choice of $j_{s+1}$ we have
+  $f(x_\ell\mid T_s)\le f(T_{s+1})-f(T_s)$. Therefore
+  \[
+    f(R)-f(T_s)\le|R\setminus T_s|\,\bigl(f(T_{s+1})-f(T_s)\bigr).
+  \]
+  Now take expectations over $R$. Each of the $N-s$ elements of $T\setminus T_s$ lies in $R$ with
+  probability $m/N$, so $\E|R\setminus T_s|=m(N-s)/N$, and
+  $F-f(T_s)\le\frac{m(N-s)}N\bigl(f(T_{s+1})-f(T_s)\bigr)$. Rearranged,
+  \begin{equation}\label{eq:nwf-step}
+    F-f(T_{s+1})\ \le\ \Bigl(1-\frac N{m(N-s)}\Bigr)\bigl(F-f(T_s)\bigr)\qquad(0\le s<k).
+  \end{equation}
+
+  \emph{Step 2: the first $k$ steps.} We claim
+  \begin{equation}\label{eq:nwf-k}
+    f(T_k)\ \ge\ \Bigl(1-\bigl(1-\tfrac kN\bigr)^{N/m}\Bigr)F .
+  \end{equation}
+  If $f(T_k)\ge F$ this holds because $F\ge0$ and the bracket lies in $[0,1]$; for $k=0$ the
+  bracket vanishes and~\eqref{eq:nwf-k} reads $f(\emptyset)\ge0$.
+  Otherwise $f(T_k)<F$, and by monotonicity $F-f(T_s)>0$ for all $s\le k$. Then the factor
+  $1-N/(m(N-s))$ in~\eqref{eq:nwf-step} must be positive for every $s<k$, since the left-hand side
+  is positive. By Bernoulli's inequality $(1+u)^\rho\ge1+\rho u$, valid for $\rho\ge1$ and $u\ge-1$,
+  applied with $\rho=N/m$ and $u=-1/(N-s)$,
+  \[
+    0\ <\ 1-\frac N{m(N-s)}\ \le\ \Bigl(\frac{N-s-1}{N-s}\Bigr)^{N/m}\qquad(0\le s<k).
+  \]
+  Multiplying the inequalities~\eqref{eq:nwf-step} for $s=0,\dots,k-1$, all of whose factors are
+  positive, and using $f(T_0)=0$, the product telescopes:
+  \[
+    F-f(T_k)\ \le\ \prod_{s=0}^{k-1}\Bigl(\frac{N-s-1}{N-s}\Bigr)^{N/m}F=\Bigl(\frac{N-k}N\Bigr)^{N/m}F ,
+  \]
+  which is~\eqref{eq:nwf-k}.
+
+  \emph{Step 3: the remaining steps.} By~\eqref{eq:greedy},
+  $f(T)-f(T_k)=\sum_{s=k}^{N-1}\bigl(f(T_{s+1})-f(T_s)\bigr)\ge(N-k)\delta$. Adding this
+  to~\eqref{eq:nwf-k}, substituting~\eqref{eq:Fm} and $f(T)=\sum_{j<N}h_j$
+  (\cref{lem:basic-constraints}(iii)), and dividing by $N$ gives the theorem.
+\end{proof}
+
+\subsection{The fibre inequality}
+
+The second inequality is where \cref{thm:weighted} enters. Conditioning $\cF$ on the values of the
+first $k$ coordinates of the random order produces a union-closed fibre, and \cref{thm:weighted}
+applies to the fibre with the remaining coordinates of $T$ first and those of $\bar T$ last. The
+coordinates of $\bar T$ have small conditional entropy and are charged to $B$; for those of $T$ we
+keep only the part of the weighted sum carried by conditional frequencies above $t_0$, and the
+exchangeability of the random order turns the resulting inequality into a statement about $q_k$.
+
+\begin{theorem}[fibre inequality]\label{thm:fibre}
+  For $0\le k<N$,
+  \[
+    q_k\ \ge\ \frac{\cw-t_0}{N-k}\sum_{j=k}^{N-1}h_j\;-\;(1-\cw)\frac{N}{N-k}\,B .
+  \]
+\end{theorem}
+
+\begin{proof}
+  Fix $k$ and a bijection $\pi$, put $S=\pi(\le k)$, and fix an ordering of $\bar T$. For
+  $a\in\supp(A_S)$ and $u\notin S$ let $p_u(a)=\Pr[A_u=1\mid A_S=a]$, and for $k<\rho\le N$ let
+  \[
+    H_\rho(a)=H\bigl(A_{\pi(\rho)}\mid A_S=a,\ A_{\pi(k+1)},\dots,A_{\pi(\rho-1)}\bigr),
+  \]
+  the conditional entropy computed in the conditional probability space $\{A_S=a\}$.
+
+  \emph{Step 1: one fibre.} By \cref{lem:fibre-closed} the conditional law of $A_{[n]\setminus S}$ given
+  $A_S=a$ is uniform on the nonempty union-closed family $\cF_a$. Apply \cref{thm:weighted} to
+  $\cF_a$ with the order $\pi(k+1),\dots,\pi(N)$ followed by the chosen order of $\bar T$. The
+  frequencies in $\cF_a$ are the $p_u(a)$, so
+  \[
+    \sum_{\rho=k+1}^Np_{\pi(\rho)}(a)\,H_\rho(a)+\Sigma_{\bar T}(a)\ \ge\ \cw\,H\bigl(A_{[n]\setminus S}\mid A_S=a\bigr),
+  \]
+  where $\Sigma_{\bar T}(a)$ is the sum of the terms indexed by $\bar T$. Since every frequency is at
+  most $1$, the chain rule gives $\Sigma_{\bar T}(a)\le H_{\bar T}(a):=H(A_{\bar T}\mid A_S=a,A_{T\setminus S})$,
+  and by the chain rule again $H(A_{[n]\setminus S}\mid A_S=a)=\sum_{\rho=k+1}^NH_\rho(a)+H_{\bar T}(a)$.
+  Substituting both and subtracting $t_0\sum_\rho H_\rho(a)+H_{\bar T}(a)$ from both sides,
+  \begin{equation}\label{eq:fibre-a}
+    \sum_{\rho=k+1}^N\bigl(p_{\pi(\rho)}(a)-t_0\bigr)H_\rho(a)\ \ge\
+      (\cw-t_0)\sum_{\rho=k+1}^NH_\rho(a)-(1-\cw)\,H_{\bar T}(a).
+  \end{equation}
+
+  \emph{Step 2: truncation.} Since $H_\rho(a)\ge0$, and since conditioning does not increase entropy,
+  \[
+    \bigl(p_{\pi(\rho)}(a)-t_0\bigr)H_\rho(a)\ \le\ \pos{p_{\pi(\rho)}(a)-t_0}H_\rho(a)
+      \ \le\ \pos{p_{\pi(\rho)}(a)-t_0}\,h\bigl(p_{\pi(\rho)}(a)\bigr),
+  \]
+  because $H_\rho(a)\le H(A_{\pi(\rho)}\mid A_S=a)=h(p_{\pi(\rho)}(a))$. Hence the left-hand side
+  of~\eqref{eq:fibre-a} may be replaced by $\sum_\rho\pos{p_{\pi(\rho)}(a)-t_0}h(p_{\pi(\rho)}(a))$.
+
+  \emph{Step 3: average over $a$.} Now let $a$ be distributed as $A_S$. Then $p_u(A_S)=X_{u\mid S}$,
+  $\E H_\rho(A_S)=H(A_{\pi(\rho)}\mid A_{\pi(\le\rho-1)})$, and, since $S\cup(T\setminus S)=T$,
+  $\E H_{\bar T}(A_S)=H(A_{\bar T}\mid A_T)=NB$. So for every fixed $\pi$,
+  \[
+    \sum_{\rho=k+1}^N\E\Bigl[\pos{X_{\pi(\rho)\mid S}-t_0}h\bigl(X_{\pi(\rho)\mid S}\bigr)\Bigr]\ \ge\
+      (\cw-t_0)\sum_{\rho=k+1}^NH\bigl(A_{\pi(\rho)}\mid A_{\pi(\le\rho-1)}\bigr)-(1-\cw)NB .
+  \]
+
+  \emph{Step 4: average over $\pi$.} For $k<\rho\le N$, exchanging the values of $\pi$ at
+  positions $k+1$ and $\rho$ preserves the uniform law of $\pi$ and the set $\pi(\le k)$, so the
+  pair $(\pi(\le k),\pi(\rho))$ has the same law as $(\pi(\le k),\pi(k+1))$. Hence each of the
+  $N-k$ terms on the left has expectation over $\pi$ equal to $q_k$ (recall
+  $X_{\pi(k+1)\mid\pi(\le k)}=X_{\pi,k}$ has law $\mu_{\pi,k}$). On the right, the term with index
+  $\rho$ has expectation $h_{\rho-1}$, and $B$ does not depend on $\pi$. Therefore
+  \[
+    (N-k)\,q_k\ \ge\ (\cw-t_0)\sum_{j=k}^{N-1}h_j-(1-\cw)NB ,
+  \]
+  and dividing by $N-k$ proves the theorem.
+\end{proof}
+
+\begin{remark}\label{rem:fibre}
+  Two features of the proof are essential. First, \cref{thm:weighted} is used for the fibres
+  $\cF_a$, which are arbitrary union-closed families about which nothing is known beyond
+  \cref{lem:fibre-closed}; this is why it was proved for every union-closed family and every order.
+  Second, the truncation at $t_0$ is what makes the left-hand side depend only on the law
+  $\mu_{\pi,k}$ of a single conditional probability: the factor $\pos{x-t_0}$ is nonnegative, so the
+  conditional entropy $H_\rho(a)$, which depends on the order of the suffix, can be replaced by
+  the larger quantity $h(p_{\pi(\rho)}(a))$. In \cref{sec:linear} the average of the $q_k$ is
+  bounded from above, using \cref{lem:coupling} and the certificates of \cref{sec:certificates};
+  \cref{thm:fibre} bounds the same quantities from below, and the two together with
+  \cref{thm:nwf} are what rule out every admissible profile $(h_k)$.
+\end{remark}

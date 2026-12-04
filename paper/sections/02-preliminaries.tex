@@ -1,0 +1,129 @@
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Entropy}
+Logarithms are to base $2$ unless written $\ln$. For a random variable $X$ with finite range,
+$H(X)=-\sum_x\Pr[X=x]\log_2\Pr[X=x]$, and $H(X\mid Y)=H(X,Y)-H(Y)$. We use the following standard
+facts: the chain rule $H(X_1,\dots,X_m)=\sum_{j}H(X_j\mid X_1,\dots,X_{j-1})$; conditioning does not
+increase entropy, $H(X\mid Y,Z)\le H(X\mid Y)$; if $X$ takes values in a finite set $S$ then
+$H(X)\le\log_2|S|$, with equality for the uniform law; and if $Z$ is a function of $Y$ then
+$H(X\mid Y)\le H(X\mid Z)$.
+
+The binary entropy function is
+\[
+  h(t)=-t\log_2t-(1-t)\log_2(1-t)\qquad(t\in[0,1]),\qquad h(0)=h(1)=0 .
+\]
+It is continuous, concave and symmetric about $1/2$, increasing on $[0,1/2]$, and $h(1/2)=1$. If $X$
+is a $\{0,1\}$-valued random variable and $Y$ any random variable with finite range, then
+$H(X\mid Y)=\E\,h\bigl(\Pr[X=1\mid Y]\bigr)$.
+
+\subsection{Families as random vectors}
+We identify a subset of $[n]$ with its indicator vector in $\{0,1\}^n$, so that union becomes the
+coordinatewise maximum $\vee$. For a finite nonempty family $\cF\subseteq\{0,1\}^n$ let
+$A=(A_1,\dots,A_n)$ be uniformly distributed on $\cF$, and let $p_i=\Pr[A_i=1]$ be the
+\emph{frequency} of $i$. For $S\subseteq[n]$ we write $A_S=(A_i)_{i\in S}$.
+
+For $S\subseteq[n]$ and $j\notin S$ the \emph{conditional probability}
+$X_{j\mid S}=\Pr[A_j=1\mid A_S]$ is a random variable with values in $[0,1]$, a function of $A_S$.
+Its law $\mu_{j\mid S}$ is a finitely supported probability measure on $[0,1]$, and by the tower
+property and the last fact above,
+\begin{equation}\label{eq:moments}
+  \int x\,d\mu_{j\mid S}(x)=p_j,\qquad \int h\,d\mu_{j\mid S}=H(A_j\mid A_S).
+\end{equation}
+All measures on $[0,1]$ and $[0,1]^2$ in this paper are finitely supported, so integrals are finite
+sums and Fubini's theorem is trivial.
+
+\begin{lemma}[fibres]\label{lem:fibre-closed}
+  Let $\cF\subseteq\{0,1\}^n$ be union-closed, $S\subseteq[n]$, and $a\in\{0,1\}^S$ with
+  $\Pr[A_S=a]>0$. Then the fibre
+  \[
+    \cF_a=\bigl\{y\in\{0,1\}^{[n]\setminus S}:(a,y)\in\cF\bigr\}
+  \]
+  is a nonempty union-closed family, and the conditional law of $A_{[n]\setminus S}$ given $A_S=a$
+  is the uniform law on $\cF_a$.
+\end{lemma}
+
+\begin{proof}
+  $\cF_a\ne\emptyset$ because $\Pr[A_S=a]>0$. If $y,y'\in\cF_a$ then $(a,y)\vee(a,y')=(a,y\vee y')\in\cF$,
+  so $y\vee y'\in\cF_a$. Each $y\in\cF_a$ has conditional probability
+  $\Pr[A=(a,y)]/\Pr[A_S=a]=(1/|\cF|)/(|\cF_a|/|\cF|)=1/|\cF_a|$.
+\end{proof}
+
+\subsection{Loewner order on joint laws}
+
+\begin{definition}\label{def:loewner}
+  For finitely supported signed measures $J,J'$ on $[0,1]^2$ we write $J\succeq J'$ if
+  \[
+    \iint\varphi(x)\varphi(y)\,dJ(x,y)\ \ge\ \iint\varphi(x)\varphi(y)\,dJ'(x,y)
+  \]
+  for every function $\varphi:[0,1]\to\R$. If $\mu$ is a probability measure on $[0,1]$, then
+  $J\succeq\mu\otimes\mu$ means $\iint\varphi(x)\varphi(y)\,dJ\ge\bigl(\int\varphi\,d\mu\bigr)^2$ for
+  all $\varphi$.
+\end{definition}
+
+Equivalently, if $J-J'=\sum_{a,b}c_{ab}\,\delta_{(z_a,z_b)}$ with distinct points $z_a$, then
+$J\succeq J'$ if and only if the matrix $(c_{ab}+c_{ba})/2$ is positive semidefinite.
+
+\subsection{The kernel $K_2$}
+Let $u_0(x,y)=x+y-xy=1-(1-x)(1-y)$ and
+\[
+  K_2(x,y)=h(u_0(x,y))-(1-y)h(x)-(1-x)h(y),\qquad (x,y)\in[0,1]^2 .
+\]
+This is the defect in Gilmer's inequality for two independent bits: if $X,Y$ are independent
+conditional probabilities with laws $\mu,\nu$, then integrating the definition gives
+$\iint h(u_0)\,d(\mu\otimes\nu)=(1-\bar y)H(\mu)+(1-\bar x)H(\nu)+\iint K_2\,d(\mu\otimes\nu)$, where
+$\bar x,\bar y$ are the means and $H(\mu)=\int h\,d\mu$.
+
+\begin{lemma}\label{lem:K2-series}
+  Let $f_m(t)=(1-t)-(1-t)^m$ for $m\ge2$. Then $0\le f_m\le1$ on $[0,1]$ and
+  \begin{equation}\label{eq:K2-series}
+    K_2(x,y)=-\frac1{\ln2}\sum_{m\ge2}\frac{f_m(x)f_m(y)}{m(m-1)}\qquad\text{for all }(x,y)\in[0,1]^2,
+  \end{equation}
+  the series converging absolutely and uniformly. In particular $K_2\le0$. Moreover, if $J,J'$ are
+  finitely supported measures on $[0,1]^2$ with $J\succeq J'$, then
+  \[
+    \iint K_2\,dJ\ \le\ \iint K_2\,dJ' .
+  \]
+\end{lemma}
+
+\begin{proof}
+  Since $0\le(1-t)^m\le1-t\le1$, we have $0\le f_m\le1$, so the $m$-th term of~\eqref{eq:K2-series}
+  is bounded by $1/(m(m-1))$ and the series converges absolutely and uniformly
+  ($\sum_{m\ge2}1/(m(m-1))=1$).
+
+  If $x\in\{0,1\}$ then $f_m(x)=0$ for all $m$, and $K_2(0,y)=h(y)-h(y)=0$,
+  $K_2(1,y)=h(1)-(1-y)h(1)=0$; by symmetry the same holds if $y\in\{0,1\}$. So let
+  $x,y\in(0,1)$ and put $u=1-x$, $v=1-y$, so that $1-u_0=uv$. Expanding the definitions of $h$,
+  \begin{align*}
+    (\ln2)K_2(x,y)
+    &=-(1-uv)\ln(1-uv)-uv\ln(uv)\\
+    &\quad+v\bigl[(1-u)\ln(1-u)+u\ln u\bigr]+u\bigl[(1-v)\ln(1-v)+v\ln v\bigr].
+  \end{align*}
+  The terms $-uv\ln(uv)+vu\ln u+uv\ln v$ cancel, leaving
+  \begin{equation}\label{eq:K2-closed}
+    (\ln2)K_2(x,y)=-(1-uv)\ln(1-uv)+v(1-u)\ln(1-u)+u(1-v)\ln(1-v).
+  \end{equation}
+  For $w\in[0,1)$ the series $-\ln(1-w)=\sum_{k\ge1}w^k/k$ gives
+  \begin{equation}\label{eq:g-series}
+    -(1-w)\ln(1-w)=\sum_{k\ge1}\frac{w^k}{k}-\sum_{k\ge1}\frac{w^{k+1}}{k}
+      =w-\sum_{m\ge2}\frac{w^m}{m(m-1)} .
+  \end{equation}
+  Substituting $w=uv,u,v$ into~\eqref{eq:K2-closed} and writing $-uv=-\sum_{m\ge2}uv/(m(m-1))$, all
+  four series converge absolutely and may be combined termwise:
+  \[
+    (\ln2)K_2(x,y)=\sum_{m\ge2}\frac{-uv+vu^m+uv^m-u^mv^m}{m(m-1)}
+      =-\sum_{m\ge2}\frac{(u-u^m)(v-v^m)}{m(m-1)},
+  \]
+  which is~\eqref{eq:K2-series} since $f_m(x)=u-u^m$ and $f_m(y)=v-v^m$.
+
+  Finally, let $\sigma=J-J'$, a finitely supported signed measure. As $\sigma$ has finite support,
+  integration against $\sigma$ commutes with the convergent series, and
+  \[
+    \iint K_2\,d\sigma=-\frac1{\ln2}\sum_{m\ge2}\frac1{m(m-1)}\iint f_m(x)f_m(y)\,d\sigma(x,y)\ \le\ 0,
+  \]
+  because each integral is nonnegative by the definition of $J\succeq J'$ with $\varphi=f_m$.
+\end{proof}
+
+We record two consequences of~\eqref{eq:g-series} for later use: for $w\in[0,1)$,
+\begin{equation}\label{eq:series-sums}
+  \sum_{m\ge2}\frac{w}{m(m-1)}=w,\qquad \sum_{m\ge2}\frac{w^m}{m(m-1)}=w+(1-w)\ln(1-w).
+\end{equation}

@@ -1,0 +1,128 @@
+\section{The computer-assisted steps}\label{sec:verification}
+
+\subsection{What is computed}
+Apart from the single evaluation $h(\plim)<\Hmax$ used in \cref{lem:basic-constraints}, the proof
+uses exactly four computational lemmas:
+\begin{enumerate}[label=\textup{(\arabic*)}]
+  \item \cref{clem:F}: $F_{\mathrm w}\ge0$ on $[0,1]^2$; the computation covers the square
+  $[10^{-4},1-10^{-4}]^2$, and the rest is \cref{prop:F-boundary}, which uses three numerical
+  constants;
+  \item \cref{clem:certs}: eight $45\times45$ matrices are positive semidefinite, eight vectors are
+  nonnegative, and the eight functions $G_{1,r},G_{2,r}$ are nonnegative on $[0,1]^2$;
+  \item \cref{clem:finiteN}: $1299$ rational dual certificates satisfy~\eqref{eq:cert-ok};
+  \item \cref{clem:tail}: four inequalities between explicit real numbers.
+\end{enumerate}
+All parameters and data are exact rationals: the constants of \cref{app:constants}, the grid points,
+and the certificate data. (The matrices and vectors of the certificates are stored as binary
+floating-point numbers, which are dyadic rationals and are used exactly.) Items~(1), (2) and~(4)
+involve logarithms and are checked in ball arithmetic with the Arb library~\cite{Arb}, through
+its Python interface~\cite{PythonFlint}, at a working precision of $128$ to $300$ bits: every real
+number is enclosed in an interval with rational endpoints, every operation returns an enclosure
+of the exact result, and an inequality is accepted only if it holds for the enclosures. Item~(3) is
+checked in exact rational arithmetic.
+
+\subsection{Positivity of \texorpdfstring{$F_{\mathrm w}$}{F\_w}}
+By symmetry it suffices to treat $x\le y$. We verify $F_{\mathrm w}>0$ on the slightly larger
+triangle $\{a\le x\le y\le1-a\}$ with $a=9.5\cdot10^{-5}$. In the coordinates $(x,d)$ with $d=y-x\ge0$
+one has $\max(x,y)=y$, so $F_{\mathrm w}$ is smooth on every box. For a box with centre $m$ we use the
+centred form
+\[
+  F_{\mathrm w}(\text{box})\ \subseteq\ F_{\mathrm w}(m)+\nabla F_{\mathrm w}(\text{box})\cdot(\text{box}-m),
+\]
+where the gradient is enclosed by evaluating the closed-form partial derivatives in ball
+arithmetic. A box is accepted if the lower endpoint of the enclosure is positive and is bisected
+otherwise. The procedure terminates with $116\,284$ accepted boxes (maximal depth $17$). The three
+constants in the proof of \cref{prop:F-boundary} are checked in the same way.
+
+The margin is small, because $\cw$ is within $10^{-9}$ of the diagonal optimum
+(\cref{rem:diagonal}). As a control, the same procedure fails when $\cw$ is increased by $10^{-9}$.
+
+\subsection{The certificates}
+
+\emph{Matrix conditions.} Symmetry of $P_r,S_r$ and nonnegativity of $w_r,v_r$ are checked exactly.
+For positive semidefiniteness, the zero rows and columns are removed (a positive semidefinite matrix
+with a zero diagonal entry has a zero row and column, and conversely removing zero rows and columns
+does not affect semidefiniteness); the remaining principal submatrix is shown to be positive definite
+by a Cholesky factorisation in ball arithmetic in which every pivot is certified positive. The
+smallest pivot is about $1.8\cdot10^{-10}$.
+
+\emph{Pointwise inequalities.} All eight functions are symmetric, so it suffices to treat $x\le y$. The
+grid divides this triangle into $990$ cell pairs $[g_i,g_{i+1}]\times[g_j,g_{j+1}]$, $i\le j$; on each
+of them every function is smooth, except that on the cells $i=0$ and $j=43$ the functions $h$ and
+$s$ have infinite derivatives at $x=0$, resp.\ $y=1$. We distinguish three kinds of cell pairs.
+\begin{itemize}
+  \item \emph{Interior} ($1\le i\le j\le42$; $903$ pairs). As for $F_{\mathrm w}$, with the centred form
+  and gradients computed by forward-mode automatic differentiation in ball arithmetic; on diagonal
+  cells we use the coordinates $(x,y-x)$. In total about $3.3\cdot10^7$ boxes are accepted.
+  \item \emph{Edge strips} ($i=0<j$ or $i<j=43$; $85$ pairs). Near $x=0$ we use
+  $s=\sqrt{h(x)/h(g_1)}$ as the variable, in which the basis functions $\elin,\epsd$ are polynomials of degree at most two, and enclose the
+  dependence on $x$ without derivatives. Near $y=1$, with $v=1-y$, each function is written exactly
+  as $c(x)+\sum_ka_k(x)f_k(v)$, where the $f_k$ are among $h(v),\,v,\,vh(v),\,h(\beta v),\,h((1-x)v)$
+  with constants $\beta\in(0,1]$; all $f_k$ are nonnegative and increasing on $[0,1-g_{43}]$, so
+  the function is at least $c(x)+\sum_k\min(0,a_k(x))f_k(1-g_{43})$, and $c(x)$ is bounded below by a
+  centred form.
+  \item \emph{Diagonal corners} ($i=j=0$ and $i=j=43$). Here the elementary inequalities of
+  \cref{lem:entropy-elementary} below bound each function from below by a polynomial of degree at
+  most two in each of two auxiliary variables $\tau,\sigma\in[0,1]$, built from $h(x)$ and $h(y)$
+  (from $h(1-x)$ and $h(1-y)$ at the corner $(1,1)$). The coefficients of this polynomial are enclosed rigorously; its
+  terms of order $0$ and $1$ vanish or are nonnegative, and the remaining part has the form
+  $\sigma^2\psi(\tau,\sigma)$ with $\psi>0$ on $[0,1]^2$, which is verified by interval bisection.
+\end{itemize}
+In every case a box is bisected, along the coordinate contributing the larger error, until its
+enclosure is nonnegative; no box remains undecided. As controls, the verification fails when $\Lf$ is
+replaced by $0.7\Lf$, or $\lambda$ by $0.83$.
+
+\begin{lemma}\label{lem:entropy-elementary}
+  For $a,b,v,v_1\in(0,1)$ and $c\in[0,1]$:
+  \begin{enumerate}[label=\textup{(\alph*)}]
+    \item $h(a+b)\ge h(a)+h(b)-(a+b)\,h\bigl(\frac a{a+b}\bigr)-\dfrac{ab}{(1-a-b)\ln2}$ if $a+b<1$;
+    \item $h(cv)\ge c\,h(v)$, and $h(cv)\le h(v)$ if $v\le1/2$;
+    \item $v\le h(v)/\log_2(1/v_1)$ and $vh(v)\le v_1h(v)$ if $v\le v_1$.
+  \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+  (a) Work in nats and let $u(z)=-(1-z)\ln(1-z)$. The terms $-z\ln z$ in
+  $h(a+b)-h(a)-h(b)+(a+b)h(\frac a{a+b})$ cancel exactly, so this expression equals
+  $(u(a+b)-u(a)-u(b))/\ln2$. Since $u(0)=0$ and $u''(z)=-1/(1-z)$,
+  \[
+    u(a)+u(b)-u(a+b)=\int_0^a\!\!\int_0^b\frac{ds\,dt}{1-s-t}\ \le\ \frac{ab}{1-a-b}.
+  \]
+  (b) $h$ is concave with $h(0)=0$, and increasing on $[0,1/2]$. (c) $h(v)\ge v\log_2(1/v)\ge
+  v\log_2(1/v_1)$, and $vh(v)\le v_1h(v)$ trivially.
+\end{proof}
+
+\subsection{The dual certificates}
+
+\emph{Finitely many $N$.} For each $1\le N\le1299$ the certificate of \cref{clem:finiteN} is a list of
+rationals, and the conditions of \cref{def:cert,lem:weak-duality} are checked in exact rational
+arithmetic: the weights $1/(N-k)$ are rational, $M$ is a minimum of finitely many rationals, and the
+conditions $\underline c_\rho\le c_N(m_\rho,k_\rho)$ are checked through the integer powers of
+\cref{rem:integer-power}. The certificates were found as follows: for $1202$ values of $N$ the
+construction of $\cD_N$ in \cref{subsec:tail}, applied to that $N$ and with its entries rounded to
+rationals, already satisfies~\eqref{eq:cert-ok}; for the remaining $97$ values a
+solution of the linear program dual to $\cP_N$ was computed numerically and rounded to rationals. The
+linear programming solver is not trusted; only its rounded output is checked. The smallest value of
+$\mathrm{Const}+\Hmax M$ over $1\le N\le1299$ is about $2\cdot10^{-8}$.
+
+\emph{Large $N$.} The inequalities of \cref{clem:tail} are evaluated in ball arithmetic using the closed
+forms of the integrals. For the minimum of $P$ we use \cref{lem:Pcont} in the following form: on an
+interval $[a,b]$ where $P$ is convex, for any $s\in[a,b]$,
+\[
+  P(t)\ \ge\ P(s)+P'(s)(t-s)\ \ge\ P(s)+\min\bigl(P'(s)(a-s),\,P'(s)(b-s)\bigr)\qquad(t\in[a,b]),
+\]
+so it suffices to evaluate $P$ and $P'$ at a point $s$ close to the stationary point; $s$ itself is
+found by floating-point bisection and need not be exact. On the two intervals where $P$ is affine,
+the endpoints suffice. This gives $\min_{[0,1]}P\ge-5.64261\cdot10^{-6}$, and the left-hand side of
+\cref{clem:tail}(c) is at least $9.12\cdot10^{-7}$. As a further check, the certificates $\cD_N$ were
+evaluated directly for a sample of $N$ between $1301$ and $20000$, with margins between
+$1.7\cdot10^{-6}$ and $1.9\cdot10^{-6}$.
+
+\subsection{Independent checks}
+The computations were carried out by two independent implementations: the programs with which
+the certificates were originally found and verified, and a separate verification in Arb written
+from the mathematical statements of this paper (that is, from the definitions of $F_{\mathrm w}$,
+$G_{1,r}$, $G_{2,r}$, $\cD_N$ and $P$ given here), which is the one described above. In addition,
+the complete argument of this paper, including the four computational lemmas, has been checked in the
+Lean proof assistant~\cite{Lean4,Mathlib}. The programs and data are available
+(\cref{app:data}).

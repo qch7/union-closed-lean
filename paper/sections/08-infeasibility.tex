@@ -1,0 +1,319 @@
+\section{Infeasibility of \texorpdfstring{$\cP_N$}{P\_N} for every \texorpdfstring{$N$}{N}}\label{sec:infeasibility}
+
+We show that the polyhedron $\cP_N$ of \cref{def:PN} is empty for every $N\ge1$. By Farkas' lemma
+this amounts to finding nonnegative multipliers of the inequalities of \cref{tab:PN} whose sum is a
+false inequality. We use a structured family of multipliers, described in \cref{lem:weak-duality}:
+the variables $q$, $r$ and $B$ are eliminated row by row, and the remaining linear form in $h$ is
+bounded below by summation by parts, using that $h$ is nonincreasing and bounded by $\Hmax$. For
+$N\le1299$ the multipliers are rational and are checked one $N$ at a time (\cref{clem:finiteN}); for
+$N\ge1300$ they are obtained by discretising a single continuous witness, and the proof is
+analytic up to a few numerical inequalities (\cref{prop:tail}).
+
+\subsection{Weak duality}
+
+All constants below are those of \cref{app:constants}. Recall
+$c_N(m,k)=1-(1-k/N)^{N/m}$.
+
+\begin{definition}\label{def:cert}
+  Let $N\ge1$. A \emph{dual certificate} for $N$ consists of real numbers
+  $\alpha_A,\alpha_B,\nu_0\ge0$; finitely many quadruples $(\nu_\rho,m_\rho,k_\rho,\underline c_\rho)$,
+  $\rho=1,\dots,R$, with $\nu_\rho\ge0$, integers $1\le m_\rho,k_\rho\le N-1$ and
+  $0\le\underline c_\rho\le c_N(m_\rho,k_\rho)$ (so $R=0$ if $N=1$); and vectors
+  $u_A,u_B\in\R^N$ with
+  \[
+    0\le u_A[k]\le\alpha_Ac_s,\qquad 0\le u_B[k]\le\alpha_B\chi\qquad(0\le k<N).
+  \]
+  Its \emph{derived quantities} are
+  \begin{align*}
+    C_B&=(\alpha_A+\alpha_B)g_t-(1-\cw)\sum_{k<N}\frac{u_A[k]}{N-k},\\
+    \mathrm{Const}&=\nu_0\delta+\sum_\rho\nu_\rho\Bigl(1-\frac{k_\rho}N\Bigr)\delta-\frac{\Hc}N\sum_{k<N}u_B[k],\\
+    W_j&=-(\alpha_A+\alpha_B)\Lf-\nu_0-\sum_\rho\nu_\rho+\sum_{\rho:\,j<m_\rho}\nu_\rho\underline c_\rho\\
+       &\quad+(\cw-t_0)\sum_{k\le j}\frac{u_A[k]}{N-k}+u_B[j]\qquad(0\le j<N),\\
+    S_s&=\frac1N\sum_{j\le s}W_j\quad(0\le s<N),\qquad M=\min\Bigl(0,\min_{s<N}S_s\Bigr).
+  \end{align*}
+\end{definition}
+
+\begin{lemma}[weak duality]\label{lem:weak-duality}
+  If a dual certificate for $N$ satisfies
+  \begin{equation}\label{eq:cert-ok}
+    C_B\ge0\qquad\text{and}\qquad\mathrm{Const}+\Hmax M>0,
+  \end{equation}
+  then $\cP_N=\emptyset$.
+\end{lemma}
+
+\begin{proof}
+  Suppose $(h,q,r,B)\in\cP_N$ and put
+  \[
+    \Sigma=\alpha_A\bigl(-\Lf\,\bh+c_s\,\bar q+g_tB\bigr)+\alpha_B\bigl(-\Lf\,\bh+\chi\,\bar r+g_tB\bigr).
+  \]
+  By the rows \emph{sumA}, \emph{sumB} of \cref{tab:PN}, $\Sigma\le0$. We bound $\Sigma$ from below.
+
+  \emph{Elimination of $q$.} Since $q_k\ge0$ and $0\le u_A[k]\le\alpha_Ac_s$, we have
+  $\alpha_Ac_sq_k\ge u_A[k]q_k$, and by the row \emph{fibre} and $u_A[k]\ge0$,
+  \begin{align*}
+    \frac{\alpha_Ac_s}N\sum_kq_k&\ \ge\ \frac1N\sum_ku_A[k]\Bigl(\frac{\cw-t_0}{N-k}\sum_{j\ge k}h_j-(1-\cw)\frac N{N-k}B\Bigr)\\
+    &\ =\ \frac1N\sum_jh_j\,(\cw-t_0)\sum_{k\le j}\frac{u_A[k]}{N-k}-(1-\cw)B\sum_k\frac{u_A[k]}{N-k}.
+  \end{align*}
+
+  \emph{Elimination of $r$.} Similarly $\alpha_B\chi r_k\ge u_B[k]r_k\ge u_B[k](h_k-\Hc)$ by the
+  rows \emph{box} and \emph{chi}, so
+  $\frac{\alpha_B\chi}N\sum_kr_k\ge\frac1N\sum_ju_B[j]h_j-\frac{\Hc}N\sum_ku_B[k]$.
+
+  \emph{The rows delta and nwf.} By \emph{delta}, $0\ge\nu_0(\delta-\bh)$. For each $\rho$, by
+  \emph{nwf}, $\underline c_\rho\le c_N(m_\rho,k_\rho)$ and $h\ge0$,
+  \[
+    0\ \ge\ \nu_\rho\Bigl(\bigl(1-\tfrac{k_\rho}N\bigr)\delta-\bh+\frac{\underline c_\rho}N\sum_{j<m_\rho}h_j\Bigr).
+  \]
+
+  \emph{Collecting.} Adding the last two displays to $\Sigma$ and using the two eliminations, the
+  coefficients of $B$, of $1$ and of $h_j/N$ are exactly $C_B$, $\mathrm{Const}$ and $W_j$:
+  \[
+    0\ \ge\ \Sigma\ \ge\ C_BB+\mathrm{Const}+\frac1N\sum_{j<N}W_jh_j\ \ge\ \mathrm{Const}+\frac1N\sum_{j<N}W_jh_j,
+  \]
+  since $C_B\ge0$ and $B\ge0$.
+
+  \emph{Summation by parts.} Put $h_N=0$ and $\Delta_s=h_s-h_{s+1}$ for $0\le s<N$. By the rows
+  \emph{mono} and \emph{box}, $\Delta_s\ge0$ and $\sum_s\Delta_s=h_0\le\Hmax$. Since
+  $h_j=\sum_{s\ge j}\Delta_s$,
+  \[
+    \frac1N\sum_jW_jh_j=\sum_{s<N}\Delta_sS_s\ \ge\ M\sum_s\Delta_s=Mh_0\ \ge\ \Hmax M,
+  \]
+  using $S_s\ge M$, $\Delta_s\ge0$ and $M\le0$. Hence $0\ge\mathrm{Const}+\Hmax M$, contradicting
+  \eqref{eq:cert-ok}.
+\end{proof}
+
+\begin{remark}\label{rem:integer-power}
+  If $\underline c_\rho$ is rational, the condition $\underline c_\rho\le c_N(m_\rho,k_\rho)$ is
+  equivalent to $(1-\underline c_\rho)^{m_\rho}\ge(1-k_\rho/N)^N$, an inequality between rational
+  numbers raised to integer powers. Hence for a certificate with rational entries every condition of
+  \cref{def:cert,lem:weak-duality} can be checked in exact rational arithmetic.
+\end{remark}
+
+\subsection{Finitely many \texorpdfstring{$N$}{N}}
+
+\begin{complemma}\label{clem:finiteN}
+  For every integer $1\le N\le1299$ there is a dual certificate for $N$ with rational entries
+  satisfying~\eqref{eq:cert-ok}.
+\end{complemma}
+
+Most of the certificates are obtained by discretising the continuous witness of \cref{subsec:tail}; the
+others come from numerical solutions of the linear program dual to $\cP_N$, rounded to rationals
+(\cref{sec:verification}). Only the outcome matters: for each $N$ the conditions of
+\cref{def:cert,lem:weak-duality} are checked in exact rational arithmetic
+(\cref{rem:integer-power}). Every certificate uses at most $9$ quadruples, and the smallest value of
+$\mathrm{Const}+\Hmax M$ over $1\le N\le1299$ is about $2\cdot10^{-8}$. The data are part of the
+accompanying files (\cref{app:data}).
+
+\subsection{All large \texorpdfstring{$N$}{N}}\label{subsec:tail}
+
+For $N\ge1300$ we use one continuous witness. Its parameters are
+\[
+  \alpha_A=\frac{964636}{10^6},\quad\alpha_B=\frac{35364}{10^6},\quad\nu_0=0,\quad
+  C_0=\frac{797830}{10^9},
+\]
+\[
+  t_A=\frac{4174739}{10^7},\quad t_{B1}=\frac{666112}{10^7},\quad t_{B2}=\frac{2905759}{10^7},
+\]
+the six triples $(\nu_\rho,x_\rho,y_\rho)$ of \cref{tab:nwf-triples}, and
+\[
+  \kappa=(\cw-t_0)\,\alpha_Ac_s=\frac{1161994752246064071}{5\cdot10^{20}}\approx0.0023240 .
+\]
+
+\begin{table}[ht]
+  \centering\small
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{@{}c*{6}{c}@{}}
+    \toprule
+    $\rho$ & $1$ & $2$ & $3$ & $4$ & $5$ & $6$\\
+    \midrule
+    $10^9\nu_\rho$ & $138322$ & $53195$ & $114711$ & $87027$ & $111819$ & $89106$\\
+    $600\,x_\rho$ & $221$ & $233$ & $245$ & $245$ & $257$ & $269$\\
+    $600\,y_\rho$ & $184$ & $196$ & $208$ & $221$ & $233$ & $245$\\
+    \bottomrule
+  \end{tabular}
+  \caption{The triples $(\nu_\rho,x_\rho,y_\rho)$ of the continuous witness.}
+  \label{tab:nwf-triples}
+\end{table}
+
+Define $u_B:[0,1]\to\R$ by
+\[
+  u_B(t)=\begin{cases}
+    \alpha_B\chi, & 0\le t\le t_{B1},\\
+    C_0-\kappa\bigl(-\ln(1-t)\bigr), & t_{B1}<t<t_{B2},\\
+    0, & t_{B2}\le t\le1 .
+  \end{cases}
+\]
+The middle branch is decreasing, and by \cref{clem:tail}(b) below it lies in $[0,\alpha_B\chi]$ on
+$[t_{B1},t_{B2}]$; hence $u_B$ is nonincreasing with $0\le u_B\le\alpha_B\chi$. The choice of the
+middle branch is explained in \cref{lem:Pcont}(ii).
+
+\emph{The certificate $\cD_N$.} Let $N\ge1300$, $K=\lfloor t_AN\rfloor$ and $\vartheta=t_AN-K\in[0,1)$.
+Take $\alpha_A,\alpha_B,\nu_0$ as above, $R=6$,
+\[
+  m_\rho=\lfloor y_\rho N\rfloor,\qquad k_\rho=\lfloor x_\rho N\rfloor,\qquad
+  \underline c_\rho=c_N(m_\rho,k_\rho),
+\]
+and, for $0\le k<N$,
+\[
+  u_A[k]=\begin{cases}\alpha_Ac_s,&k<K,\\ \vartheta\,\alpha_Ac_s,&k=K,\\ 0,&k>K,\end{cases}\qquad
+  u_B[k]=u_B\Bigl(\frac{k+1}N\Bigr).
+\]
+Since $184/600\le x_\rho,y_\rho\le269/600$ and $N\ge1300$, we have $398\le m_\rho,k_\rho<N$, and
+$K<N$; so $\cD_N$ is a dual certificate in the sense of \cref{def:cert}.
+
+\emph{The continuous limit.} With $c(x,y)=1-(1-x)^{1/y}$, put
+\begin{align*}
+  C_{B,\infty}&=(\alpha_A+\alpha_B)g_t-(1-\cw)\,\alpha_Ac_s\bigl(-\ln(1-t_A)\bigr),\\
+  \mathrm{Const}_\infty&=\sum_\rho\nu_\rho(1-x_\rho)\delta-\Hc\int_0^1u_B(t)\,dt,\\
+  P(t)&=-\Bigl((\alpha_A+\alpha_B)\Lf+\sum_\rho\nu_\rho\Bigr)t+\sum_\rho\nu_\rho\,c(x_\rho,y_\rho)\min(t,y_\rho)\\
+  &\quad+\kappa\int_0^t-\ln\bigl(1-\min(v,t_A)\bigr)\,dv+\int_0^tu_B(v)\,dv\qquad(0\le t\le1),
+\end{align*}
+and
+\[
+  E_B=\alpha_B\chi,\qquad
+  E_{\mathrm{nwf}}=\sum_\rho\nu_\rho\Bigl[c(x_\rho,y_\rho)+\min\bigl(1,1-x_\rho+\tfrac1{1300}\bigr)^{1/y_\rho-1}\Bigr].
+\]
+These are the limits as $N\to\infty$ of $C_B$, $\mathrm{Const}$ and $S_{\lceil tN\rceil-1}$ for $\cD_N$,
+and $E_B$, $E_{\mathrm{nwf}}$ bound the discretisation errors.
+
+\begin{lemma}[discretisation]\label{lem:discretise}
+  For every $N\ge1300$ the derived quantities of $\cD_N$ satisfy
+  \[
+    C_B\ge C_{B,\infty},\qquad\mathrm{Const}\ge\mathrm{Const}_\infty,\qquad
+    S_s\ge P\Bigl(\frac{s+1}N\Bigr)-\frac{E_B+E_{\mathrm{nwf}}}N\quad(0\le s<N).
+  \]
+\end{lemma}
+
+\begin{proof}
+  \emph{$C_B$.} The function $1/(1-v)$ is increasing, so a left Riemann sum underestimates its
+  integral: $\frac1{N-k}=\frac1N\cdot\frac1{1-k/N}\le\int_{k/N}^{(k+1)/N}\frac{dv}{1-v}$ for $k<K$, and
+  $\frac\vartheta{N-K}\le\int_{K/N}^{t_A}\frac{dv}{1-v}$. Summing,
+  $\sum_k\frac{u_A[k]}{N-k}\le\alpha_Ac_s\int_0^{t_A}\frac{dv}{1-v}=\alpha_Ac_s\bigl(-\ln(1-t_A)\bigr)$.
+
+  \emph{$\mathrm{Const}$.} We have $1-k_\rho/N\ge1-x_\rho$, and since $u_B$ is nonincreasing, a right
+  Riemann sum underestimates its integral: $\frac1N\sum_{k<N}u_B(\frac{k+1}N)\le\int_0^1u_B$.
+
+  \emph{$S_s$.} Fix $s$ and put $t=(s+1)/N$. Since $\nu_0=0$, the definition of $W_j$ gives
+  \[
+    S_s=-\Bigl((\alpha_A+\alpha_B)\Lf+\sum_\rho\nu_\rho\Bigr)t+\mathrm{NWF}_s+A_s+B_s,
+  \]
+  where
+  \[
+    \mathrm{NWF}_s=\sum_\rho\nu_\rho\,\underline c_\rho\min\Bigl(t,\frac{m_\rho}N\Bigr),\quad
+    A_s=\frac{\cw-t_0}N\sum_{j\le s}\sum_{k\le j}\frac{u_A[k]}{N-k},\quad
+    B_s=\frac1N\sum_{j\le s}u_B\Bigl(\frac{j+1}N\Bigr).
+  \]
+  The linear term agrees with that of $P(t)$. We compare the other three terms with the
+  corresponding terms of $P(t)$.
+
+  \emph{(i) $A_s$, no error.} Exchanging the sums,
+  \[
+    A_s=\frac{\cw-t_0}N\sum_{k\le s}(s+1-k)\frac{u_A[k]}{N-k}=\frac\kappa N\sum_{k\le\min(s,K)}w_k\,g(k/N),
+  \]
+  where $g(v)=\frac{t-v}{1-v}$, $w_k=1$ for $k<K$ and $w_K=\vartheta$. On the other hand, writing
+  $-\ln(1-\min(v,t_A))=\int_0^{\min(v,t_A)}\frac{dz}{1-z}$ and using Fubini,
+  \[
+    \kappa\int_0^t-\ln\bigl(1-\min(v,t_A)\bigr)\,dv=\kappa\int_0^{\min(t,t_A)}g(z)\,dz .
+  \]
+  As $g'(z)=-(1-t)/(1-z)^2\le0$, a left Riemann sum overestimates this integral. If $s<K$ then
+  $t\le K/N\le t_A$ and the cells $[k/N,(k+1)/N]$, $k\le s$, cover $[0,t]$; if $s\ge K$ then
+  $t>t_A$ and the cells $k<K$ together with $[K/N,t_A]$, of length $\vartheta/N$, cover $[0,t_A]$. In
+  both cases $A_s\ge\kappa\int_0^{\min(t,t_A)}g$.
+
+  \emph{(ii) $B_s$.} Since $u_B$ is nonincreasing and $0\le u_B\le\alpha_B\chi$,
+  \begin{align*}
+    \int_0^tu_B-B_s&=\sum_{j\le s}\int_{j/N}^{(j+1)/N}\Bigl(u_B(v)-u_B\bigl(\tfrac{j+1}N\bigr)\Bigr)dv\\
+    &\le\frac1N\sum_{j\le s}\Bigl(u_B\bigl(\tfrac jN\bigr)-u_B\bigl(\tfrac{j+1}N\bigr)\Bigr)\le\frac{u_B(0)}N=\frac{E_B}N .
+  \end{align*}
+
+  \emph{(iii) $\mathrm{NWF}_s$.} Fix $\rho$ and write $x=x_\rho$, $y=y_\rho$, $x'=k_\rho/N\in(x-\frac1N,x]$,
+  $y'=m_\rho/N\in(y-\frac1N,y]$, so that $\underline c_\rho=1-(1-x')^{1/y'}$. As $y'\le y$ and
+  $0<1-x'<1$, we have $(1-x')^{1/y'}\le(1-x')^{1/y}$. The function $z\mapsto z^{1/y}$ has derivative
+  $\frac1yz^{1/y-1}$, which is increasing since $1/y>2$; by the mean value theorem on
+  $[1-x,1-x']$, an interval of length less than $1/N$ contained in $[0,\min(1,1-x+\frac1{1300})]$,
+  \[
+    c(x,y)-\underline c_\rho\ \le\ (1-x')^{1/y}-(1-x)^{1/y}\ \le\ \frac1{Ny}\min\bigl(1,1-x+\tfrac1{1300}\bigr)^{1/y-1}.
+  \]
+  Now
+  \[
+    c(x,y)\min(t,y)-\underline c_\rho\min(t,y')=c(x,y)\bigl(\min(t,y)-\min(t,y')\bigr)+\bigl(c(x,y)-\underline c_\rho\bigr)\min(t,y').
+  \]
+  The first term is at most $c(x,y)/N$ because $0\le y-y'<1/N$. The second is at most
+  $\frac1N\min(1,1-x+\frac1{1300})^{1/y-1}$, because $0\le\min(t,y')\le y$ (if
+  $c(x,y)-\underline c_\rho<0$ it is negative). Multiplying by $\nu_\rho$ and summing over $\rho$
+  gives $\mathrm{NWF}_s\ge\sum_\rho\nu_\rho c(x_\rho,y_\rho)\min(t,y_\rho)-E_{\mathrm{nwf}}/N$.
+
+  Adding (i)--(iii) to the linear term proves the bound for $S_s$.
+\end{proof}
+
+The minimum of $P$ is reduced to finitely many evaluations as follows.
+
+\begin{lemma}\label{lem:Pcont}
+  The points $0<t_{B1}<t_{B2}<y_1<\dots<y_6<t_A<1$ divide $[0,1]$ into ten intervals. $P$ is
+  continuous on $[0,1]$, and on each of the ten closed intervals it is
+  \begin{enumerate}[label=\textup{(\roman*)}]
+    \item strictly convex, if the interval is $[0,t_{B1}]$ or lies in $[t_{B2},t_A]$;
+    \item affine, if the interval is $[t_{B1},t_{B2}]$ or $[t_A,1]$.
+  \end{enumerate}
+  On each interval of type (i), $P'(t)=a+\kappa(-\ln(1-t))$ for a constant $a$, so the minimum of
+  $P$ over that interval is attained at an endpoint or at $t=1-e^{a/\kappa}$. Consequently
+  $\min_{[0,1]}P$ is the least of at most $19$ explicit values of $P$.
+\end{lemma}
+
+\begin{proof}
+  On the interior of each interval the derivative is
+  \[
+    P'(t)=-\Bigl((\alpha_A+\alpha_B)\Lf+\sum_\rho\nu_\rho\Bigr)+\sum_{\rho:\,t<y_\rho}\nu_\rho\,c(x_\rho,y_\rho)
+      +\kappa\bigl(-\ln(1-\min(t,t_A))\bigr)+u_B(t),
+  \]
+  and the sum over $\rho$ is constant on each interval. On $[0,t_{B1}]$ and on the intervals in
+  $[t_{B2},t_A]$, $u_B$ is constant and $t<t_A$, so $P''(t)=\kappa/(1-t)>0$. On $(t_{B1},t_{B2})$ the
+  terms $\kappa(-\ln(1-t))$ and $u_B(t)=C_0-\kappa(-\ln(1-t))$ cancel, and on $(t_A,1)$ every term is
+  constant; so $P'$ is constant there. The rest is elementary: a strictly convex function on an
+  interval attains its minimum at an endpoint or at the unique zero of its derivative.
+\end{proof}
+
+\begin{complemma}\label{clem:tail}
+  \begin{enumerate}[label=\textup{(\alph*)}]
+    \item $C_{B,\infty}>0$;
+    \item $C_0-\kappa\bigl(-\ln(1-t_{B1})\bigr)\le\alpha_B\chi$ and $C_0-\kappa\bigl(-\ln(1-t_{B2})\bigr)\ge0$;
+    \item $\mathrm{Const}_\infty+\Hmax\Bigl(\min_{[0,1]}P-\dfrac{E_B+E_{\mathrm{nwf}}}{1300}\Bigr)>0$.
+  \end{enumerate}
+\end{complemma}
+
+All quantities in \cref{clem:tail} are explicit: $\int_0^1u_B$ and the integrals in $P$ have closed
+forms in terms of $\ln$ (for instance $\int(-\ln(1-t))\,dt=(1-t)\ln(1-t)+t$), and by
+\cref{lem:Pcont} the minimum of $P$ is the least of finitely many explicit values. The inequalities are checked
+with interval arithmetic (\cref{sec:verification}). For orientation, the numerical values are
+\begin{gather*}
+  C_{B,\infty}\approx2.19\cdot10^{-9},\qquad \mathrm{Const}_\infty\approx7.3102\cdot10^{-6},\qquad
+  \min_{[0,1]}P\approx-5.6426\cdot10^{-6},\\
+  E_B\approx6.376\cdot10^{-4},\qquad E_{\mathrm{nwf}}\approx6.888\cdot10^{-4},
+\end{gather*}
+the left-hand side of (c) is about $9.12\cdot10^{-7}$, and the two sides of (b) differ by about
+$1.2\cdot10^{-9}$ and $3.0\cdot10^{-10}$ respectively. The minimum of $P$ is attained just below
+$t_A$.
+
+\begin{proposition}\label{prop:tail}
+  Assume \cref{clem:tail}. For every $N\ge1300$ the certificate $\cD_N$ satisfies~\eqref{eq:cert-ok};
+  hence $\cP_N=\emptyset$.
+\end{proposition}
+
+\begin{proof}
+  By \cref{clem:tail}(b), $u_B$ takes values in $[0,\alpha_B\chi]$, so $\cD_N$ is a dual certificate.
+  By \cref{lem:discretise} and \cref{clem:tail}(a), $C_B\ge C_{B,\infty}>0$. Since $P(0)=0$ we have
+  $\min_{[0,1]}P\le0$, so \cref{lem:discretise} and $N\ge1300$ give
+  \[
+    M=\min\Bigl(0,\min_sS_s\Bigr)\ \ge\ \min_{[0,1]}P-\frac{E_B+E_{\mathrm{nwf}}}{1300}.
+  \]
+  Together with $\mathrm{Const}\ge\mathrm{Const}_\infty$ and $\Hmax>0$, \cref{clem:tail}(c) gives
+  $\mathrm{Const}+\Hmax M>0$. Now apply \cref{lem:weak-duality}.
+\end{proof}
+
+\begin{remark}
+  In the witness the constraint \emph{sumA} receives most of the weight ($\alpha_A\approx0.965$); the
+  multipliers $u_A$ of the fibre inequalities are saturated up to the point $t_A\approx0.4175$ of
+  the random order; and only six random-subset inequalities, with $m/N$ and $k/N$ between $0.3$
+  and $0.45$, are used. The middle branch of $u_B$ is chosen so that $P$ is affine on
+  $[t_{B1},t_{B2}]$.
+\end{remark}

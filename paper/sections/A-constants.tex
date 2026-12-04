@@ -1,0 +1,43 @@
+\section{Constants}\label{app:constants}
+
+All parameters are exact rationals; they are the values used in the certificate data
+(\cref{app:data}).
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}lll>{\raggedright\arraybackslash}p{0.3\textwidth}@{}}
+  \toprule
+  symbol & exact value & decimal & role \\
+  \midrule
+  $\thw$ & $5302282237/50000000000$ & $0.10604564474$ & coupling parameter, \cref{thm:weighted}\\
+  $\cw$ & $382885259/1000000000$ & $0.382885259$ & constant of \cref{thm:weighted}\\
+  $\lamw$ & $500000000/617114741$ & $0.81022209\ldots$ & $=1/(2(1-\cw))$\\
+  $\plim$ & $19159/50000$ & $0.38318$ & target bound\\
+  $\Hmax$ & $480129/500000$ & $0.960258$ & rational upper bound for $h(\plim)=0.96025702\ldots$\\
+  $\lambda$ & $209/250$ & $0.836$ & weight of the independent coupling\\
+  $\theta$ & $4/25$ & $0.16$ & parameter of $\mix(\theta)$\\
+  $t_0$ & $83/250$ & $0.332$ & truncation in \cref{thm:fibre}\\
+  $\delta$ & $3/10$ & $0.3$ & greedy threshold\\
+  $\Hc$ & $21/25$ & $0.84$ & high-entropy threshold\\
+  $\Lf$ & $33083/50000000$ & $0.00066166$ & certificate $\crtL$\\
+  $c_s$ & $94691/2000000$ & $0.0473455$ & certificate $\crtcs$\\
+  $g_t$ & $152303/10000000$ & $0.0152303$ & certificate $\crtgt$\\
+  $\chi$ & $36061/2000000$ & $0.0180305$ & certificate $\crtchi$\\
+  $N_0$ & $1300$ & & start of the analytic tail\\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Grid}
+The $45$ grid points $0=g_0<g_1<\dots<g_{44}=1$ are
+\begin{gather*}
+0,\ \tfrac{1}{500},\ \tfrac{1}{100},\ \tfrac{3}{100},\ \tfrac{3}{50},\ \tfrac{9}{100},\ \tfrac{23}{200},\
+\tfrac{29}{200},\ \tfrac{9}{50},\ \tfrac{43}{200},\ \tfrac{49}{200},\ \tfrac{27}{100},\ \tfrac{143}{500},\
+\tfrac{587}{2000},\ \tfrac{301}{1000},\\
+\tfrac{617}{2000},\ \tfrac{79}{250},\ \tfrac{647}{2000},\ \tfrac{331}{1000},\ \tfrac{83}{250},\
+\tfrac{677}{2000},\ \tfrac{173}{500},\ \tfrac{707}{2000},\ \tfrac{361}{1000},\ \tfrac{737}{2000},\
+\tfrac{47}{125},\ \tfrac{767}{2000},\ \tfrac{391}{1000},\ \tfrac{797}{2000},\ \tfrac{203}{500},\\
+\tfrac{52}{125},\ \tfrac{87}{200},\ \tfrac{23}{50},\ \tfrac{1}{2},\ \tfrac{27}{50},\ \tfrac{3}{5},\
+\tfrac{17}{25},\ \tfrac{19}{25},\ \tfrac{21}{25},\ \tfrac{9}{10},\ \tfrac{19}{20},\ \tfrac{49}{50},\
+\tfrac{199}{200},\ \tfrac{999}{1000},\ 1 .
+\end{gather*}

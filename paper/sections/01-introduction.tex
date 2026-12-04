@@ -1,0 +1,238 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{The union-closed sets conjecture}
+
+A family $\cF$ of finite sets is \emph{union-closed} if $A\cup B\in\cF$ whenever $A,B\in\cF$.
+Frankl's conjecture (1979) asserts that every finite union-closed family containing a nonempty set
+has an element that belongs to at least half of its members; see the survey of Bruhn and
+Schaudt~\cite{BruhnSchaudt2015}. Writing $c_{\mathrm{UC}}$ for the largest constant such that every
+such family has an element in at least a $c_{\mathrm{UC}}$ fraction of its members, the conjecture is
+$c_{\mathrm{UC}}=1/2$, and the family $\{\emptyset,\{1\}\}$ shows $c_{\mathrm{UC}}\le 1/2$.
+
+For four decades no positive constant lower bound was known. In 2022 Gilmer~\cite{Gilmer2022}
+introduced an entropy argument giving $c_{\mathrm{UC}}\ge 0.01$. Within days Alweiss, Huang and
+Sellke~\cite{AHS2022}, Chase and Lovett~\cite{ChaseLovett2022}, Sawin~\cite{Sawin2022} and
+Pebody~\cite{Pebody2022} sharpened the argument to $(3-\sqrt5)/2=0.381966\ldots$, which Chase and
+Lovett showed to be optimal for an approximate version of the conjecture. Sawin showed that coupling
+the two random sets in Gilmer's argument, instead of taking them independent, gives a strict
+improvement, without computing the constant. Yu~\cite{Yu2023} made Sawin's bound computable and
+evaluated it numerically as about $0.38234$. Cambie~\cite{Cambie2022} determined the best constant
+of Sawin's approach, $0.3823455\ldots$, with a verification that is in part numerical.
+Liu~\cite{Liu2023} introduced conditionally i.i.d.\ couplings. He proved that $0.3823455\ldots$ can
+be strictly improved, and obtained $0.382709\ldots$ subject to two numerically verified hypotheses.
+
+In 2026 the constant was pushed to the limit of these \emph{single-coordinate} (``single-letter'')
+arguments and then beyond it:
+\begin{itemize}[leftmargin=*]
+  \item Jiang~\cite{Jiang2026} gave a computer-assisted proof of $c_{\mathrm{UC}}\ge 0.38288525$.
+  \item Moffat~\cite{Moffat2026} determined the ceilings of the single-letter framework: every
+  single-letter certificate whose coupling classes contain product laws certifies at most
+  $1-h(1/\sqrt2)/\sqrt2=0.383099\ldots$, and every certificate built on the i.i.d.\ protocol whose
+  other classes admit ``component hiding'' certifies at most $0.382885260\ldots$.
+  \item Costa and Sadhu~\cite{CostaSadhu2026} proved Liu's threshold $0.382709\ldots$, replacing
+  his numerical hypotheses by computations in interval arithmetic. They then proved $c_{\mathrm{UC}}\ge 0.3828852549667978$ within Liu's framework, and
+  showed that their inequality cannot give more than
+  $\cstar=0.3828852599667\ldots$.
+  \item Sadhu and Ursin~\cite{SadhuUrsin2026} (not refereed) used the union-closedness of conditional
+  fibres, coordinate orders sharing the same high-entropy coordinates, a covariance estimate and an
+  average over subsets of coordinates to claim $\cstar+9.2\cdot10^{-5}$.
+  \item Building on that framework, Canli and the AI research agents of Quantavane~\cite{Quantavane2026}
+  announced a sequence of computer-assisted bounds, the latest being
+  $\cstar+3.65\cdot10^{-4}=0.38325\ldots$ (22 November 2026; not refereed).
+\end{itemize}
+
+\subsection{Main result}
+
+\begin{theorem}\label{thm:main}
+  Let $n\ge1$ and let $\cF$ be a union-closed family of subsets of $[n]$ with $|\cF|\ge2$. Then there is
+  $i\in[n]$ with
+  \[
+    \frac{|\{A\in\cF: i\in A\}|}{|\cF|}\;>\; \frac{19159}{50000}=0.38318 .
+  \]
+\end{theorem}
+
+The constant is beyond Moffat's single-letter ceiling $0.383099\ldots$, though below the most recent
+announcement of~\cite{Quantavane2026}. The argument differs from those of~\cite{SadhuUrsin2026,
+Quantavane2026} in its main steps (\cref{subsec:relation}) and is written out in full here. Its
+computer-assisted part consists of four explicitly stated families of finite inequalities
+(\cref{sec:verification}).
+
+\subsection{Overview of the proof}\label{subsec:overview}
+
+Let $A$ be uniform on $\cF$, viewed as a random vector in $\{0,1\}^n$, and suppose that every
+frequency $p_i=\Pr[A_i=1]$ is at most $\plim$. We derive a contradiction in five steps.
+
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+  \item \emph{Gilmer's inequality with two couplings.} If $B$ is a second random member of $\cF$
+  with the same law, coupled with $A$ in any way, then $A\vee B\in\cF$ and hence
+  $H(A\vee B)\le\log_2|\cF|=H(A)$. Generating $(A,B)$ coordinate by coordinate and conditioning on
+  the prefixes bounds $H(A\vee B)$ from below by a sum, over the coordinates, of integrals against the
+  joint law of the two conditional probabilities $\Pr[A_k=1\mid A_{<k}]$ and
+  $\Pr[B_k=1\mid B_{<k}]$ (\cref{lem:coupling}). We use the independent coupling and a causal mixture
+  $\mix(\theta)$, which at each coordinate couples the two bits comonotonically with probability
+  $\theta$ and independently otherwise (\cref{sec:couplings}); $J_{\theta,k}$ denotes the resulting
+  joint law at coordinate $k$. Besides its marginals $\mu_k$, the only
+  property of $J_{\theta,k}$ that we use is $J_{\theta,k}\succeq\mu_k\otimes\mu_k$ in the Loewner order
+  (\cref{lem:loewner}).
+
+  \item \emph{A weighted inequality for every union-closed family.} Combining~(i) for two values of
+  $\theta$ with one computer-verified inequality in two variables (\cref{clem:F}) gives, for every
+  nonempty union-closed $\cG$ with $Y\sim\Unif(\cG)$ and every order of the coordinates,
+  $\sum_jp_j\,H(Y_j\mid Y_{<j})\ge\cw\,H(Y)$ with $\cw=0.382885259$, just below $\cstar$
+  (\cref{thm:weighted}). On its own this proves only the constant $\cw$. What matters is that it holds
+  for every union-closed family and every order, and therefore for every conditional fibre $\cF_a$
+  of $\cF$, which is again union-closed (\cref{lem:fibre-closed}).
+
+  \item \emph{The active set and constraints across steps.} A threshold-greedy procedure selects a
+  set $T$ of $N$ coordinates, each adding more than $\delta=3/10$ to the entropy, such that every
+  remaining coordinate has conditional entropy at most $\delta$ given $A_T$. Ordering $T$ uniformly
+  at random, we record the average entropy $h_k$ of the $(k+1)$-st coordinate, the part $q_k$ of it
+  carried by conditional probabilities above $t_0=83/250$, weighted by their excess over $t_0$, the
+  excess $r_k$ of $h_k$ over
+  $\Hc=21/25$, and the normalised entropy $B$ outside $T$ (\cref{sec:active}). Two inequalities
+  relate different steps. The random-subset inequality (\cref{thm:nwf}) follows from the greedy
+  choice and submodularity. The fibre inequality (\cref{thm:fibre}) follows from~(ii) applied to the
+  fibres, and bounds $q_k$ from below by a multiple of the average entropy of this and the later steps,
+  minus a multiple of $B$.
+
+  \item \emph{One-step surpluses.} With weights $\lambda=209/250$ and $1-\lambda$, the two
+  inequalities of~(i) say that the one-step surpluses $\cE(\mu_k,J_{\theta,k})$ along any order sum
+  to at most $0$ (\cref{lem:surplus-sum}). A single surplus may be negative, but only slightly. Four
+  certificates on a grid of $45$ points (\cref{clem:certs}) and a lifting lemma (\cref{lem:lift})
+  show that the loss of one step is at most $\Lf H(\mu)$ with $\Lf\approx6.6\cdot10^{-4}$, and that
+  there is a definite gain when $\mu$ has mass above $t_0$, when $H(\mu)>\Hc$, or when
+  $H(\mu)\le\delta$. Summing these bounds along random orders of $T$ followed by the remaining
+  coordinates gives two more linear inequalities (\cref{lem:sumAB}).
+
+  \item \emph{Infeasibility for every $N$.} By~(iii) and~(iv), the vector $(h,q,r,B)$ lies in an
+  explicit polyhedron $\cP_N\subseteq\R^{3N+1}$ (\cref{cor:PN}); the case $N=0$ is excluded directly
+  (\cref{lem:N0}). We show $\cP_N=\emptyset$ for every $N\ge1$ by weak duality: with exact rational
+  dual certificates for $N\le1299$ (\cref{clem:finiteN}), and for $N\ge1300$ with a single
+  continuous family of multipliers, discretised for each $N$, whose validity reduces to finitely
+  many one-dimensional inequalities (\cref{clem:tail,prop:tail}).
+\end{enumerate}
+
+Steps~(i), (ii) and~(iv) treat one coordinate at a time, and by themselves they cannot go beyond the
+single-letter limit. The gain comes from step~(iii), which relates different steps of the order to
+one another (\cref{subsec:ceiling}).
+
+\subsection{Why the single-letter ceiling does not apply}\label{subsec:ceiling}
+
+Since \cref{thm:main} exceeds the ceiling $1-h(1/\sqrt2)/\sqrt2$ of~\cite{Moffat2026}, we explain
+which part of the argument lies outside the framework to which that ceiling applies.
+
+In the terminology of~\cite[Section~2]{Moffat2026}, a single-letter certificate consists of
+protocols, which generate the second random set coordinate by coordinate; for each protocol a
+\emph{class}, a set of self-couplings of a law $\mu$ on $[0,1]$ that is guaranteed to contain the joint
+law of the two conditional probabilities at every coordinate; and the inequality~(3)
+of~\cite{Moffat2026}, which must hold for \emph{every} law $\mu$ obeying the frequency constraint.
+The proof applies this inequality at each coordinate separately and adds the results. Moffat's
+product ceiling~\cite[Theorem~3.1]{Moffat2026} states that if every class contains the product law
+$\mu\otimes\mu$, then this inequality fails for every constant above $0.3830993\ldots$. In our notation, where
+$\mu$ is the law of the conditional probability that a coordinate is \emph{present}, the witness is
+the two-point law $\mu_p=p\,\delta_{x^*}+(1-p)\,\delta_1$ with $x^*=1-1/\sqrt2$, coupled by the product
+law.
+
+The local part of our argument is single-letter in exactly this sense. \Cref{lem:surplus-sum} is
+the summation step of such a certificate, with two protocols (the independent one and the mixture
+$\mix(\theta)$), and the class used for $\mix(\theta)$ consists of all self-couplings $J$ of $\mu$ with
+$J\succeq\mu\otimes\mu$, which contains $\mu\otimes\mu$. By Moffat's theorem, no inequality of the
+form $\cE(\mu,J)\ge\varepsilon H(\mu)$ with $\varepsilon>0$ can hold for all admissible pairs at our
+frequency bound $\plim$, and indeed the per-step bound (B1) of \cref{lem:lift} allows a loss
+$\Lf H(\mu)$. Concretely, when $\sqrt2(1-\plim)\le p<h(x^*)$, the law $\mu_p$ has mean at most $\plim$
+and $\cE(\mu_p,\mu_p\otimes\mu_p)<0$. Likewise, \cref{thm:weighted} on its own reaches only the
+single-letter value $\cstar$ (\cref{rem:diagonal}).
+
+What is not single-letter is the way the steps are combined. The argument is phrased in terms of
+averages $h_k,q_k,r_k$ of functionals of the step laws $\mu_{\pi,k}$ along random orders of the active
+set, and two families of constraints relate different steps to one another. Both are derived from
+the family $\cF$ as a whole, not from a single coordinate:
+\begin{itemize}[leftmargin=*]
+  \item The fibre inequality \cref{thm:fibre} uses the closure hypothesis a second time, for the
+  conditional fibres $\cF_a$ (\cref{lem:fibre-closed}). It bounds the quantity $q_k$, the mass that the step law
+  at position $k+1$ carries above $t_0$ weighted by the excess over $t_0$, from below by a multiple of
+  the average entropy of this and all later steps, minus a multiple of the entropy $NB$ outside the
+  active set.
+  \item The random-subset inequality \cref{thm:nwf} comes from the greedy choice of the active set and
+  the submodularity of entropy. It prevents the entropy from concentrating at the start of the
+  order, where the fibre inequality is weakest.
+\end{itemize}
+In a single-letter certificate the adversary may present the same bad law at every coordinate. The
+fibre inequality forbids this unless much entropy lies outside the active set, and the steps
+outside the active set have low entropy and hence a positive surplus by (B3). For example, suppose
+every step law of the active set is $\mu_p$ as above. Since the function $\psi(x)=\pos{x-t_0}h(x)$ that defines $q_k$ vanishes at $x^*<t_0$ and at $1$,
+all $q_k$ are $0$, and all $h_k$ equal $H(\mu_p)=p\,h(x^*)\approx0.7611$. The fibre inequality with
+$k=0$ then forces $B\ge(\cw-t_0)H(\mu_p)/(1-\cw)\approx0.063$, whereas inequality~\eqref{eq:sumA} of \cref{lem:sumAB} forces
+$B\le\Lf H(\mu_p)/g_t\approx0.033$. The final contradiction (\cref{sec:infeasibility}) is in the
+same spirit: it is the infeasibility of the linear system $\cP_N$ for the whole profile
+$(h_k,q_k,r_k)_{k<N}$ and $B$, not a bound for any one coordinate.
+
+Moffat names, as one way past his ceilings, ``an argument that is not
+single-letter''~\cite[Section~7]{Moffat2026}; his example uses the closure hypothesis through a
+divergence term added to Gilmer's inequality. The argument here is not single-letter in a different
+way, through the fibres, as is that of~\cite{SadhuUrsin2026}, which first used fibres in this way
+(\cref{subsec:relation}). Moffat's theorem is not contradicted: it concerns certificates of
+the form~(3) of~\cite{Moffat2026}, and our per-step bounds are consistent with it.
+
+\subsection{Relation to Sadhu--Ursin and Quantavane}\label{subsec:relation}
+
+Sadhu and Ursin~\cite{SadhuUrsin2026} were the first to go beyond $\cstar$, proving the bound
+$\cstar+9.2\cdot10^{-5}\approx0.382977$. Their gain beyond $\cstar$ comes from three global
+ingredients: the union-closedness of the conditional fibres of $\cF$, to which the local inequality is
+applied~\cite[Lemma~3.1]{SadhuUrsin2026}; a peeling procedure that produces a class of coordinate
+orders in which the same coordinates carry high conditional entropy~\cite[Section~3]{SadhuUrsin2026};
+and an average over random subsets of these coordinates~\cite[Section~6]{SadhuUrsin2026}. The same
+three ideas appear in the present paper: fibres in \cref{lem:fibre-closed} and \cref{thm:fibre}, orders
+that put a fixed high-entropy set first in \cref{sec:active}, and averages over random subsets and
+random orders in \cref{thm:nwf}. We found these tools independently of~\cite{SadhuUrsin2026}, but
+their preprint appeared first, and the credit for introducing them to the problem is theirs.
+
+The remaining steps are different. The local input of~\cite{SadhuUrsin2026} is the
+independent-plus-rank-one product inequality of Costa and Sadhu~\cite{CostaSadhu2026}, taken at its
+contact point; a covariance estimate then converts their fibre inequalities into a scalar
+inequality. Here the local input is the weighted inequality
+\cref{thm:weighted}, proved for every union-closed family and every order from a mixture of the
+comonotone and the independent coupling, which is a conditionally i.i.d.\ protocol in the sense of
+Liu (\cref{rem:mix-liu}), via the Loewner order (\cref{sec:couplings,sec:weighted}).
+Our active set is selected by a forward greedy procedure with a threshold, and its maximality enters
+the random-subset inequality \cref{thm:nwf} through a submodularity argument. The fibre inequality is
+truncated at a level $t_0$ (\cref{thm:fibre}), the one-step surpluses are bounded by four
+finite-dimensional certificates (\cref{sec:certificates}), and instead of a single scalar inequality
+we obtain a linear system $\cP_N$ for each size $N$ of the active set, which is refuted by explicit
+dual certificates for $N\le1299$ and by an analytic family for all $N\ge1300$
+(\cref{sec:linear,sec:infeasibility}). Our constant is $\cstar+2.947\cdot10^{-4}$.
+
+Quantavane~\cite{Quantavane2026} builds on~\cite{SadhuUrsin2026}: it re-proves and uses its local
+quantities, its fibre inequality, its peeling into compatible orders and its subset profile, and
+adds new estimates for the high- and low-entropy coordinates, certified by rational dual certificates
+for a linear program over laws. Its most recent version announces $\cstar+3.65\cdot10^{-4}\approx0.38325$,
+which is larger than our constant. The argument of the present paper does not depend on either of them.
+
+\subsection{Computer assistance}
+
+The proof reduces \cref{thm:main} to four kinds of explicit finite statements
+(\cref{sec:verification}): positivity of one function of two variables on a square
+(\cref{clem:F}); eight pointwise inequalities on $[0,1]^2$ and eight positive semidefinite
+$45\times45$ matrices (\cref{clem:certs}); finitely many one-dimensional inequalities for $N\ge1300$
+(\cref{clem:tail}); and $1299$ rational dual certificates (\cref{clem:finiteN}). Everything else is
+proved in the text. The computations, and the rest of the argument, have also been checked in the Lean
+proof assistant~\cite{Lean4} with Mathlib~\cite{Mathlib}; the code is available (\cref{app:data}).
+
+\subsection*{Use of AI}
+The mathematical argument of this paper, that is, the proof strategy, the theorems and their proofs,
+and the certificates, was developed entirely with the AI systems Gemini~4 Neon (Google) and Codex
+(OpenAI). The Lean formalisation and the writing of this paper were carried out entirely with Claude
+Opus~5.5, Claude Sonnet~5.5 and Claude Code (Anthropic). The correctness of the result does not rest
+on these systems: every step is proved in the text, the computations can be reproduced from the
+accompanying files, and the complete argument has been verified in Lean. The authors take full
+responsibility for the content of the paper.
+
+\subsection{Organisation}
+\Cref{sec:prelim} fixes notation. \Cref{sec:couplings} constructs the couplings and proves the
+Loewner monotonicity. \Cref{sec:weighted} proves the weighted inequality. \Cref{sec:active} introduces
+the active set and the per-step quantities. \Cref{sec:certificates} states the certificates and the
+lifting lemma. \Cref{sec:linear} derives the linear system $\cP_N$, and \cref{sec:infeasibility}
+proves that it is infeasible for every $N$. \Cref{sec:proof} assembles the proof of
+\cref{thm:main}. \Cref{sec:verification} describes the computations, and \cref{sec:discussion}
+discusses limits of the method. The appendices list the constants, the elementary estimates near the boundary, and the data and
+code.

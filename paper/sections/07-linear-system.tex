@@ -1,0 +1,160 @@
+\section{The linear system \texorpdfstring{$\cP_N$}{P\_N}}\label{sec:linear}
+
+In this section we sum the one-step bounds of \cref{lem:lift} along the random orders of
+\cref{sec:active}. This gives two more linear inequalities between the numbers $h_k,q_k,r_k,B$
+(\cref{lem:sumAB}) and settles the case $N=0$ (\cref{lem:N0}). Collecting everything, we obtain for
+each $N\ge1$ an explicit system $\cP_N$ of linear inequalities in $3N+1$ real variables which must
+be feasible if every frequency is at most $\plim$ (\cref{cor:PN}).
+
+Throughout this section $\cF\subseteq\{0,1\}^n$ is union-closed with $|\cF|\ge2$, $A\sim\Unif(\cF)$,
+we assume that
+\begin{equation}\label{eq:Hlim}
+  p_i\le\plim\qquad\text{for every }i\in[n],
+\end{equation}
+and we use the notation of \cref{sec:active} ($T$, $\bar T$, $N$, $\pi$, $\mu_{\pi,k}$, $h_k$, $q_k$, $r_k$,
+$B$) and of \cref{sec:certificates} ($\lambda$, $\theta$, $\cE$, $\Psi$). We also write
+\[
+  \bh=\frac1N\sum_{k<N}h_k,\qquad\bar q=\frac1N\sum_{k<N}q_k,\qquad\bar r=\frac1N\sum_{k<N}r_k .
+\]
+
+\subsection{Applicability of the lifting lemma}
+Fix any order $\sigma=(\sigma(1),\dots,\sigma(n))$ of $[n]$ and let $\mu_s$, $J_{\theta,s}$ be the measures of
+\cref{sec:couplings} for this order. For every $s$:
+\begin{itemize}
+  \item $\int x\,d\mu_s=p_{\sigma(s)}\le\plim$, by~\eqref{eq:moments} and~\eqref{eq:Hlim};
+  \item $J_{\theta,s}$ is a finitely supported self-coupling of $\mu_s$ with $J_{\theta,s}\succeq\mu_s\otimes\mu_s$
+  (\cref{lem:surplus-sum}).
+\end{itemize}
+Hence \cref{lem:lift} applies to every pair $(\mu_s,J_{\theta,s})$, and \cref{lem:surplus-sum} gives
+\begin{equation}\label{eq:surplus-order}
+  \sum_{s=1}^n\cE(\mu_s,J_{\theta,s})\ \le\ 0 .
+\end{equation}
+
+\subsection{The case \texorpdfstring{$N=0$}{N=0}}
+
+\begin{lemma}[$N=0$]\label{lem:N0}
+  Assume~\eqref{eq:Hlim} and \cref{clem:certs}. Then the greedy procedure of \cref{sec:active} selects
+  at least one coordinate, that is, $N\ge1$.
+\end{lemma}
+
+\begin{proof}
+  Suppose $N=0$. Then the procedure stops at once, so $H(A_s)\le\delta$ for every $s\in[n]$. Take the
+  order $1,\dots,n$. For every $s$, $H(\mu_s)=H(A_s\mid A_{<s})\le H(A_s)\le\delta$, so (B3) of
+  \cref{lem:lift} gives $\cE(\mu_s,J_{\theta,s})\ge g_tH(\mu_s)$. Summing and
+  using~\eqref{eq:surplus-order} and the chain rule,
+  \[
+    0\ \ge\ \sum_s\cE(\mu_s,J_{\theta,s})\ \ge\ g_t\sum_sH(A_s\mid A_{<s})=g_tH(A)=g_t\log_2|\cF|\ \ge\ g_t>0,
+  \]
+  a contradiction.
+\end{proof}
+
+\subsection{The two summed inequalities}
+
+\begin{lemma}[summed surplus]\label{lem:sumAB}
+  Assume~\eqref{eq:Hlim} and \cref{clem:certs}, and let $N\ge1$. Then
+  \begin{align}
+    -\Lf\,\bh+c_s\,\bar q+g_t\,B&\le0, \label{eq:sumA}\\
+    -\Lf\,\bh+\chi\,\bar r+g_t\,B&\le0. \label{eq:sumB}
+  \end{align}
+\end{lemma}
+
+\begin{proof}
+  Fix a bijection $\pi:\{1,\dots,N\}\to T$ and an ordering $\ell_1,\dots,\ell_M$ of $\bar T$, where
+  $M=n-N$. Apply the discussion above to the order
+  \[
+    \sigma=\bigl(\pi(1),\dots,\pi(N),\ell_1,\dots,\ell_M\bigr).
+  \]
+  For $s=k+1\le N$ the step measure is $\mu_s=\mu_{\pi,k}$. Split the sum
+  in~\eqref{eq:surplus-order} into the \emph{head} $s\le N$ and the \emph{tail} $s>N$.
+
+  \emph{The tail.} For $s=N+j$ we have $T\subseteq\sigma(<s)$, so by~\eqref{eq:greedy}
+  \[
+    H(\mu_s)=H\bigl(A_{\ell_j}\mid A_T,A_{\ell_1},\dots,A_{\ell_{j-1}}\bigr)\le H(A_{\ell_j}\mid A_T)\le\delta .
+  \]
+  Thus (B3) applies to every tail step, and by the chain rule
+  \begin{equation}\label{eq:tail-sum}
+    \sum_{s>N}\cE(\mu_s,J_{\theta,s})\ \ge\ g_t\sum_{j=1}^MH\bigl(A_{\ell_j}\mid A_T,A_{\ell_{<j}}\bigr)=g_tH(A_{\bar T}\mid A_T)=g_tNB
+  \end{equation}
+  (both sides vanish if $M=0$).
+
+  \emph{Proof of~\eqref{eq:sumA}.} Apply (B2) to every head step:
+  $\cE(\mu_{\pi,k},J_{\theta,k+1})\ge-\Lf H(\mu_{\pi,k})+c_s\Psi(\mu_{\pi,k})$. Adding these
+  to~\eqref{eq:tail-sum} and using~\eqref{eq:surplus-order},
+  \[
+    0\ \ge\ -\Lf\sum_{k<N}H(\mu_{\pi,k})+c_s\sum_{k<N}\Psi(\mu_{\pi,k})+g_tNB .
+  \]
+  This holds for every $\pi$. Take the expectation over a uniformly random $\pi$: by definition
+  $\E_\pi H(\mu_{\pi,k})=h_k$ and $\E_\pi\Psi(\mu_{\pi,k})=q_k$. Dividing by $N$ gives~\eqref{eq:sumA}.
+
+  \emph{Proof of~\eqref{eq:sumB}.} The same argument with (B4) in place of (B2) gives, after taking
+  expectations,
+  \[
+    0\ \ge\ -\Lf\,N\bh+\chi\sum_{k<N}\E_\pi\pos{H(\mu_{\pi,k})-\Hc}+g_tNB .
+  \]
+  The function $u\mapsto\pos{u-\Hc}$ is convex, so by Jensen's inequality
+  $\E_\pi\pos{H(\mu_{\pi,k})-\Hc}\ge\pos{h_k-\Hc}=r_k$. Since $\chi>0$, dividing by $N$
+  gives~\eqref{eq:sumB}.
+\end{proof}
+
+Every step is covered by the certificates whatever its entropy: tail steps have entropy at most
+$\delta$ and use $\crtgt$; head steps use $\crtcs$ in~\eqref{eq:sumA}, and in~\eqref{eq:sumB} they
+use $\crtL$ or $\crtchi$ according as their entropy is below or above $\Hc$. That $\crtL$ and
+$\crtchi$ have the same loss coefficient $\Lf$ is what makes the combined bound (B4) a convex
+function of $H(\mu)$, which is needed for the Jensen step.
+
+\subsection{The system \texorpdfstring{$\cP_N$}{P\_N}}
+
+For integers $N\ge1$ and $1\le m,k\le N$ put
+\[
+  c_N(m,k)=1-\Bigl(1-\frac kN\Bigr)^{N/m}\in[0,1].
+\]
+
+\begin{definition}\label{def:PN}
+  For $N\ge1$, let $\cP_N$ be the set of vectors $(h,q,r,B)\in\R^N\times\R^N\times\R^N\times\R$,
+  $h=(h_0,\dots,h_{N-1})$ and similarly for $q,r$, that satisfy the inequalities in
+  \cref{tab:PN}, where $\bh=\frac1N\sum_kh_k$, $\bar q=\frac1N\sum_kq_k$ and $\bar r=\frac1N\sum_kr_k$.
+\end{definition}
+
+\begin{table}[ht]
+  \centering\small
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}lp{0.47\textwidth}ll@{}}
+    \toprule
+    name & inequality & range & source\\
+    \midrule
+    box & $0\le h_k\le\Hmax$,\quad $q_k,r_k,B\ge0$ & $0\le k<N$ & \cref{lem:basic-constraints}(i),(iv)\\
+    mono & $h_{k+1}\le h_k$ & $0\le k\le N-2$ & \cref{lem:basic-constraints}(ii)\\
+    delta & $\bh\ge\delta$ & & \cref{lem:basic-constraints}(iii)\\
+    chi & $h_k-r_k\le\Hc$ & $0\le k<N$ & \cref{lem:basic-constraints}(iv)\\
+    nwf & $\bh\ge\dfrac{c_N(m,k)}N\displaystyle\sum_{j<m}h_j+\Bigl(1-\dfrac kN\Bigr)\delta$ & $1\le m,k\le N-1$ & \cref{thm:nwf}\\
+    fibre & $q_k\ge\dfrac{\cw-t_0}{N-k}\displaystyle\sum_{j=k}^{N-1}h_j-(1-\cw)\dfrac N{N-k}B$ & $0\le k<N$ & \cref{thm:fibre}\\
+    sumA & $-\Lf\,\bh+c_s\,\bar q+g_t\,B\le0$ & & \cref{lem:sumAB}\\
+    sumB & $-\Lf\,\bh+\chi\,\bar r+g_t\,B\le0$ & & \cref{lem:sumAB}\\
+    \bottomrule
+  \end{tabular}
+  \caption{The inequalities defining $\cP_N$. All constants are the exact rationals of
+  \cref{app:constants}, except the coefficients $c_N(m,k)$; $t_0=83/250$.}
+  \label{tab:PN}
+\end{table}
+
+All inequalities are linear in $(h,q,r,B)$, so $\cP_N$ is a polyhedron. The \emph{nwf} family is
+empty for $N=1$, and we use only $m,k\le N-1$ although \cref{thm:nwf} holds for all $1\le m\le N$ and
+$0\le k\le N$;
+dropping constraints only enlarges $\cP_N$. The constraint \emph{delta} is the non-strict form of
+\cref{lem:basic-constraints}(iii).
+
+\begin{corollary}\label{cor:PN}
+  Assume~\eqref{eq:Hlim} and \cref{clem:F,clem:certs}. Then $N\ge1$, and the vector of actual
+  quantities $(h_k,q_k,r_k,B)$ defined in \cref{sec:active}, with $t_0=83/250$, lies in $\cP_N$.
+\end{corollary}
+
+\begin{proof}
+  $N\ge1$ by \cref{lem:N0}. Each row of \cref{tab:PN} is the cited result; \cref{thm:fibre} requires
+  $t_0\in(0,\cw)$, which holds as $83/250=0.332<\cw$, and it rests on \cref{thm:weighted} and hence
+  on \cref{clem:F}. For the box constraint, $h(\plim)<\Hmax$ was noted in
+  \cref{lem:basic-constraints}(i).
+\end{proof}
+
+It remains to show that $\cP_N=\emptyset$ for every $N\ge1$. This is done in
+\cref{sec:infeasibility} by exhibiting, for each $N$, nonnegative multipliers of the inequalities in
+\cref{tab:PN} whose combination is a false inequality.
