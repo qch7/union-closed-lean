@@ -37,8 +37,14 @@ arguments and then beyond it:
   fibres, coordinate orders sharing the same high-entropy coordinates, a covariance estimate and an
   average over subsets of coordinates to claim $\cstar+9.2\cdot10^{-5}$.
   \item Building on that framework, Canli and the AI research agents of Quantavane~\cite{Quantavane2026}
-  announced a sequence of computer-assisted bounds, the latest being
+  announced a sequence of computer-assisted bounds, the last being
   $\cstar+3.65\cdot10^{-4}=0.38325\ldots$ (22 November 2026; not refereed).
+  \item In early December 2026 two further preprints were posted on Hexagon (not refereed):
+  Peng~\cite{Peng2026} claims $c_{\mathrm{UC}}>0.384521$, and Astronage~\cite{Astronage2026} claims
+  $c_{\mathrm{UC}}>770181/2000000=0.3850905$. Both pages label the text as primarily AI-generated;
+  Peng's states that no part of the contribution has been checked and understood by a human, and
+  Astronage's that no human has checked the mathematics. Both come with partial Lean formalisations.
+  We have not examined either argument, and the present paper does not use them.
 \end{itemize}
 
 \subsection{Main result}
@@ -51,11 +57,12 @@ arguments and then beyond it:
   \]
 \end{theorem}
 
-The constant is beyond Moffat's single-letter ceiling $0.383099\ldots$, though below the most recent
-announcement of~\cite{Quantavane2026}. The argument differs from those of~\cite{SadhuUrsin2026,
-Quantavane2026} in its main steps (\cref{subsec:relation}) and is written out in full here. Its
-computer-assisted part consists of four explicitly stated families of finite inequalities
-(\cref{sec:verification}).
+The constant is beyond Moffat's single-letter ceiling $0.383099\ldots$, though below the bounds
+announced in~\cite{Quantavane2026,Peng2026,Astronage2026}. The argument differs from those of~\cite{SadhuUrsin2026,
+Quantavane2026} in its main steps (\cref{subsec:relation}); we have not studied how it relates to
+those of~\cite{Peng2026,Astronage2026}. The proof is written out in full here: every step is either
+proved in the text or reduced to an explicit finite computation, and the computer-assisted part
+consists of four explicitly stated families of finite inequalities (\cref{sec:verification}).
 
 \subsection{Overview of the proof}\label{subsec:overview}
 
@@ -205,8 +212,9 @@ dual certificates for $N\le1299$ and by an analytic family for all $N\ge1300$
 Quantavane~\cite{Quantavane2026} builds on~\cite{SadhuUrsin2026}: it re-proves and uses its local
 quantities, its fibre inequality, its peeling into compatible orders and its subset profile, and
 adds new estimates for the high- and low-entropy coordinates, certified by rational dual certificates
-for a linear program over laws. Its most recent version announces $\cstar+3.65\cdot10^{-4}\approx0.38325$,
-which is larger than our constant. The argument of the present paper does not depend on either of them.
+for a linear program over laws. Its last version announces $\cstar+3.65\cdot10^{-4}\approx0.38325$,
+which is larger than our constant, as are the claims of~\cite{Peng2026,Astronage2026}. The argument
+of the present paper does not depend on any of them.
 
 \subsection{Computer assistance}
 
