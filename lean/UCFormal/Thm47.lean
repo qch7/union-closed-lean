@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.Fibre
-import UCFormal.OrdAvg
-import UCFormal.Thm46Ent
+module
+
+public import Mathlib
+public import UCFormal.Fibre
+public import UCFormal.OrdAvg
+public import UCFormal.Thm46Ent
+
+@[expose] public section
 
 /-!
 # Theorem 47 for the real entropy   (Theorems_46_47 §2)

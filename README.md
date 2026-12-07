@@ -33,8 +33,22 @@ from a fresh checkout of commit `9733211a` (recorded at run time as `91b788f0`; 
 the repository's own definitions, and the result was
 `'UCFormal.thm48' depends on axioms: [propext, Classical.choice, Quot.sound]`.
 The setup, timings, audit files and outputs are in
-[`verification/lean-kernel-run-2026-12-04/`](verification/lean-kernel-run-2026-12-04/README.md). No `.lean` file has
-changed since that commit.
+[`verification/lean-kernel-run-2026-12-04/`](verification/lean-kernel-run-2026-12-04/README.md).
+
+**Port to Lean's module system (for Palomar).** After that run, every `.lean` file under `lean/` was ported to Lean's
+module system, which the Palomar registry requires: the header `import X` became `module`, `public import X`,
+`@[expose] public section` (script: [`generators/module_port/port_to_module.py`](generators/module_port/port_to_module.py);
+the generators in `generators/` now emit the same header), `UCFormal/{F42Bdry,HbBound,SingleEnt}.lean` additionally
+use `import all Mathlib.Analysis.SpecialFunctions.BinaryEntropy` so that `unfold Real.binEntropy` still works, and the
+six debugging `#eval` lines of `PbTest.lean` are commented out. The statement in `Statements.lean` and all proofs are
+otherwise unchanged. The 2026-12-04 run above therefore describes the pre-port commit. For the ported version, the 84
+light modules (everything except the generated `*Run_*`/`DualC_*` files, their aggregators and what depends on them)
+and one generated file (`F42Run_000`) were built locally; the full kernel check of the ported version is run with
+`lean/scripts/verify_thm48_independent.sh` and is not recorded here yet.
+
+**Palomar files.** `lean/Challenge.lean` (the three definitions and the statement, with `sorry`), `lean/Solution.lean`
+(imports the proof), `lean/comparator.json` and `lean/formalization.yaml`. `python lean/scripts/check_lean_sources.py`
+checks Palomar's source rules (module header, at most 10,000 lines per file).
 
 What the kernel check does **not** cover: that the definitions in `lean/UCFormal/Statements.lean`
 (`UnionClosed`, `freq`, `Thm48Claim`) say what is intended. They are short and meant to be read by a human.

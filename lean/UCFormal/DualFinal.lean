@@ -1,8 +1,12 @@
-import Mathlib
-import UCFormal.Skeleton
-import UCFormal.ReflectFast
-import UCFormal.DualAll
-import UCFormal.TailCert
+module
+
+public import Mathlib
+public import UCFormal.Skeleton
+public import UCFormal.ReflectFast
+public import UCFormal.DualAll
+public import UCFormal.TailCert
+
+@[expose] public section
 
 /-!
 # `DualCerts` for all `N ≤ 1299`, kernel-checked

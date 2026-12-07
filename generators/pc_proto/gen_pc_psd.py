@@ -1,6 +1,9 @@
 """PSD certificates as exact integers (lean/UCFormal/PcPsdData.lean):
    Mi * 2^96 = sum_k Li[a][k] * Di[k] * Li[b][k] + Ni[a][b]     (Mi = M * 2^96, Li = L * 2^64, Di = D * 2^64)
    with Di >= 0 and Ni symmetric and diagonally dominant (Ni[a][a] >= sum_{b != a} |Ni[a][b]|)."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import numpy as np, os
 from fractions import Fraction as Fr
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
@@ -44,4 +47,4 @@ for key, sh in SHRINK.items():
     out.append("")
     print(key, "ok", flush=True)
 out += ["end UCFormal.PC", ""]
-open(os.path.join(ROOT, "lean", "UCFormal", "PcPsdData.lean"), "w", encoding="utf-8", newline="\n").write("\n".join(out))
+open(os.path.join(ROOT, "lean", "UCFormal", "PcPsdData.lean"), "w", encoding="utf-8", newline="\n").write(port("\n".join(out)))

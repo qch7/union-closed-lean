@@ -1,4 +1,8 @@
-import UCFormal.PbCoef
+module
+
+public import UCFormal.PbCoef
+
+@[expose] public section
 
 /-!
 # Boundary cells: kernel-computable box checks (computation only)

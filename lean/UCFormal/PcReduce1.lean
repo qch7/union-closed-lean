@@ -1,6 +1,10 @@
-import UCFormal.PcSound7
-import UCFormal.PcCoef
-import UCFormal.PcDefs
+module
+
+public import UCFormal.PcSound7
+public import UCFormal.PcCoef
+public import UCFormal.PcDefs
+
+@[expose] public section
 
 /-!
 # Reduction lemma, part 1: the interval coefficients enclose the exact real ones

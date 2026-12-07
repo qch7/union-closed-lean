@@ -1,8 +1,12 @@
-import Mathlib
-import UCFormal.Thm46
-import UCFormal.Chain
-import UCFormal.CondAnti
-import UCFormal.GreedyExist
+module
+
+public import Mathlib
+public import UCFormal.Thm46
+public import UCFormal.Chain
+public import UCFormal.CondAnti
+public import UCFormal.GreedyExist
+
+@[expose] public section
 
 /-!
 # Averages over random orderings, without permutations

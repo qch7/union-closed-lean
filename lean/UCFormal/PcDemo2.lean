@@ -1,4 +1,8 @@
-import UCFormal.PcReduce3
+module
+
+public import UCFormal.PcReduce3
+
+@[expose] public section
 
 /-! End-to-end on one cell pair, with no trusted data: certificate `cs`, second inequality, cells 24 × 25.
 The kernel computes the task from `PcData`, checks it, and the reduction lemma gives the real inequality. -/

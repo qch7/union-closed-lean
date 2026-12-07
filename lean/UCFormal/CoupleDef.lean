@@ -1,6 +1,10 @@
-import Mathlib
-import UCFormal.Entropy
-import UCFormal.Thm46
+module
+
+public import Mathlib
+public import UCFormal.Entropy
+public import UCFormal.Thm46
+
+@[expose] public section
 
 /-!
 # The causal mixing coupling `mix(θ)` as a finite Markov chain on pairs of prefixes (Blueprint 1.2)

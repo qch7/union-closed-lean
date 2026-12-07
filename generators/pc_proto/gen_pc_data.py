@@ -1,5 +1,8 @@
 """Write lean/UCFormal/PcData.lean: the certificate data of cp19_clean_certs_0383180.npz as exact integers
 (every stored double is a multiple of 2^-96, so value = entry / 2^96 exactly)."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import numpy as np, os
 from fractions import Fraction as Fr
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
@@ -32,7 +35,7 @@ for nm in ["Lfl", "cs", "gt", "chi"]:
         L.append(f"def {nm}_{key} : List Int := [" + ", ".join(lit(I(x)) for x in vec) + "]")
         L.append("")
 L += ["end UCFormal.PC", ""]
-open(os.path.join(ROOT, "lean", "UCFormal", "PcData.lean"), "w", encoding="utf-8", newline="\n").write("\n".join(L))
+open(os.path.join(ROOT, "lean", "UCFormal", "PcData.lean"), "w", encoding="utf-8", newline="\n").write(port("\n".join(L)))
 # grid sanity: blueprint rationals
 g = [Fr(str(round(float(v), 6))) for v in d["g"]]
 print("grid", [str(x) for x in g])

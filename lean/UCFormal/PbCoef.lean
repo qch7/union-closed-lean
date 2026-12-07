@@ -1,4 +1,8 @@
-import UCFormal.PcCoef
+module
+
+public import UCFormal.PcCoef
+
+@[expose] public section
 
 /-!
 # Boundary cells: the coefficients in eight atoms (computation only)

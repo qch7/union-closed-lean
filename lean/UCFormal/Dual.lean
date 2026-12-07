@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Abel
+module
+
+public import Mathlib
+public import UCFormal.Abel
+
+@[expose] public section
 
 /-!
 # The finite-N constraint system `P_N` and its dual certificates (Blueprint 3.4 and Lemma L4.1)

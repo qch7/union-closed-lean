@@ -1,6 +1,10 @@
-import UCFormal.PbFinal
-import UCFormal.PcFinal
-import UCFormal.F42Final
+module
+
+public import UCFormal.PbFinal
+public import UCFormal.PcFinal
+public import UCFormal.F42Final
+
+@[expose] public section
 
 /-! # Theorem 48, fully discharged
 

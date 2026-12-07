@@ -1,4 +1,7 @@
 """Generate all chunk files DualC_a_b.lean for N=1..1299 (chunks of 25) in parallel, plus DualAll.lean."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import subprocess, sys, os
 from concurrent.futures import ThreadPoolExecutor
 here = os.path.dirname(os.path.abspath(__file__))
@@ -31,4 +34,4 @@ if __name__ == "__main__":
         else:
             o.append(f"  exact chunk_{a}_{b} N (by omega) (by omega)")
     o += ["", "end UCFormal"]
-    open(os.path.join(ROOT, "lean", "UCFormal", "DualAll.lean"), "w", encoding="utf8").write("\n".join(o) + "\n")
+    open(os.path.join(ROOT, "lean", "UCFormal", "DualAll.lean"), "w", encoding="utf8").write(port("\n".join(o) + "\n"))

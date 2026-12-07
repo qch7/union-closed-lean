@@ -1,6 +1,10 @@
-import Mathlib
-import UCFormal.Thm46
-import UCFormal.Chain
+module
+
+public import Mathlib
+public import UCFormal.Thm46
+public import UCFormal.Chain
+
+@[expose] public section
 
 /-!
 # `h_k` is nonincreasing in `k` (Blueprint L3.1(2))

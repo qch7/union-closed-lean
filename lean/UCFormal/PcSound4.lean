@@ -1,4 +1,8 @@
-import UCFormal.PcSound3
+module
+
+public import UCFormal.PcSound3
+
+@[expose] public section
 
 /-!
 # Soundness of `PcComp` (part 4: second-order Taylor bound, one box in centre/radius form)

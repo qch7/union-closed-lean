@@ -1,4 +1,8 @@
-import UCFormal.PcReduce1
+module
+
+public import UCFormal.PcReduce1
+
+@[expose] public section
 
 /-!
 # Reduction lemma, part 2: on a cell pair, `F(z)` with the exact coefficients *is* the inequality

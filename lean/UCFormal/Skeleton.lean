@@ -1,9 +1,13 @@
-import Mathlib
-import UCFormal.Statements
-import UCFormal.DualProof
-import UCFormal.Params
-import UCFormal.Numerics
-import UCFormal.Assembly2
+module
+
+public import Mathlib
+public import UCFormal.Statements
+public import UCFormal.DualProof
+public import UCFormal.Params
+public import UCFormal.Numerics
+public import UCFormal.Assembly2
+
+@[expose] public section
 
 /-!
 # The conditional theorem  `thm48_of_numerics`  (Blueprint section 5)

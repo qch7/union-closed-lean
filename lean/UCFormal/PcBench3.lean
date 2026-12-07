@@ -1,4 +1,8 @@
-import UCFormal.PcComp
+module
+
+public import UCFormal.PcComp
+
+@[expose] public section
 
 namespace UCFormal.PCC
 

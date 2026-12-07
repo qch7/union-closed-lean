@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Dual
+module
+
+public import Mathlib
+public import UCFormal.Dual
+
+@[expose] public section
 
 /-!
 # Turning an integer-power inequality into `c ≤ c_N(m,k)` (Blueprint 4.4)

@@ -1,5 +1,9 @@
-import UCFormal.F42Sound2
-import UCFormal.F42Bdry
+module
+
+public import UCFormal.F42Sound2
+public import UCFormal.F42Bdry
+
+@[expose] public section
 
 /-!
 # Soundness of `F42Comp` (part 3: one box via two mean value theorems, the recursion `chk`,

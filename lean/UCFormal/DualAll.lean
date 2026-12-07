@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 import UCFormal.DualC_1_25
 import UCFormal.DualC_26_50

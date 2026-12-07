@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Dual
+module
+
+public import Mathlib
+public import UCFormal.Dual
+
+@[expose] public section
 
 /-!
 # Weak duality (Blueprint Lemma L4.1): a valid dual certificate is incompatible with any feasible point.

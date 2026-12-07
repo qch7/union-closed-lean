@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.Numerics
-import UCFormal.F42Bdry
-import UCFormal.PcData
+module
+
+public import Mathlib
+public import UCFormal.Numerics
+public import UCFormal.F42Bdry
+public import UCFormal.PcData
+
+@[expose] public section
 
 /-!
 # The concrete witnesses of the four continuous certificates (Blueprint §2.1–2.2)

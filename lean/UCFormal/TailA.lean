@@ -1,4 +1,8 @@
-import UCFormal.TailDef
+module
+
+public import UCFormal.TailDef
+
+@[expose] public section
 
 open Finset
 

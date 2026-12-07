@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.CoupleDef
-import UCFormal.EntStep
-import UCFormal.UniChain
+module
+
+public import Mathlib
+public import UCFormal.CoupleDef
+public import UCFormal.EntStep
+public import UCFormal.UniChain
+
+@[expose] public section
 
 /-!
 # Entropy of the union process `Z = A ∨ B` along the mixing coupling (Blueprint Lemma L1.3)

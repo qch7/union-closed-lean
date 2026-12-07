@@ -1,12 +1,16 @@
-import Mathlib
-import UCFormal.Statements
-import UCFormal.Numerics
-import UCFormal.Params
-import UCFormal.DualProof
-import UCFormal.Thm46Ent
-import UCFormal.GreedyExist
-import UCFormal.CondAnti
-import UCFormal.SingleEnt
+module
+
+public import Mathlib
+public import UCFormal.Statements
+public import UCFormal.Numerics
+public import UCFormal.Params
+public import UCFormal.DualProof
+public import UCFormal.Thm46Ent
+public import UCFormal.GreedyExist
+public import UCFormal.CondAnti
+public import UCFormal.SingleEnt
+
+@[expose] public section
 
 /-!
 # Assembly of `exists_feasible` (Blueprint sections 3.1 - 3.4)

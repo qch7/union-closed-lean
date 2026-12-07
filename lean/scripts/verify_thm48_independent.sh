@@ -35,8 +35,12 @@ COMMIT=${COMMIT:-9733211a88d6276fc67aafc3920d93f5173f3634}
 # sha256 of every reviewed version of Statements.lean; the versions differ only in comments
 #   27b16a50...  first public commit (used by the 2026-12-04 run)
 #   80d75823...  stale proof-status comments updated (2026-12-04)
+#   1d7f03d6...  ported to Lean's module system for Palomar: the only change is the file header
+#                (`import Mathlib` -> `module`, `public import Mathlib`, `@[expose] public section`);
+#                the definitions and `Thm48Claim` are byte-for-byte unchanged (git diff against 80d75823...)
 STMT_SHAS="27b16a50df616de8ee2c3346253fe2038cb1e812a55636256891b1b880743f91
-80d7582341b9d445f4e5182b3bd87f55f8e3f9b672e0bb96d54a8f5fbd41cc7b"
+80d7582341b9d445f4e5182b3bd87f55f8e3f9b672e0bb96d54a8f5fbd41cc7b
+1d7f03d68562a206fb0c6f9387552133db9ef3eb7000208fdba14c2a43c20ff3"
 EV=$W/evidence; AUD=$W/audit; REPO=$W/union-closed-lean; L=$REPO/lean
 mkdir -p "$EV" "$AUD"
 export PATH=$HOME/.elan/bin:$PATH
@@ -199,6 +203,18 @@ ok_term=0; ok_tac=0
 # any non-standard axiom anywhere in the audit output is a failure
 if grep -E 'sorryAx|ofReduceBool|trustCompiler' "$EV/audit_term.out" "$EV/audit_tactic.out"; then finish FAIL_AXIOMS 1; fi
 grep 'depends on axioms' "$EV/audit_term.out" "$EV/audit_tactic.out" | grep -v "$STD" && finish FAIL_NONSTANDARD_AXIOMS 1
+
+# ---------- Palomar: Comparator (Challenge.lean against Solution.lean, see comparator.json) ----------
+# Needs `landrun` and `lean4export` on PATH (Linux). Skipped, and recorded as such, when they are missing.
+if command -v landrun >/dev/null 2>&1 && command -v lean4export >/dev/null 2>&1; then
+  stamp "comparator"
+  (cd "$L" && lake build Challenge Solution && lake comparator --config comparator.json) > "$EV/comparator.out" 2>&1 \
+    || finish FAIL_COMPARATOR 1
+  tail -3 "$EV/comparator.out" | tee -a "$EV/progress.log"
+else
+  stamp "comparator SKIPPED: landrun / lean4export not on PATH"
+  echo "SKIPPED: landrun / lean4export not on PATH" > "$EV/comparator.out"
+fi
 
 # ---------- post checks ----------
 cd "$REPO"

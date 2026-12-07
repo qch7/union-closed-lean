@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.F42Comp
-import UCFormal.F42Bdry
-import UCFormal.HbBound
+module
+
+public import Mathlib
+public import UCFormal.F42Comp
+public import UCFormal.F42Bdry
+public import UCFormal.HbBound
+
+@[expose] public section
 
 /-!
 # Soundness of the kernel interval checker `F42Comp` (part 1: arithmetic and logarithms)

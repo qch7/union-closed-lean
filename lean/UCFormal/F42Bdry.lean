@@ -1,6 +1,11 @@
-import Mathlib
-import UCFormal.Numerics
-import UCFormal.K2Series
+module
+
+public import Mathlib
+public import UCFormal.Numerics
+public import UCFormal.K2Series
+import all Mathlib.Analysis.SpecialFunctions.BinaryEntropy
+
+@[expose] public section
 
 /-!
 # Boundary zones of Lemma L1.4 (`F42 ≥ 0`)

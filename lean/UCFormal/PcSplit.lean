@@ -1,4 +1,8 @@
-import UCFormal.PcReduce3
+module
+
+public import UCFormal.PcReduce3
+
+@[expose] public section
 
 /-!
 # Interior region: splitting the kernel checks, task indexing, and gluing the cell pairs

@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.DualProof
-import UCFormal.CertLemmas
-import UCFormal.Params
+module
+
+public import Mathlib
+public import UCFormal.DualProof
+public import UCFormal.CertLemmas
+public import UCFormal.Params
+
+@[expose] public section
 
 /-!
 # Reflective certificate checker over ℚ

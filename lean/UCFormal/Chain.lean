@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Thm46
+module
+
+public import Mathlib
+public import UCFormal.Thm46
+
+@[expose] public section
 
 /-!
 # Chain rule for averages over random subsets (Blueprint Theorem 46 / Lemma L3.1)

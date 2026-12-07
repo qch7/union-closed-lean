@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.Dual
-import UCFormal.Params
-import UCFormal.CertLemmas
+module
+
+public import Mathlib
+public import UCFormal.Dual
+public import UCFormal.Params
+public import UCFormal.CertLemmas
+
+@[expose] public section
 
 /-!
 # Definitions for the dual certificates `D_N`, `N ≥ 1300` (Blueprint 4.3)

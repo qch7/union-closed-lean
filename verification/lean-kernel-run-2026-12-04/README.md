@@ -52,7 +52,9 @@ linter/deprecation notices such as unused `simp` arguments or the deprecated `if
 
 ## Independent axiom audit
 
-[`AuditTerm.lean`](AuditTerm.lean) restates the theorem from scratch, without `UnionClosed`, `freq` or
+(The audit files are stored here as `*.lean.txt` so that the repository contains no Lean file outside `lean/`, as the Palomar registry requires; rename them to `.lean` to run them.)
+
+[`AuditTerm.lean.txt`](AuditTerm.lean.txt) restates the theorem from scratch, without `UnionClosed`, `freq` or
 `Thm48Claim`, and uses `UCFormal.thm48` directly as the proof term:
 
 ```lean
@@ -64,7 +66,7 @@ theorem indep_thm48 :
 ```
 
 Since this type-checks, the statement proved is definitionally the one written out above. The file also prints the
-axioms of the intermediate audit points. [`AuditTactic.lean`](AuditTactic.lean) states the bound as `0.38318` and
+axioms of the intermediate audit points. [`AuditTactic.lean.txt`](AuditTactic.lean.txt) states the bound as `0.38318` and
 derives it with tactics.
 
 Output ([`audit_term.out`](audit_term.out), [`audit_tactic.out`](audit_tactic.out)):

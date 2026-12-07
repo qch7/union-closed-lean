@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Numerical objects: binary entropy, `F_42`, and the eight pointwise inequalities.

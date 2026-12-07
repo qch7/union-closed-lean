@@ -181,6 +181,13 @@ scripts/run_thm48_server.sh
 - 内核计算要拆小：一条 `decide +kernel` 定理 ≤ 50 个盒子。曾有一条 621 个盒子的定理 11 分钟吃到 15 GB 被杀掉。
 - 提交和推送只在人类要求时进行。
 
+### Module 系统（Palomar 要求）
+
+- 每个 `.lean` 文件都必须是 module 形式：`module`、`public import …`、`@[expose] public section`（生成器和 `../generators/module_port/port_to_module.py` 会写出这个头）。新建文件要照做；`python scripts/check_lean_sources.py` 检查这条规则和 10,000 行上限。
+- 在 module 文件里，Mathlib 里没有 `@[expose]` 的定义看不到函数体，`unfold`/`simp only [定义名]` 会失败；需要时加 `import all <定义所在的 Mathlib 模块>`（例子：`F42Bdry`、`HbBound`、`SingleEnt` 对 `Real.binEntropy`）。
+- module 文件里的 `#eval` 找不到被导入定义的编译结果，调试用的 `#eval` 不要留在仓库里。
+- `Challenge.lean` 里的三个定义必须与 `UCFormal/Statements.lean` 逐字一致（Comparator 比较它们）。
+
 ### 已知的坑
 
 - `PbAll`、`PbTree`、`PbIndex` 的导入链里没有 Mathlib 战术，用不了 `norm_num`，要用 `decide`。

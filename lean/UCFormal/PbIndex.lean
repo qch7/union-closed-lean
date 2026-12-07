@@ -1,4 +1,8 @@
-import UCFormal.PbComp
+module
+
+public import UCFormal.PbComp
+
+@[expose] public section
 
 /-!
 # Boundary tasks: indexing and splitting (no analysis; used by the generated kernel checks)

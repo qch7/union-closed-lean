@@ -1,6 +1,10 @@
-import Mathlib
-import UCFormal.TailDef
-import UCFormal.TailNum
+module
+
+public import Mathlib
+public import UCFormal.TailDef
+public import UCFormal.TailNum
+
+@[expose] public section
 
 open Finset
 

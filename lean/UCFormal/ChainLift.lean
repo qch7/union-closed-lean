@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.Lift
-import UCFormal.Thm42Ent
-import UCFormal.Assembly
+module
+
+public import Mathlib
+public import UCFormal.Lift
+public import UCFormal.Thm42Ent
+public import UCFormal.Assembly
+
+@[expose] public section
 
 /-!
 # Lemma L2.1 applied to the mixing coupling along an ordering `j`   (Blueprint 3.2, steps 1–2)

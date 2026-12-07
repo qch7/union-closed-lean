@@ -1,5 +1,8 @@
 """Emit lean/UCFormal/TailNum.lean : rational lower/upper bounds on Real.log q for the listed rationals q in (0,1).
 Usage: python gen_tail_num.py   (reads POINTS below)."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 from fractions import Fraction as Fr
 from mpmath import mp, mpf, log
 import math, os
@@ -37,5 +40,5 @@ for name, (qq, lo, hi) in POINTS.items():
     out.append(f"theorem lg_{name}_hi : Real.log {qs} ≤ (({hi_r.numerator} : ℝ) / {hi_r.denominator}) := (lg_{name}_both).2")
     out.append("")
 out.append("end UCFormal")
-open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "lean", "UCFormal", "TailNum.lean"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "lean", "UCFormal", "TailNum.lean"), "w", encoding="utf-8").write(port("\n".join(out) + "\n"))
 print("ok", len(POINTS))

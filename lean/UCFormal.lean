@@ -1,52 +1,56 @@
-import UCFormal.Statements
-import UCFormal.Thm46
-import UCFormal.Abel
-import UCFormal.Dual
-import UCFormal.DualProof
-import UCFormal.CertLemmas
-import UCFormal.Params
-import UCFormal.Inst
-import UCFormal.Reflect
-import UCFormal.ReflectSound
-import UCFormal.RInst1
-import UCFormal.RInstN100
-import UCFormal.RInstN300
-import UCFormal.RInstN1299
-import UCFormal.Entropy
-import UCFormal.Ratio
-import UCFormal.EntropySubmod
-import UCFormal.Chain
-import UCFormal.Thm46Ent
-import UCFormal.Numerics
-import UCFormal.GreedyExist
-import UCFormal.CondAnti
-import UCFormal.HbBound
-import UCFormal.SingleEnt
-import UCFormal.MinKer
-import UCFormal.K2Series
-import UCFormal.CoupleDef
-import UCFormal.Loewner
-import UCFormal.EntStep
-import UCFormal.UniChain
-import UCFormal.ZChain
-import UCFormal.Thm42Ent
-import UCFormal.Lift
-import UCFormal.Assembly
-import UCFormal.ChainLift
-import UCFormal.OrdAvg
-import UCFormal.SumsEnt
-import UCFormal.Fibre
-import UCFormal.Thm47
-import UCFormal.F42Bdry
-import UCFormal.Assembly2
-import UCFormal.Skeleton
-import UCFormal.ReflectFast
-import UCFormal.TailLog
-import UCFormal.TailNum
-import UCFormal.TailDef
-import UCFormal.TailA
-import UCFormal.TailB
-import UCFormal.TailC
-import UCFormal.TailG
-import UCFormal.TailCert
-import UCFormal.DualFinal
+module
+
+public import UCFormal.Statements
+public import UCFormal.Thm46
+public import UCFormal.Abel
+public import UCFormal.Dual
+public import UCFormal.DualProof
+public import UCFormal.CertLemmas
+public import UCFormal.Params
+public import UCFormal.Inst
+public import UCFormal.Reflect
+public import UCFormal.ReflectSound
+public import UCFormal.RInst1
+public import UCFormal.RInstN100
+public import UCFormal.RInstN300
+public import UCFormal.RInstN1299
+public import UCFormal.Entropy
+public import UCFormal.Ratio
+public import UCFormal.EntropySubmod
+public import UCFormal.Chain
+public import UCFormal.Thm46Ent
+public import UCFormal.Numerics
+public import UCFormal.GreedyExist
+public import UCFormal.CondAnti
+public import UCFormal.HbBound
+public import UCFormal.SingleEnt
+public import UCFormal.MinKer
+public import UCFormal.K2Series
+public import UCFormal.CoupleDef
+public import UCFormal.Loewner
+public import UCFormal.EntStep
+public import UCFormal.UniChain
+public import UCFormal.ZChain
+public import UCFormal.Thm42Ent
+public import UCFormal.Lift
+public import UCFormal.Assembly
+public import UCFormal.ChainLift
+public import UCFormal.OrdAvg
+public import UCFormal.SumsEnt
+public import UCFormal.Fibre
+public import UCFormal.Thm47
+public import UCFormal.F42Bdry
+public import UCFormal.Assembly2
+public import UCFormal.Skeleton
+public import UCFormal.ReflectFast
+public import UCFormal.TailLog
+public import UCFormal.TailNum
+public import UCFormal.TailDef
+public import UCFormal.TailA
+public import UCFormal.TailB
+public import UCFormal.TailC
+public import UCFormal.TailG
+public import UCFormal.TailCert
+public import UCFormal.DualFinal
+
+@[expose] public section

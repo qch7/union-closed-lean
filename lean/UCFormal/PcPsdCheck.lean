@@ -1,4 +1,8 @@
-import UCFormal.PcPsd
+module
+
+public import UCFormal.PcPsd
+
+@[expose] public section
 
 /-! Kernel checks of the eight PSD certificates (`decide +kernel`, ~25 s each). -/
 

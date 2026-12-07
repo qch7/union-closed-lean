@@ -1,4 +1,7 @@
 """Emit lean/UCFormal/TailG.lean (piecewise lower bound Gf t >= Mc) from tail_pieces.json."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import json, os, sys
 from fractions import Fraction as Fr
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repository root
@@ -108,5 +111,5 @@ for i, (l, r, ty, p, a, al) in enumerate(d["pieces"]):
         o.append(f"  exact piece{i} t h h1")
 o.append("")
 o.append("end\nend UCFormal.Tail")
-open(os.path.join(ROOT, "lean", "UCFormal", "TailG.lean"), "w", encoding="utf-8").write("\n".join(o) + "\n")
+open(os.path.join(ROOT, "lean", "UCFormal", "TailG.lean"), "w", encoding="utf-8").write(port("\n".join(o) + "\n"))
 print("written")

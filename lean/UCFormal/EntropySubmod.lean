@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.Entropy
-import UCFormal.Ratio
-import UCFormal.Thm46
+module
+
+public import Mathlib
+public import UCFormal.Entropy
+public import UCFormal.Ratio
+public import UCFormal.Thm46
+
+@[expose] public section
 
 /-!
 # Shannon entropy of coordinate subsets is a normalised monotone submodular set function

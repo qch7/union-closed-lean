@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Abel summation lemmas used by the weak-duality argument (Blueprint Lemma L4.1, step 5)

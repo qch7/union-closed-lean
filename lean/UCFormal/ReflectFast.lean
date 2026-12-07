@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.ReflectSound
+module
+
+public import Mathlib
+public import UCFormal.ReflectSound
+
+@[expose] public section
 
 /-!
 # A fast reflective checker `Ok2` (linear in `N`, no huge denominators)

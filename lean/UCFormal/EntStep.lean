@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Two abstract real-analysis lemmas on entropy (no probability theory needed)

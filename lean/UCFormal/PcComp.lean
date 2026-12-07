@@ -1,4 +1,8 @@
-import UCFormal.F42Comp
+module
+
+public import UCFormal.F42Comp
+
+@[expose] public section
 
 /-!
 # Kernel-computable second-order checker for the interior pointwise inequalities (computation only)

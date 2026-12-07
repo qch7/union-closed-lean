@@ -1,5 +1,9 @@
-import UCFormal.PcSound7
-import UCFormal.PcBench3
+module
+
+public import UCFormal.PcSound7
+public import UCFormal.PcBench3
+
+@[expose] public section
 
 /-! End-to-end check of the pipeline on one task (cs, G2, cells 24 × 25): kernel check ⇒ `G ≥ 0`. -/
 

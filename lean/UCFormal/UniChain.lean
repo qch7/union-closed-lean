@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.CoupleDef
-import UCFormal.EntStep
-import UCFormal.Statements
+module
+
+public import Mathlib
+public import UCFormal.CoupleDef
+public import UCFormal.EntStep
+public import UCFormal.Statements
+
+@[expose] public section
 
 /-!
 # The uniform prefix chain: `W^0 = π ⊗ π`, entropy as a sum of `negMulLog` of class probabilities,

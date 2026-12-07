@@ -1,5 +1,10 @@
-import Mathlib
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Mathlib
+public import Mathlib.Analysis.Complex.ExponentialBounds
+import all Mathlib.Analysis.SpecialFunctions.BinaryEntropy
+
+@[expose] public section
 
 /-!
 # The numerical fact `h(19159/50000) < H_max = 480129/500000` (bits)

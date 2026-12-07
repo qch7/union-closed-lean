@@ -1,6 +1,9 @@
 """Generate fast-checker instances (Ok2).  Usage: python gen_reflect2.py OUTNAME N1 N2 ...  -> lean/UCFormal/<OUTNAME>.lean
 Witness data come from arb_stage1_finiteN (untrusted); Python re-checks the exact Ok2 conditions with the same
 directed roundings (10^30) as the Lean checker before emitting."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import sys, os, math
 from fractions import Fraction as Fr
 import importlib.util
@@ -116,7 +119,7 @@ def emit(Ns, out):
     o.append("")
     o.append("end UCFormal")
     p = os.path.join(ROOT, "lean", "UCFormal", out + ".lean")
-    open(p, "w", encoding="utf-8").write("\n".join(o) + "\n")
+    open(p, "w", encoding="utf-8").write(port("\n".join(o) + "\n"))
     print("written", p)
 
 

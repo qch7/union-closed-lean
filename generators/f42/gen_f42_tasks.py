@@ -9,6 +9,9 @@ until each leaf has <= CAP evals.  Outputs:
   lean/UCFormal/F42Final.lean is NOT written here; the combination part goes to lean/UCFormal/F42Tree.lean
   lean/f42_tasks.json           (plan + eval counts)
 The eval counts are used only for load balancing; correctness never depends on them."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import sys, os, json, time
 import multiprocessing as mp
 import f42_int_proto as F
@@ -101,7 +104,7 @@ def main():
         lines += ["", "end UCFormal.FC", ""]
         nmf = f"F42Run_{k:03d}"
         names.append(nmf)
-        open(os.path.join(out, nmf + ".lean"), "w", newline="\n").write("\n".join(lines))
+        open(os.path.join(out, nmf + ".lean"), "w", newline="\n").write(port("\n".join(lines)))
 
     # combination file (cheap: only applications of chk_of_children)
     lines = ["import UCFormal.F42Comp"] + [f"import UCFormal.{n}" for n in names] + [
@@ -113,7 +116,7 @@ def main():
         lines.append(f"  chk_of_children (L := {L}) (i := {i}) (j := {j}) (f := {fu - 1}) {' '.join(c)}")
     # list of level-5 facts in order, as (kind, data)
     lines += ["", "end UCFormal.FC", ""]
-    open(os.path.join(out, "F42Tree.lean"), "w", newline="\n").write("\n".join(lines))
+    open(os.path.join(out, "F42Tree.lean"), "w", newline="\n").write(port("\n".join(lines)))
     # final assembly: chain the level-5 facts t = 0 .. 1023 in order
     segs = []                       # (s, n, term)
     rng_by_start = {l[1]: l for l in leaves if l[0] == 'range'}
@@ -168,7 +171,7 @@ def main():
           "/-- Theorem 48 with `F42Nonneg` discharged; only `PointwiseCerts` remains a hypothesis. -/",
           "theorem thm48_of_pointwise (hPt : PointwiseCerts) : Thm48Claim := thm48_of_arb FC.F42Nonneg_proof hPt", "",
           "end UCFormal", ""]
-    open(os.path.join(out, "F42Final.lean"), "w", newline=NL, encoding="utf-8").write(NL.join(L))
+    open(os.path.join(out, "F42Final.lean"), "w", newline=NL, encoding="utf-8").write(port(NL.join(L)))
     print("assembly segments", len(segs))
     plan = {"CAP": CAP, "files": names,
             "level5": [["range", l[1], l[2]] if l[0] == 'range' else None for l in leaves if l[0] == 'range'],

@@ -1,5 +1,9 @@
-import UCFormal.F42Sound2
-import UCFormal.PcComp
+module
+
+public import UCFormal.F42Sound2
+public import UCFormal.PcComp
+
+@[expose] public section
 
 /-!
 # Soundness of `PcComp` (part 1: inverse, logarithms, the enclosures of `h, h', h''`, finite sums)

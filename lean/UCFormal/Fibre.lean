@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.ChainLift
-import UCFormal.SingleEnt
-import UCFormal.Thm42Ent
+module
+
+public import Mathlib
+public import UCFormal.ChainLift
+public import UCFormal.SingleEnt
+public import UCFormal.Thm42Ent
+
+@[expose] public section
 
 /-!
 # Fibres of a union-closed family over a coordinate set `S`, and the conditional-entropy chain rule

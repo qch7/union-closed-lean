@@ -1,4 +1,8 @@
-import UCFormal.PcReduce2
+module
+
+public import UCFormal.PcReduce2
+
+@[expose] public section
 
 /-!
 # Reduction lemma, part 3: a successful kernel check of `mkTask` certifies the inequality on the cell pair

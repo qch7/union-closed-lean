@@ -1,4 +1,8 @@
-import UCFormal.PbSound4
+module
+
+public import UCFormal.PbSound4
+
+@[expose] public section
 
 /-!
 # Boundary soundness, part 5: candidates, rectangle and triangle checkers

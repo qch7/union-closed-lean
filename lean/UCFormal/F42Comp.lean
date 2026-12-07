@@ -1,3 +1,6 @@
+module
+
+@[expose] public section
 /-!
 # Kernel-computable interval checker for `F42 ≥ 0` on the interior (computation only)
 

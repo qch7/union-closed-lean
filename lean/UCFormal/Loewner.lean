@@ -1,6 +1,10 @@
-import Mathlib
-import UCFormal.CoupleDef
-import UCFormal.MinKer
+module
+
+public import Mathlib
+public import UCFormal.CoupleDef
+public import UCFormal.MinKer
+
+@[expose] public section
 
 /-!
 # Loewner monotonicity of the mixing coupling (Blueprint Lemma L1.2 = Theorem 44)

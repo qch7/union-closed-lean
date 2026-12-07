@@ -1,6 +1,10 @@
-import Mathlib
-import UCFormal.Loewner
-import UCFormal.Numerics
+module
+
+public import Mathlib
+public import UCFormal.Loewner
+public import UCFormal.Numerics
+
+@[expose] public section
 
 /-!
 # Lemma L2.1 (RLT–copositive lifting), abstract form   (Blueprint 2.3)

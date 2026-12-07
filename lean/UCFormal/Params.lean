@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Dual
+module
+
+public import Mathlib
+public import UCFormal.Dual
+
+@[expose] public section
 
 namespace UCFormal
 

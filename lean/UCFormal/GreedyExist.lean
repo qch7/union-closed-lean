@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Thm46
+module
+
+public import Mathlib
+public import UCFormal.Thm46
+
+@[expose] public section
 
 /-!
 # Existence of a threshold-greedy universe (generic set function on a finite nonempty index type)

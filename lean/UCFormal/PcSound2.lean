@@ -1,4 +1,8 @@
-import UCFormal.PcSound1
+module
+
+public import UCFormal.PcSound1
+
+@[expose] public section
 
 /-!
 # Soundness of `PcComp` (part 2: the quadratic form `F(z)`, its interval evaluation, chain rule)

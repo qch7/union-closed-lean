@@ -1,7 +1,11 @@
-import UCFormal.PbSound6
-import UCFormal.PbAll
-import UCFormal.PcSplit
-import UCFormal.PcPsdCheck
+module
+
+public import UCFormal.PbSound6
+public import UCFormal.PbAll
+public import UCFormal.PcSplit
+public import UCFormal.PcPsdCheck
+
+@[expose] public section
 
 /-! # Final assembly of `PointwiseCerts`
 

@@ -1,6 +1,10 @@
-import Mathlib
-import UCFormal.ChainLift
-import UCFormal.OrdAvg
+module
+
+public import Mathlib
+public import UCFormal.ChainLift
+public import UCFormal.OrdAvg
+
+@[expose] public section
 
 /-!
 # Lemma L3.2 (`sumA`, `sumB`) for the real entropy   (Blueprint 3.2)

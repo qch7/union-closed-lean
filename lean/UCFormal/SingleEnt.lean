@@ -1,12 +1,17 @@
-import Mathlib
-import UCFormal.Statements
-import UCFormal.Entropy
-import UCFormal.Numerics
-import UCFormal.HbBound
-import UCFormal.Chain
-import UCFormal.Thm46
-import UCFormal.EntropySubmod
-import UCFormal.Params
+module
+
+public import Mathlib
+public import UCFormal.Statements
+public import UCFormal.Entropy
+public import UCFormal.Numerics
+public import UCFormal.HbBound
+public import UCFormal.Chain
+public import UCFormal.Thm46
+public import UCFormal.EntropySubmod
+public import UCFormal.Params
+import all Mathlib.Analysis.SpecialFunctions.BinaryEntropy
+
+@[expose] public section
 
 /-!
 # Blueprint L3.1(1):  `h_k ≤ h(p_lim) < H_max`

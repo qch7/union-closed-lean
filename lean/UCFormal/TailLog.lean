@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.HbBound
+module
+
+public import Mathlib
+public import UCFormal.HbBound
+
+@[expose] public section
 
 /-!
 # Rigorous rational bounds for `Real.log q`, `0 < q < 1`

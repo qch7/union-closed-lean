@@ -1,4 +1,8 @@
-import UCFormal.PcSound2
+module
+
+public import UCFormal.PcSound2
+
+@[expose] public section
 
 /-!
 # Soundness of `PcComp` (part 3: the variables `z`, their directional derivatives, `zjet`)

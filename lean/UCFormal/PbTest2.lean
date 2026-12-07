@@ -1,4 +1,8 @@
-import UCFormal.PbComp
+module
+
+public import UCFormal.PbComp
+
+@[expose] public section
 namespace UCFormal.PCC
 
 theorem t_B_0_1_0_0 : taskB 0 1 (.sx .leaf (.sx (.sx .leaf (.sx .leaf .leaf)) (.sx (.sx (.sx .leaf .leaf) (.sx .leaf .leaf)) (.sx (.sx (.sx .leaf .leaf) (.sx .leaf .leaf)) (.sx (.sx (.sx .leaf .leaf) (.sx .leaf .leaf)) (.sx (.sx .leaf .leaf) (.sx .leaf .leaf))))))) = true := by decide +kernel

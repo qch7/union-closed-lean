@@ -1,5 +1,9 @@
-import UCFormal.PcDefs
-import UCFormal.PcPsdData
+module
+
+public import UCFormal.PcDefs
+public import UCFormal.PcPsdData
+
+@[expose] public section
 
 /-!
 # `P_r, S_r ⪰ 0`: exact certificates `M · 2^96 = L D Lᵀ + N` (integers), `D ≥ 0`, `N` diagonally dominant

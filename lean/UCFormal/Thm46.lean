@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Theorem 46 (random-subset Bernoulli–NWF greedy theorem), abstract form

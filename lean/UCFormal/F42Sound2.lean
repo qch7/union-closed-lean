@@ -1,4 +1,8 @@
-import UCFormal.F42Sound
+module
+
+public import UCFormal.F42Sound
+
+@[expose] public section
 
 /-!
 # Soundness of `F42Comp` (part 2: `logPt`, entropy, the enclosures `FsI`, `gradI`, derivatives)

@@ -4,6 +4,9 @@ Witnesses come from arb_stage1_finiteN (LP duals, rationalised; NOT trusted).  E
 Fractions, then Lean re-checks it again with norm_num (`Cert.Valid`), and `infeasible_of_cert` gives `¬ Feasible`.
 Usage: venv-python gen_lean_certs.py 1 2 3
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import sys, os, importlib.util
 from fractions import Fraction as Fr
 
@@ -125,5 +128,5 @@ namespace UCFormal
         print(f"N={N}: exact margin {float(margin):.4e}")
         body.append(txt)
     out = os.path.join(ROOT, "lean", "UCFormal", "Inst.lean")
-    open(out, "w", encoding="utf-8").write(head + "\n".join(body) + "\nend UCFormal\n")
+    open(out, "w", encoding="utf-8").write(port(head + "\n".join(body) + "\nend UCFormal\n"))
     print("written", out)

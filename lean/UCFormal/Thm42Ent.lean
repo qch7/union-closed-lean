@@ -1,12 +1,16 @@
-import Mathlib
-import UCFormal.CoupleDef
-import UCFormal.Loewner
-import UCFormal.K2Series
-import UCFormal.UniChain
-import UCFormal.ZChain
-import UCFormal.SingleEnt
-import UCFormal.Numerics
-import UCFormal.Params
+module
+
+public import Mathlib
+public import UCFormal.CoupleDef
+public import UCFormal.Loewner
+public import UCFormal.K2Series
+public import UCFormal.UniChain
+public import UCFormal.ZChain
+public import UCFormal.SingleEnt
+public import UCFormal.Numerics
+public import UCFormal.Params
+
+@[expose] public section
 
 /-!
 # Theorem 42 for the real entropy of a union-closed family (Blueprint 1.5)

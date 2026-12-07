@@ -1,4 +1,8 @@
-import UCFormal.PbSound3
+module
+
+public import UCFormal.PbSound3
+
+@[expose] public section
 
 /-!
 # Boundary soundness, part 4: relaxations

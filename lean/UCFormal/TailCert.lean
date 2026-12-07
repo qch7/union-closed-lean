@@ -1,10 +1,14 @@
-import Mathlib
-import UCFormal.TailDef
-import UCFormal.TailNum
-import UCFormal.TailA
-import UCFormal.TailB
-import UCFormal.TailC
-import UCFormal.TailG
+module
+
+public import Mathlib
+public import UCFormal.TailDef
+public import UCFormal.TailNum
+public import UCFormal.TailA
+public import UCFormal.TailB
+public import UCFormal.TailC
+public import UCFormal.TailG
+
+@[expose] public section
 
 /-!
 # The dual certificate `D_N` for all `N ≥ 1300` and `DualCertsTail`   (Blueprint 4.3)

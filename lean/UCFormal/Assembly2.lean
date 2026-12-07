@@ -1,8 +1,12 @@
-import Mathlib
-import UCFormal.Assembly
-import UCFormal.ChainLift
-import UCFormal.SumsEnt
-import UCFormal.Thm47
+module
+
+public import Mathlib
+public import UCFormal.Assembly
+public import UCFormal.ChainLift
+public import UCFormal.SumsEnt
+public import UCFormal.Thm47
+
+@[expose] public section
 
 /-!
 # Assembly of `exists_feasible` (Blueprint 3.1 - 3.4), part 2

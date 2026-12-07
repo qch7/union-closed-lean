@@ -1,7 +1,11 @@
-import Mathlib
-import UCFormal.Thm46
-import UCFormal.Chain
-import UCFormal.EntropySubmod
+module
+
+public import Mathlib
+public import UCFormal.Thm46
+public import UCFormal.Chain
+public import UCFormal.EntropySubmod
+
+@[expose] public section
 
 /-!
 # Theorem 46 for the real Shannon entropy of a union-closed (indeed any) finite family

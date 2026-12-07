@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Thm46
+module
+
+public import Mathlib
+public import UCFormal.Thm46
+
+@[expose] public section
 
 /-!
 # Joint entropy of coordinate subsets under the uniform measure on a finite family

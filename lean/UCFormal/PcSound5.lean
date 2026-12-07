@@ -1,5 +1,9 @@
-import UCFormal.PcSound4
-import UCFormal.F42Sound3
+module
+
+public import UCFormal.PcSound4
+public import UCFormal.F42Sound3
+
+@[expose] public section
 
 /-!
 # Soundness of `PcComp` (part 5: `finalOk`, `boxTest`)

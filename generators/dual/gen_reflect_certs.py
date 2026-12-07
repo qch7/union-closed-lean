@@ -2,6 +2,9 @@
 Witnesses: LP duals from arb_stage1_finiteN (untrusted).  Python re-checks exactly before emitting.
 Usage:  venv-python gen_reflect_certs.py OUTNAME N1 N2 ...      (writes lean/UCFormal/<OUTNAME>.lean)
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "module_port"))
+from port_to_module import port  # emit Lean files in module-system form (Palomar)
 import sys, os, importlib.util, math
 from fractions import Fraction as Fr
 
@@ -78,5 +81,5 @@ if __name__ == "__main__":
         print(f"N={N}: R={len(nwf)}  exact margin {float(margin):.3e}", flush=True)
     o.append("end UCFormal")
     p = os.path.join(ROOT, "lean", "UCFormal", out + ".lean")
-    open(p, "w", encoding="utf-8").write("\n".join(o) + "\n")
+    open(p, "w", encoding="utf-8").write(port("\n".join(o) + "\n"))
     print("written", p)

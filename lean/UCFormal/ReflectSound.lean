@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Reflect
+module
+
+public import Mathlib
+public import UCFormal.Reflect
+
+@[expose] public section
 
 /-!
 # Soundness of the reflective checker: `Ok C N → (ofQ C N).Valid`  and hence  `¬ Feas par N`.

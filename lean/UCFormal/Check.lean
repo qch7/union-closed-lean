@@ -1,23 +1,27 @@
-import UCFormal.Thm46
-import UCFormal.DualProof
-import UCFormal.Inst
-import UCFormal.Skeleton
-import UCFormal.ReflectSound
-import UCFormal.Assembly2
-import UCFormal.ChainLift
-import UCFormal.GreedyExist
-import UCFormal.CondAnti
-import UCFormal.HbBound
-import UCFormal.SingleEnt
-import UCFormal.Statements
-import UCFormal.F42Bdry
-import UCFormal.DualFinal
-import UCFormal.Thm42Ent
-import UCFormal.Thm46Ent
-import UCFormal.RInst1
-import UCFormal.RInstN100
-import UCFormal.RInstN300
-import UCFormal.RInstN1299
+module
+
+public import UCFormal.Thm46
+public import UCFormal.DualProof
+public import UCFormal.Inst
+public import UCFormal.Skeleton
+public import UCFormal.ReflectSound
+public import UCFormal.Assembly2
+public import UCFormal.ChainLift
+public import UCFormal.GreedyExist
+public import UCFormal.CondAnti
+public import UCFormal.HbBound
+public import UCFormal.SingleEnt
+public import UCFormal.Statements
+public import UCFormal.F42Bdry
+public import UCFormal.DualFinal
+public import UCFormal.Thm42Ent
+public import UCFormal.Thm46Ent
+public import UCFormal.RInst1
+public import UCFormal.RInstN100
+public import UCFormal.RInstN300
+public import UCFormal.RInstN1299
+
+@[expose] public section
 
 /-! Axiom audit.  Expected output for every theorem: only
 `propext`, `Classical.choice`, `Quot.sound` (no `sorryAx`, no `Lean.ofReduceBool`). -/

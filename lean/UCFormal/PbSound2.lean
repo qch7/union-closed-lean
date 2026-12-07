@@ -1,5 +1,9 @@
-import UCFormal.PbSound1
-import UCFormal.PcReduce1
+module
+
+public import UCFormal.PbSound1
+public import UCFormal.PcReduce1
+
+@[expose] public section
 
 /-!
 # Boundary soundness, part 2: atom boxes

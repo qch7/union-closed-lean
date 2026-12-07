@@ -1,5 +1,9 @@
-import UCFormal.PbComp
-import UCFormal.PcSound2
+module
+
+public import UCFormal.PbComp
+public import UCFormal.PcSound2
+
+@[expose] public section
 
 /-!
 # Boundary soundness, part 1: the slope-form box test in eight atoms

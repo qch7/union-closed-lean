@@ -1,6 +1,6 @@
 name = "UCFormal"
 version = "0.1.0"
-defaultTargets = ["UCFormal"]
+defaultTargets = ["UCFormal", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false
@@ -12,3 +12,12 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "UCFormal"
+
+# Palomar: the trusted statement and the module that exports the proof of it (see comparator.json).
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

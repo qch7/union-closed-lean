@@ -1,0 +1,100 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+version: "v0.4"
+
+project:
+  name: "UCFormal: a 0.38318 lower bound for the union-closed sets conjecture"
+  description: >-
+    Lean 4 / Mathlib formalization that every union-closed family of at least two finite sets has an
+    element contained in at least a 0.38318 fraction of its members. The proof follows Gilmer's entropy
+    method with a weighted conditional-entropy inequality, a threshold-greedy choice of high-entropy
+    coordinates, and a linear system indexed by the number of such coordinates that is refuted by
+    explicit dual certificates (finite N by kernel-checked certificates, large N by an analytic tail).
+    The finite statements the proof reduces to are checked by `decide +kernel`.
+  authors:
+    - "Huaiyu Chen"
+    - "Yaowen Zhang"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Huaiyu Chen"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05D05", "94A17"]
+
+sources:
+  - title: "A lower bound beyond the single-coordinate ceiling for the union-closed sets conjecture"
+    type: original-proof
+    authors:
+      - "Huaiyu Chen"
+      - "Yaowen Zhang"
+    relationship: other
+    note: "The result is first presented by this paper and this formalization together."
+  - title: "A constant lower bound for the union-closed sets conjecture"
+    authors:
+      - "Justin Gilmer"
+    id: "arXiv:2211.09055"
+    type: article
+    location: "https://arxiv.org/abs/2211.09055"
+    relationship: background
+    note: "Origin of the entropy method; the formalized proof does not depend on its constant."
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Formalized: the full statement `UCFormal.Thm48Claim` (every union-closed family of at least two
+    subsets of `Fin n`, for every `n`, has an element of frequency at least 383180000/1000000000 =
+    0.38318), proved as `UCFormal.thm48` with no extra hypotheses. Not formalized: Frankl's union-closed
+    sets conjecture itself (`UCFormal.FranklConjecture` is only a definition) and the bound 0.38318 is
+    weaker than the conjectured 1/2. The numerical certificates are stored in the repository as Lean
+    source files and checked by the Lean kernel; the Python generators that wrote them are untrusted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus 5.5", "Claude Sonnet 5.5"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The Lean formalization and its Python certificate generators were written with Claude Code
+        (Anthropic). Heavy kernel computations were split into generated files and run on a Linux server.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and a shared Linux server (2x Xeon Gold 6330, 125 GB RAM)"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: >-
+    The mathematical argument and numerical certificates were developed with AI systems (Gemini 4 Neon,
+    Codex); the Lean formalization and the paper text were produced with Claude. The authors direct the
+    work and take responsibility for it. Correctness of the formal result does not rest on the AI
+    systems: it is established by the Lean kernel.
+
+fidelity:
+  divergences: "none known"
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    No review by an independent Lean or Mathlib expert. The trusted statement consists of the three short
+    definitions in `Challenge.lean`; an independent restatement that does not use them is kernel-checked
+    against `UCFormal.thm48` in `verification/lean-kernel-run-*/AuditTerm.lean.txt`. The full development was
+    built from a fresh checkout and its axioms were audited (`#print axioms`), see `README.md`.
+
+alignment:
+  namespace: "UCFormal"
+  statements:
+    - source: "Main theorem of the paper: every union-closed family of at least two finite sets has an element in at least 0.38318 of its members"
+      lean: "UCFormal.thm48"
+      module: "UCFormal.Thm48"
+      status: "proved"
+      note: "Stated for families of subsets of `Fin n`; this is no loss of generality for finite families."
+
+acknowledgements: "Lean 4, Mathlib, Lake and Comparator; python-flint (Arb) for the independent numerical checks."

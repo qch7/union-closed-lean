@@ -1,5 +1,9 @@
-import UCFormal.PcComp
-import UCFormal.PcData
+module
+
+public import UCFormal.PcComp
+public import UCFormal.PcData
+
+@[expose] public section
 
 /-!
 # The coefficients of the interior tasks, computed from the certificate data (computation only)

@@ -1,5 +1,9 @@
-import UCFormal.PbSound2
-import UCFormal.PcReduce2
+module
+
+public import UCFormal.PbSound2
+public import UCFormal.PcReduce2
+
+@[expose] public section
 
 /-!
 # Boundary soundness, part 3: the eight-atom coefficients

@@ -1,5 +1,9 @@
-import Mathlib
-import UCFormal.Numerics
+module
+
+public import Mathlib
+public import UCFormal.Numerics
+
+@[expose] public section
 
 open Filter Topology
 

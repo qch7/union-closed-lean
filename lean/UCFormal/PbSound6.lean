@@ -1,4 +1,8 @@
-import UCFormal.PbSound5
+module
+
+public import UCFormal.PbSound5
+
+@[expose] public section
 
 /-!
 # Boundary soundness, part 6: the corner `(0,0)` by blow-up

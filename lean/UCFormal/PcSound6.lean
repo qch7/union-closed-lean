@@ -1,4 +1,8 @@
-import UCFormal.PcSound5
+module
+
+public import UCFormal.PcSound5
+
+@[expose] public section
 
 /-!
 # Soundness of `PcComp` (part 6: box geometry, the recursion `chk`, a whole cell pair)
