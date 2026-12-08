@@ -1,12 +1,12 @@
 \documentclass[11pt,reqno]{amsart}
 
 % ---------------------------------------------------------------------------
-% Engine: LuaLaTeX (see latexmkrc). Build: `latexmk` inside paper/.
+% Engine: pdfLaTeX + BibTeX (Hexagon accepts pdfLaTeX sources only); see latexmkrc.
+% Build: `latexmk` inside paper/. The bibliography is also shipped as main.bbl.
 % ---------------------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage{amssymb,mathtools}
-% no-math: keep the traditional Computer Modern math fonts (with plain fontspec the math digits
-% move to a family that amsart's boxed abstract does not set up -> "\textfont6 is undefined").
-\usepackage[no-math]{fontspec}
 \usepackage[margin=1.15in]{geometry}
 \usepackage{microtype}
 \usepackage{enumitem}
@@ -14,8 +14,6 @@
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning}
-\usepackage[backend=biber,style=alphabetic,maxbibnames=10,giveninits=true]{biblatex}
-\addbibresource{refs.bib}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
 \usepackage[capitalise,nameinlink]{cleveref}
 
@@ -90,6 +88,7 @@ single-coordinate ceiling for the union-closed sets conjecture}
 \input{sections/B-elementary}
 \input{sections/D-data}
 
-\printbibliography
+\bibliographystyle{amsalpha}
+\bibliography{refs}
 
 \end{document}

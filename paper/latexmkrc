@@ -1,7 +1,7 @@
 # Build with:  latexmk        (from the paper/ directory)
-# LuaLaTeX (fontspec).
-$pdf_mode = 4;                       # lualatex
-$lualatex = 'lualatex -interaction=nonstopmode -file-line-error %O %S';
-$bibtex_use = 2;                     # run biber, delete .bbl on clean
+# pdfLaTeX + BibTeX: Hexagon accepts pdfLaTeX sources only.
+$pdf_mode = 1;                       # pdflatex
+$pdflatex = 'pdflatex -interaction=nonstopmode -file-line-error %O %S';
+$bibtex_use = 2;                     # run bibtex, delete .bbl on clean
 @default_files = ('main.tex');
 $out_dir = 'build';

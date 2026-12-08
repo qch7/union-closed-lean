@@ -8,3 +8,12 @@ The repository contains the certificate data of \cref{sec:certificates} and the 
 \cref{sec:infeasibility}, the programs that generate them, the programs that verify the computational
 lemmas \cref{clem:F,clem:certs,clem:finiteN,clem:tail} as described in \cref{sec:verification}, and
 the Lean formalisation of the whole argument.
+
+The Lean formalisation was built in full, and its axioms were audited, at the commit
+\begin{center}
+  \url{https://github.com/qch7/union-closed-lean/commit/9733211a88d6276fc67aafc3920d93f5173f3634};
+\end{center}
+the record of that run is in the directory \texttt{verification/} of the repository. The statement proved
+there is the non-strict form of \cref{thm:main}: every union-closed family of at least two subsets of
+$\{1,\dots,n\}$ has an element in at least a $0.38318$ fraction of its members. The strict inequality
+of \cref{thm:main} is proved in the text above.
