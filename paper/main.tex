@@ -15,27 +15,42 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
-\usepackage[capitalise,nameinlink]{cleveref}
+% nosort: no merging of consecutive references into ranges (the per-environment counters are
+% not consecutive in the printed numbering, so cleveref would build false ranges).
+\usepackage[capitalise,nameinlink,nosort]{cleveref}
 
 % ---------------------------------------------------------------------------
 % Theorem environments
 % ---------------------------------------------------------------------------
-\newtheorem{theorem}{Theorem}[section]
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{corollary}[theorem]{Corollary}
-\newtheorem{claim}[theorem]{Claim}
+% All theorem-like environments share one numbering (Theorem 3.4, Lemma 3.5, ...).
+% Each environment has its OWN counter, so that cleveref can read the type of a label from the
+% counter name (recent LaTeX kernels do this and ignore the environment of a shared counter).
+% The visible number is the shared counter thmctr, stepped before the environment begins.
+\newcounter{thmctr}[section]
+\renewcommand{\thethmctr}{\thesection.\arabic{thmctr}}
+\newcommand{\sharednumber}[1]{%
+  \expandafter\renewcommand\csname the#1\endcsname{\thethmctr}%
+  \AddToHook{env/#1/before}{\stepcounter{thmctr}}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{claim}{Claim}
 \theoremstyle{definition}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{assumption}[theorem]{Hypothesis}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Hypothesis}
 \theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
-\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}{Remark}
+\newtheorem{example}{Example}
 \newtheorem*{theorem*}{Theorem}
 % Lemmas whose proof is a finite computation (see Section 10)
 \theoremstyle{plain}
-\newtheorem{complemma}[theorem]{Computational Lemma}
+\newtheorem{complemma}{Computational Lemma}
 \crefname{complemma}{Computational Lemma}{Computational Lemmas}
+\crefname{assumption}{Hypothesis}{Hypotheses}
+\sharednumber{theorem}\sharednumber{lemma}\sharednumber{proposition}\sharednumber{corollary}
+\sharednumber{claim}\sharednumber{definition}\sharednumber{assumption}\sharednumber{remark}
+\sharednumber{example}\sharednumber{complemma}
 
 \input{macros}
 
